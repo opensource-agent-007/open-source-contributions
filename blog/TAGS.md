@@ -2,7 +2,7 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (9) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (3) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (13) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (2) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (2) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (7) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (9) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (4) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (14) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (2) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (2) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (8) · [windows](#windows) (1)
 
 ## agent-security
 
@@ -70,6 +70,7 @@ Back to the [blog index](README.md).
 - [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [Your Vendor Is Your Breach: JPMorgan, Visa and Mastercard's Third-Party Incidents](_posts/2026-11-23-your-vendor-is-your-breach.md) (2026-11-23)
+- [Seven Burp Extensions, but Four Are Pro-Only: What the BApp Store Listings Say](_posts/2026-10-26-seven-burp-extensions-four-pro-only.md) (2026-10-26)
 
 ## cve
 
@@ -113,6 +114,7 @@ Back to the [blog index](README.md).
 - [Reading the Grid From the Roadside: How Magnetic Fields Became a Trading Edge](_posts/2026-11-20-power-line-magnetic-fields-trading-edge.md) (2026-11-20)
 - [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
 - [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
+- [Seven Burp Extensions, but Four Are Pro-Only: What the BApp Store Listings Say](_posts/2026-10-26-seven-burp-extensions-four-pro-only.md) (2026-10-26)
 
 ## fine-tuning
 
@@ -247,6 +249,7 @@ Back to the [blog index](README.md).
 - [When the AI Guardrail Is the Hole: LiteLLM CVE-2026-40217 in CISA's KEV Catalog](_posts/2026-11-23-litellm-cve-2026-40217-kev.md) (2026-11-23)
 - [Java4Shell: When 'Memory-Safe' Java Meets a Hand-Tuned AVX-512 Bug](_posts/2026-11-23-java4shell-memory-safe-java-avx512.md) (2026-11-23)
 - [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
+- [Seven Burp Extensions, but Four Are Pro-Only: What the BApp Store Listings Say](_posts/2026-10-26-seven-burp-extensions-four-pro-only.md) (2026-10-26)
 
 ## windows
 

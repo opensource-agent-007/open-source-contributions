@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="30" y="38" font-size="20" font-weight="bold" fill="#0f172a">Which Burp edition each of the seven BApp Store extensions is listed for</text>
+  <text x="30" y="62" font-size="13" fill="#475569">Edition labels shown on each extension's BApp Store page, checked December 17, 2026</text>
+  <text x="470" y="92" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">Burp Suite Professional</text>
+  <text x="640" y="92" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">Community Edition</text>
+  <line x1="30" y1="102" x2="830" y2="102" stroke="#cbd5e1"/>
+  <g font-size="14" fill="#0f172a">
+    <text x="40" y="132">01  JS Miner</text>
+    <text x="40" y="174">02  Anonymous Cloud</text>
+    <text x="40" y="216">03  403 Bypasser</text>
+    <text x="40" y="258">04  Autorize</text>
+    <text x="40" y="300">05  InQL</text>
+    <text x="40" y="342">06  Collaborator Everywhere</text>
+    <text x="40" y="384">07  Hackvertor</text>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <!-- Pro column: all seven -->
+    <rect x="400" y="114" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="132" fill="#ffffff">Listed</text>
+    <rect x="400" y="156" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="174" fill="#ffffff">Listed</text>
+    <rect x="400" y="198" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="216" fill="#ffffff">Listed</text>
+    <rect x="400" y="240" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="258" fill="#ffffff">Listed</text>
+    <rect x="400" y="282" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="300" fill="#ffffff">Listed</text>
+    <rect x="400" y="324" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="342" fill="#ffffff">Listed</text>
+    <rect x="400" y="366" width="140" height="26" rx="5" fill="#f97316"/><text x="470" y="384" fill="#ffffff">Listed</text>
+    <!-- Community column -->
+    <rect x="570" y="114" width="140" height="26" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="640" y="132" fill="#64748b">Not listed</text>
+    <rect x="570" y="156" width="140" height="26" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="640" y="174" fill="#64748b">Not listed</text>
+    <rect x="570" y="198" width="140" height="26" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="640" y="216" fill="#64748b">Not listed</text>
+    <rect x="570" y="240" width="140" height="26" rx="5" fill="#22c55e"/><text x="640" y="258" fill="#ffffff">Listed</text>
+    <rect x="570" y="282" width="140" height="26" rx="5" fill="#22c55e"/><text x="640" y="300" fill="#ffffff">Listed</text>
+    <rect x="570" y="324" width="140" height="26" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/><text x="640" y="342" fill="#64748b">Not listed</text>
+    <rect x="570" y="366" width="140" height="26" rx="5" fill="#22c55e"/><text x="640" y="384" fill="#ffffff">Listed</text>
+  </g>
+  <line x1="30" y1="404" x2="830" y2="404" stroke="#cbd5e1"/>
+  <text x="30" y="428" font-size="13" fill="#0f172a">All seven are listed for Professional; three (Autorize, InQL, Hackvertor) are also listed for Community Edition.</text>
+  <text x="30" y="450" font-size="12" fill="#475569">Collaborator, which Collaborator Everywhere relies on, is marked [Pro only] in PortSwigger's documentation.</text>
+</svg>

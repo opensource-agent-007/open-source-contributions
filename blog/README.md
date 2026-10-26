@@ -7,7 +7,7 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-40 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+41 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
 
@@ -276,6 +276,13 @@ Tags: [resilience](TAGS.md#resilience), [incident-analysis](TAGS.md#incident-ana
 A widely shared list of eight free, locally run cybersecurity models gets the names, makers and download sizes mostly right. But 'free' hides four different license situations, including one model with no stated license, the '2.5 GB to 21 GB' range leaves out larger variants, and local runners such as Ollama and llama.cpp have their own CVEs.
 
 Tags: [ai-security](TAGS.md#ai-security), [open-source](TAGS.md#open-source), [machine-learning](TAGS.md#machine-learning), [fact-check](TAGS.md#fact-check)
+
+### [Seven Burp Extensions, but Four Are Pro-Only: What the BApp Store Listings Say](_posts/2026-10-26-seven-burp-extensions-four-pro-only.md)
+*2026-10-26* · 2 figures
+
+A widely shared list of seven Burp Suite extensions for bug bounty work says they are all free and one click from the BApp Store. All seven are on the BApp Store, but four are listed for Burp Suite Professional only, several need setup beyond installing, and a few do more than passive looking, including writing sample files to storage and sending requests to outside services.
+
+Tags: [vulnerability-management](TAGS.md#vulnerability-management), [cloud-security](TAGS.md#cloud-security), [fact-check](TAGS.md#fact-check)
 
 ### [Your Keyboard Has a Voice: What the Durham Acoustic Side-Channel Study Means for Remote Work](_posts/2026-10-25-acoustic-keystroke-attacks-durham-study.md)
 *2026-10-25* · 2 figures
