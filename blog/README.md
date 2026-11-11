@@ -7,7 +7,7 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-39 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+40 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
 
@@ -269,6 +269,13 @@ Tags: [deception](TAGS.md#deception), [ai-security](TAGS.md#ai-security), [detec
 Four bank failures in November, four different causes, one lesson about hidden concentration in brands, data centres and payment rails.
 
 Tags: [resilience](TAGS.md#resilience), [incident-analysis](TAGS.md#incident-analysis)
+
+### [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md)
+*2026-11-11* · 2 figures
+
+A widely shared list of eight free, locally run cybersecurity models gets the names, makers and download sizes mostly right. But 'free' hides four different license situations, including one model with no stated license, the '2.5 GB to 21 GB' range leaves out larger variants, and local runners such as Ollama and llama.cpp have their own CVEs.
+
+Tags: [ai-security](TAGS.md#ai-security), [open-source](TAGS.md#open-source), [machine-learning](TAGS.md#machine-learning), [fact-check](TAGS.md#fact-check)
 
 ### [Your Keyboard Has a Voice: What the Durham Acoustic Side-Channel Study Means for Remote Work](_posts/2026-10-25-acoustic-keystroke-attacks-durham-study.md)
 *2026-10-25* · 2 figures

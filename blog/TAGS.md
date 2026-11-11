@@ -2,7 +2,7 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (3) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (12) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (7) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (9) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (3) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (13) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (2) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (2) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (7) · [windows](#windows) (1)
 
 ## agent-security
 
@@ -51,6 +51,7 @@ Back to the [blog index](README.md).
 - [Java4Shell: When 'Memory-Safe' Java Meets a Hand-Tuned AVX-512 Bug](_posts/2026-11-23-java4shell-memory-safe-java-avx512.md) (2026-11-23)
 - [The Survey That Looked Like an Attack: RunPod's MCP Server and Prompt Injection by Accident](_posts/2026-11-22-runpod-mcp-survey-prompt-injection.md) (2026-11-22)
 - [Honeytokens Catch AI Attackers: Why a Fake password.txt Works](_posts/2026-11-13-honeytokens-catch-ai-attackers.md) (2026-11-13)
+- [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
 
 ## alternative-data
 
@@ -111,6 +112,7 @@ Back to the [blog index](README.md).
 - [What Anthropic Actually Reported About Unintended Claude Actions, and What It Did Not](_posts/2026-11-23-anthropic-unintended-model-actions.md) (2026-11-23)
 - [Reading the Grid From the Roadside: How Magnetic Fields Became a Trading Edge](_posts/2026-11-20-power-line-magnetic-fields-trading-edge.md) (2026-11-20)
 - [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
+- [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
 
 ## fine-tuning
 
@@ -158,6 +160,7 @@ Back to the [blog index](README.md).
 ## machine-learning
 
 - [A 65B Model on One GPU: LoRA vs QLoRA vs AdaLoRA Explained](_posts/2026-11-15-lora-qlora-adalora-65b-one-gpu.md) (2026-11-15)
+- [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
 
 ## mathematics
 
@@ -182,6 +185,7 @@ Back to the [blog index](README.md).
 
 ## open-source
 
+- [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
 - [Everyone Is a Hero Until Production Breaks: The Accountability Gap in Free AI Clones](_posts/2026-10-17-ai-clones-accountability-gap.md) (2026-10-17)
 
 ## phishing
