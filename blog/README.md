@@ -7,7 +7,7 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-38 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+39 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
 
@@ -227,6 +227,13 @@ Tags: [alternative-data](TAGS.md#alternative-data), [fact-check](TAGS.md#fact-ch
 A podcast clip claims eight-figure data sales to AI labs. What is unverified, what the market data shows, and why benchmarks are a sales tool.
 
 Tags: [ai-economics](TAGS.md#ai-economics), [evals](TAGS.md#evals)
+
+### [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md)
+*2026-11-15* · 3 figures
+
+HexBrain puts publicly disclosed HackerOne reports on one interactive map, with write-ups, a CVE library that marks exploited CVEs in red, and bypass and payload libraries, and it is free. The site checks out. 'Every publicly disclosed HackerOne report' is the builder's claim, the source dataset calls itself a list of top reports, and the write-ups are not all stored.
+
+Tags: [vulnerability-management](TAGS.md#vulnerability-management), [cve](TAGS.md#cve), [cisa-kev](TAGS.md#cisa-kev), [fact-check](TAGS.md#fact-check)
 
 ### [A 65B Model on One GPU: LoRA vs QLoRA vs AdaLoRA Explained](_posts/2026-11-15-lora-qlora-adalora-65b-one-gpu.md)
 *2026-11-15* · 3 figures

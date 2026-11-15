@@ -2,7 +2,7 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (3) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (11) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (6) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (3) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (12) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (7) · [windows](#windows) (1)
 
 ## agent-security
 
@@ -62,6 +62,7 @@ Back to the [blog index](README.md).
 
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
 - [When the AI Guardrail Is the Hole: LiteLLM CVE-2026-40217 in CISA's KEV Catalog](_posts/2026-11-23-litellm-cve-2026-40217-kev.md) (2026-11-23)
+- [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
 
 ## cloud-security
 
@@ -74,6 +75,7 @@ Back to the [blog index](README.md).
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
 - [When the AI Guardrail Is the Hole: LiteLLM CVE-2026-40217 in CISA's KEV Catalog](_posts/2026-11-23-litellm-cve-2026-40217-kev.md) (2026-11-23)
 - [Java4Shell: When 'Memory-Safe' Java Meets a Hand-Tuned AVX-512 Bug](_posts/2026-11-23-java4shell-memory-safe-java-avx512.md) (2026-11-23)
+- [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
 
 ## data-breach
 
@@ -108,6 +110,7 @@ Back to the [blog index](README.md).
 - [The November Outage Wave Was Real. The AI Doomsday Was Not.](_posts/2026-11-24-november-outage-wave-not-ai-doomsday.md) (2026-11-24)
 - [What Anthropic Actually Reported About Unintended Claude Actions, and What It Did Not](_posts/2026-11-23-anthropic-unintended-model-actions.md) (2026-11-23)
 - [Reading the Grid From the Roadside: How Magnetic Fields Became a Trading Edge](_posts/2026-11-20-power-line-magnetic-fields-trading-edge.md) (2026-11-20)
+- [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
 
 ## fine-tuning
 
@@ -239,6 +242,7 @@ Back to the [blog index](README.md).
 - [The November Outage Wave Was Real. The AI Doomsday Was Not.](_posts/2026-11-24-november-outage-wave-not-ai-doomsday.md) (2026-11-24)
 - [When the AI Guardrail Is the Hole: LiteLLM CVE-2026-40217 in CISA's KEV Catalog](_posts/2026-11-23-litellm-cve-2026-40217-kev.md) (2026-11-23)
 - [Java4Shell: When 'Memory-Safe' Java Meets a Hand-Tuned AVX-512 Bug](_posts/2026-11-23-java4shell-memory-safe-java-avx512.md) (2026-11-23)
+- [15,000 Reports on One Map: What HexBrain Holds, and What 'Every' Leaves Out](_posts/2026-11-15-hexbrain-hackerone-map.md) (2026-11-15)
 
 ## windows
 
