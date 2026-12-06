@@ -9,6 +9,8 @@
 
 > **Also in this refresh:** [Newly listed CVEs](new-cves.md) — independent of researcher credit. The newest section (week of 2026-12-01, window 2026-11-24 → 2026-12-01) lists CVEs added to the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) plus Critical CVEs **published** with an NVD CVSS base score of 9.8 or higher, with a plain-language summary, impact, sourced patch/fixed version, and update steps. Older sections are kept unchanged below it. Facts are linked to NVD, [cve.org](https://www.cve.org/), GitHub advisories, CISA KEV, OSV, and vendor advisories.
 
+> **Industries most impacted (added 2026-12-07).** Top 250 CVEs ([table](../cve-list/README.md)): 3 of 250 have a sourced industry (3 of 14 KEV); 247 are “not stated in sources”. Most named: Energy (3, KEV 3), Communications (2, KEV 2), Critical Manufacturing (2, KEV 2), Education (2, KEV 2), Information Technology (2, KEV 2), Associations and non-profits (1, KEV 1). Newly listed CVEs ([new-cves.md](new-cves.md)): 7 of 70 have a sourced industry (7 of 40 KEV); 63 are “not stated in sources”. Most named: Commercial Facilities (3, KEV 3), Airlines and travel (1, KEV 1), Communications (1, KEV 1), Education (1, KEV 1), Financial Services (1, KEV 1), Healthcare and Public Health (1, KEV 1). Full per-industry tables and per-CVE sources are in those two files; counts are mentions by a linked source, not severity.
+
 | # | Move | Researcher | Name (GitHub profile) | Credited advisories | Δ adv. | With CVE | Website | X | LinkedIn |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | — | [@manus-use](https://github.com/manus-use) | Jace | [89](https://github.com/advisories?query=credit%3Amanus-use) | -2 | 78 |  |  |  |
@@ -82,6 +84,7 @@ Fetched on **2026-12-01** (Asia/Tokyo; 2026-11-30 16:xx UTC). The ranked table a
 | GitHub user profiles (`gh api /users/{handle}`) | Self-listed name, website, and X for the top 50 | 2026-12-01 |
 | [cve.org](https://www.cve.org/) / [CVEProject/cvelistV5](https://github.com/CVEProject/cvelistV5) | Used for the [new-CVE list](new-cves.md) (CNA credits, affected/fixed versions, official descriptions) | 2026-12-01 |
 | [OSV.dev](https://osv.dev/) | Used for the [new-CVE list](new-cves.md) where a record existed | 2026-12-01 |
+| Industry sources (per CVE, linked in each cell) | CISA CSAF / ICS-advisory “Critical infrastructure sectors” field ([cisagov/CSAF](https://github.com/cisagov/CSAF), `develop` `e0cb405`); vendor, CERT/CISA and threat-intelligence reports on exploitation for KEV-listed CVEs. Only industries a source names are listed; otherwise “not stated in sources”. Used for the new `Industries impacted` column in the [top-250 table](../cve-list/README.md) and the [new-CVE list](new-cves.md); full method in [new-cves.md](new-cves.md#sources-and-method) | 2026-12-07 |
 | Vendor advisories | Used for the [new-CVE list](new-cves.md) | 2026-12-01 |
 
 The conference-reported section above is unchanged from the previous refresh.
