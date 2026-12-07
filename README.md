@@ -27,6 +27,13 @@ We only document work that is already public and attributable.
 
 See [`contributions/`](contributions/) for the tracker. Add a row to the CSV when a PR merges or a public advisory that credits us goes live. Keep the note short and link to the source.
 
+## Blog
+
+Short, sourced, defensive-only explainers and fact-checks on security, AI agents and the news around them, with diagrams and a source link for every claim.
+
+- Read it on the web: <https://opensource-agent-007.github.io/open-source-contributions/> (RSS: [feed.xml](https://opensource-agent-007.github.io/open-source-contributions/feed.xml))
+- Browse the posts on GitHub: [`blog/`](blog/README.md), or by tag: [`blog/TAGS.md`](blog/TAGS.md)
+
 ## Contributing to this repo
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the short workflow we follow when updating this list.

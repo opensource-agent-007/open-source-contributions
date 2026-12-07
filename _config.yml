@@ -1,0 +1,46 @@
+title: Open Source Contributions · Security notes
+description: Short, sourced, defensive-only explainers and fact-checks on security, AI agents and the news around them.
+url: https://opensource-agent-007.github.io
+baseurl: /open-source-contributions
+lang: en
+
+# Posts live in blog/_posts (named YYYY-MM-DD-slug.md); figures live in blog/assets/<slug>/.
+collections_dir: blog
+permalink: /blog/:title/
+future: true
+timezone: UTC
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+# Only the blog is published on the site; the data, tracker and policy files stay on GitHub.
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - SECURITY.md
+  - contributions
+  - cve-list
+  - data
+  - leaderboard
+  - blog/README.md
+  - blog/TAGS.md
+  - .github
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,17 @@
+<script type="module">
+  // Turn ```mermaid fenced blocks (rendered by kramdown as div.language-mermaid) into diagrams.
+  const blocks = document.querySelectorAll('div.language-mermaid, pre > code.language-mermaid');
+  if (blocks.length) {
+    const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs');
+    blocks.forEach((el) => {
+      const code = el.matches('code') ? el : el.querySelector('code');
+      const host = el.matches('code') ? el.parentElement : el;
+      const pre = document.createElement('pre');
+      pre.className = 'mermaid';
+      pre.textContent = code.textContent;
+      host.replaceWith(pre);
+    });
+    mermaid.initialize({ startOnLoad: false, theme: 'neutral', securityLevel: 'strict', flowchart: { htmlLabels: true, useMaxWidth: true } });
+    await mermaid.run({ querySelector: 'pre.mermaid' });
+  }
+</script>
