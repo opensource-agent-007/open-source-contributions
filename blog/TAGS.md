@@ -2,10 +2,11 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (4) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (6) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (1) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (1) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (2) · [fact-check](#fact-check) (7) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (2) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (1) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (3) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (5) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (7) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (1) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (2) · [fact-check](#fact-check) (8) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (2) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (3) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (5) · [windows](#windows) (1)
 
 ## agent-security
 
+- [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [What Anthropic Actually Reported About Unintended Claude Actions, and What It Did Not](_posts/2026-11-23-anthropic-unintended-model-actions.md) (2026-11-23)
 - [Your Firewall Wasn't Built for AI Agents: Understand First, Then Control](_posts/2026-11-23-firewall-not-built-for-ai-agents.md) (2026-11-23)
 - [From Where It Can Go to What It Can Do: Destination Fencing Is Not Agent Control](_posts/2026-11-23-destination-fencing-is-not-agent-control.md) (2026-11-23)
@@ -42,6 +43,7 @@ Back to the [blog index](README.md).
 
 ## ai-security
 
+- [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
 - [The November Outage Wave Was Real. The AI Doomsday Was Not.](_posts/2026-11-24-november-outage-wave-not-ai-doomsday.md) (2026-11-24)
 - [AI-Assisted Is Not Autonomous: What Is Confirmed About the European Commission Attack](_posts/2026-11-23-ai-assisted-not-autonomous-ec-attack.md) (2026-11-23)
@@ -76,6 +78,7 @@ Back to the [blog index](README.md).
 
 ## deception
 
+- [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Honeytokens Catch AI Attackers: Why a Fake password.txt Works](_posts/2026-11-13-honeytokens-catch-ai-attackers.md) (2026-11-13)
 
 ## detection-engineering
@@ -90,6 +93,7 @@ Back to the [blog index](README.md).
 
 ## fact-check
 
+- [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Two 53-Digit Numbers on X: What a Matroid Disproof Shows, and What 'Solved' Must Mean](_posts/2026-11-26-matroid-disproof-what-solved-means.md) (2026-11-26)
 - [Seat Maps, Ghost Jobs and Oil-Tank Shadows: What AI Agents Add to Old Alternative-Data Trades](_posts/2026-11-26-seat-maps-ghost-jobs-oil-tank-shadows.md) (2026-11-26)
 - [Instagram Doesn't Need Your Mic: Where the Same-Wi-Fi Story Goes Too Far](_posts/2026-11-25-instagram-mic-meta-pixel-same-wifi.md) (2026-11-25)
@@ -181,6 +185,7 @@ Back to the [blog index](README.md).
 
 ## prompt-injection
 
+- [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [The Survey That Looked Like an Attack: RunPod's MCP Server and Prompt Injection by Accident](_posts/2026-11-22-runpod-mcp-survey-prompt-injection.md) (2026-11-22)
 
 ## regulation

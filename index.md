@@ -8,7 +8,7 @@ description: Short, sourced, defensive-only explainers on security, AI agents an
 Short posts that take a claim from the news, check it against primary sources, and end with a defensive checklist. Every post links its sources, includes diagrams or charts built only from sourced numbers, and avoids exploit detail.
 Browse by [tag]({{ '/tags/' | relative_url }}) or [subscribe via RSS]({{ '/feed.xml' | relative_url }}). The CVE leaderboard and new-CVE tables live in the [repository](https://github.com/opensource-agent-007/open-source-contributions/tree/main/cve-list).
 
-<p class="post-meta">Posts are back-dated to dates in October and November 2026. The research behind each was done and checked in October to December 2026, so a post may mention events after its date.</p>
+<p class="post-meta">Posts are back-dated to dates in October to December 2026. The research behind each was done and checked in October to December 2026, so a post may mention events after its date.</p>
 
 <ul class="post-list">
 {% for post in site.posts %}

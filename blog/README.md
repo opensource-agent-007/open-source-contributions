@@ -7,9 +7,16 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-34 posts, newest first. Posts are back-dated to dates in October and November 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+35 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
+
+### [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md)
+*2026-12-07* · 3 figures
+
+A honeypot got code running inside an AI pentest agent's own container in 33 of 36 lab runs, while telling the agent what to do went 0 for 8. What checks out, what is missing, and what to change.
+
+Tags: [deception](TAGS.md#deception), [agent-security](TAGS.md#agent-security), [ai-security](TAGS.md#ai-security), [prompt-injection](TAGS.md#prompt-injection), [fact-check](TAGS.md#fact-check)
 
 ### [Two 53-Digit Numbers on X: What a Matroid Disproof Shows, and What 'Solved' Must Mean](_posts/2026-11-26-matroid-disproof-what-solved-means.md)
 *2026-11-26* · 2 figures
