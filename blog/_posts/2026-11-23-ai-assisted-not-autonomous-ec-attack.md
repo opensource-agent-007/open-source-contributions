@@ -22,7 +22,7 @@ Credit: this post was prompted by [@then0madicit](https://www.instagram.com/then
 The European Commission detected a cyberattack on October 22, 2026, and confirmed it on October 26, according to Commission spokesperson Thomas Regnier, as reported by SecurityWeek on November 20 ([SecurityWeek](https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/)). "As a protective and preventive measure, we temporarily took down several applications, and most of them have since then been restored," Regnier said.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: European Commission cyberattack timeline
   accDescr: Attack detected October 22, confirmed October 26. CERT-EU warned about the ARTEX tool on November 5. SecurityWeek reported the confirmation of an AI-assisted attack on November 20. On November 23 the Commission confirmed a leak of EU Academy user data.
   A["Oct 22: attack detected"] --> B["Oct 26: Commission confirms"] --> C["Nov 5: CERT-EU warns about the ARTEX platform"] --> D["Nov 20: SecurityWeek reports AI tool was used"] --> E["Nov 23: EU Academy personal-data leak confirmed"]

@@ -38,7 +38,7 @@ NIST's Cybersecurity Framework 2.0 builds the same idea into its outcomes. It ex
 The reel is aimed at people starting out, and that's the right audience. Engineers new to security often arrive with a checklist mindset: every finding is a bug, every bug must be fixed, every system deserves the strictest settings. That instinct is honourable, but it doesn't scale, and it can make security the team that says no to everything.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: From finding to decision
   accDescr: A security finding is judged by the business question first: what does the system do and what happens if it fails or leaks. The answer decides whether to fix it now, fix it later or formally accept the risk.
   F["Security finding"] --> Q["What does this system do for the business, and what if it fails or leaks?"]

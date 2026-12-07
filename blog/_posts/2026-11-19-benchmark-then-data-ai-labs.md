@@ -40,7 +40,7 @@ Those are big numbers for companies with sales teams and expert networks. They d
 The more interesting idea in the clip — benchmark first, then sell data — is well supported, just at the company level rather than the individual level.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: The benchmark-then-data loop
   accDescr: A benchmark shows where a lab's model falls short; experts write data aimed at those failures; the lab retrains and tests again, which is the loop Mercor's research team is built around.
   B["Publish a benchmark"] --> F["It shows where a lab's model fails"] --> D["Experts write data aimed at those failures"] --> R["Lab retrains the model"] --> T["Test again on the benchmark"]

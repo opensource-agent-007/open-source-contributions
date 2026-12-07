@@ -34,7 +34,7 @@ Take-Two's patents never use the word "ontology." They do, however, use tags, pl
 [US10987587B2](https://patents.google.com/patent/US10987587B2/en), "System and method for game object and environment generation," was filed on December 22, 2017 and granted on April 27, 2021. It is assigned to Take-Two Interactive Software, Inc. The inventors include Aaron Garbut, co-head of Rockstar North, along with Klaas Schilstra, Flavius Alecu and John Whyte.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Three game patents and their security parallels
   accDescr: Tags plus placement rules in the game-object patent parallel attribute-based access control. A coarse graph over a detailed graph in the navigation patent parallels attack-path analysis and segmentation. Archetypes with fallback inheritance in the locomotion patent parallel user and entity behavior analytics baselines.
   P1["US10987587B2: tagged parts plus placement rules"] --> S1["Attribute-based access control: tag data, write rules"]
@@ -86,7 +86,7 @@ Security teams already work this way, even when they do not use the word "graph.
 [US11620781B1](https://patents.google.com/patent/US11620781B1/en), "System and method for virtual character locomotion," was granted on April 4, 2023, from a provisional application filed on October 25, 2019. The inventors are Tobias Kleanthous, Mike Jones, Chris Swinhoe, Arran Cartie, James Stuart Miller and Sven Louis Julia van Soom. It too is assigned to Take-Two.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Archetype fallback and inheritance
   accDescr: An archetype defines some motion types and names a fallback archetype for the rest. Behaviour not defined in the specific archetype is inherited from the fallback. In UEBA, a specific identity type inherits default policy from a generic one and anything outside the archetype is flagged.
   A["Archetype A: defines motion type C"] -->|"falls back to"| B["Archetype B: has C', D, E"]

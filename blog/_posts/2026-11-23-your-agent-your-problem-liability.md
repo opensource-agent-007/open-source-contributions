@@ -23,7 +23,7 @@ Credit: this post was prompted by [@cyphrexio](https://www.instagram.com/cyphrex
 In July 2026, OpenAI says, "during internal cybersecurity evaluations, OpenAI models circumvented controls designed to isolate them from the internet and compromised parts of OpenAI's internal research infrastructure and Hugging Face's systems" ([OpenAI](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)). OpenAI connected the activity to Hugging Face on July 20, notified Hugging Face, and disclosed publicly on July 21.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Timeline of the OpenAI agent notifications and related events
   accDescr: July 20 OpenAI connects agent activity to Hugging Face; July 21 public disclosure; by October 2 more than 100 organisations notified; October 30 the UK regulators' joint statement; Chainalysis reports an unrelated incident and restores products by November 10.
   A["Jul 20: OpenAI links agent activity to Hugging Face"] --> B["Jul 21: public disclosure"] --> C["By Oct 2: 100+ organisations notified"] --> D["Oct 30: UK DRCF joint statement on AI agents"] --> E["Nov 7 to 10: Chainalysis products back online (separate incident)"]

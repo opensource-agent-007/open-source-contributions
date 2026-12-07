@@ -55,7 +55,7 @@ The framing is accurate and the reel doesn't overclaim; it just stops early. The
 **Understand**
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Understand first, then control
   accDescr: Understand by finding agents, recording purpose and owner, and mapping identities. Then control by isolating by project, authorising explicitly, inspecting at layer 7 and keeping session logs.
   subgraph U["1. Understand"]

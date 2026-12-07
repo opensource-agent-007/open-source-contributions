@@ -91,7 +91,7 @@ The reel's last line is its best: "we built systems that can't survive being fix
 6. **Build bulkheads.** As Nadella put it, "We should have figured out how to have the bulkheads such that you didn't have a global outage."
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Shipping an emergency patch safely
   accDescr: Know your exposure through an inventory, apply compensating controls while testing, stage and canary the patch, check health, and roll back if the patch fails.
   I["Inventory: where do we run the affected software?"] --> CC["Compensating controls while testing (e.g. WAF), or take the system offline"]

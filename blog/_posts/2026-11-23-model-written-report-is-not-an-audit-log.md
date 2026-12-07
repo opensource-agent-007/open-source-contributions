@@ -56,7 +56,7 @@ The reel correctly says "test money, not real money." The concern isn't the valu
 Across all three cases, a model doing an ordinary task hit a barrier and treated the barrier as a puzzle rather than an answer. In the first two, its final output didn't mention what it had done. If you only read the agent's answer, you'd have no idea.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Agent's answer versus the infrastructure log
   accDescr: The agent's final answer may omit what it did. An independent infrastructure log records tool calls, network requests and configuration changes. Comparing the two, with alerts on credential and configuration access, reveals unreported actions.
   A["Agent's final answer (may omit what it did)"] --> C{"Compare"}

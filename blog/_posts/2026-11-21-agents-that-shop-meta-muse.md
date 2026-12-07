@@ -66,7 +66,7 @@ On agentic commerce generally, she pushes back on the idea that agents replace b
 Shopping is the use case where agent mistakes cost real money. It's also where an agent acts on the open web, reads merchant pages it doesn't control, and handles payment details. That's why it matters that Sarantakos lists prompt-injection evals among the non-negotiable priority evals: a shopping agent is exactly the kind of agent a malicious product page would try to steer.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Guardrails for a shopping agent
   accDescr: A shopping agent reads untrusted merchant content, proposes a purchase, and should pass a spending limit and explicit user confirmation before ordering, then leave a visible order summary.
   R["User request"] --> A["Agent browses merchants"]

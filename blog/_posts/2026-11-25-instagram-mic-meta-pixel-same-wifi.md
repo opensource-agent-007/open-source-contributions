@@ -28,7 +28,7 @@ Second, the social graph. If you and your friend "are connected to the same Wi-F
 **Mosseri's denial.** In October 2025, Mosseri posted a video to dispel the myth that Instagram secretly listens to users to target ads ([TechCrunch](https://techcrunch.com/2025/10/01/instagram-head-says-company-is-not-using-your-microphone-to-listen-to-you-with-ai-data-it-wont-need-to/)). The reel takes him at his word and explains why the mic would be unnecessary — a more useful framing than either blind trust or conspiracy.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: What is documented about the Meta Pixel and what is not
   accDescr: A site that runs the Meta Pixel sends Meta the pixel ID, cookie, page and browser information, IP address and possibly a hashed email with Advanced Matching, whether or not the Instagram app is open. The step from same Wi-Fi to your social graph is not documented.
   V["Friend visits a site running the Meta Pixel"] --> P["Pixel sends: IP, browser info, page, Meta cookie, clicks; hashed email only with Advanced Matching"]

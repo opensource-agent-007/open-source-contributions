@@ -26,7 +26,7 @@ Every high-voltage power line is a broadcast. Current flowing through a conducto
 The company was Genscape, based in Louisville, Kentucky. In October 2013 it launched a service called Transmission RT, which it described as an "expansive network of electromagnetic frequency (EMF) monitors" providing "up-to-the-minute data on over 1,500 EHV transmission lines across the U.S." — extra-high-voltage lines, the backbone of the grid ([PRWeb, October 10, 2013](https://www.prweb.com/releases/genscape_transmission_rt_service_offers_real_time_transmission_congestion_and_flow_data_to_identify_power_price_impacts/prweb11216261.htm); [Windpower Engineering, October 30, 2013](https://www.windpowerengineering.com/genscape-transmission-rt-service-offers-real-time-transmission-congestion-flow-data-identify-power-price-impacts/)). The live map showed each line's status and flow direction, outages, reversals and return-to-service, with more than ten years of historical flow data behind it.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: From power-line current to a trading signal
   accDescr: Current in a high-voltage line produces a magnetic field. Roadside electromagnetic sensors measure it, models infer flow magnitude and direction, and the result is delivered to traders as real-time congestion data.
   L["Current in a high-voltage line"] --> F["Magnetic field around the line"] --> S["Nearby EMF sensor"] --> M["Sensing plus modelling: magnitude, direction, unmonitored flows"] --> D["Real-time line status and flow data"] --> T["Early read on congestion and price separation"]

@@ -20,7 +20,7 @@ Credit: this post was prompted by [@frameby_me_](https://www.instagram.com/frame
 On November 20, 2026, Amazon Threat Intelligence published "Chinese-nexus actor's Cairn AI agents found a zero-day on their own" ([AWS Security Blog](https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/)).
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Cairn report and MONAI Label patch timeline
   accDescr: Amazon found an unauthenticated Cairn server on September 10. MONAI Label published an advisory on November 18. Amazon published its report on November 20. Version 0.8.6 was released on November 21 Pacific. CISA added the CVE to the KEV catalog on November 23. Versions 0.8.7 and 0.8.8 shipped on November 25 UTC.
   A["Sep 10: Amazon finds an open Cairn server"] --> B["Nov 18: MONAI Label advisory GHSA-qc22-rmgc-vg94"] --> C["Nov 20: Amazon publishes its report"] --> D["Nov 21 (PT): 0.8.6 released"] --> E["Nov 23: CISA KEV adds CVE-2026-133968"] --> F["Nov 25 (UTC): 0.8.7 and 0.8.8 released"]
@@ -73,7 +73,7 @@ The other lesson is quieter. The agents failed against properly secured systems 
 **If you run MONAI Label:**
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: MONAI Label upgrade path
   accDescr: Versions up to and including 0.8.5 are affected by the path traversal. Version 0.8.6 patches it. Versions 0.8.7 and 0.8.8 fix further remote code execution flaws, so the target is 0.8.8 or later.
   V0["0.8.5 and earlier: path traversal (CVE-2026-133968)"] --> V6["0.8.6: path traversal fixed"] --> V7["0.8.7: RCE via client-supplied bundle_path fixed"] --> V8["0.8.8: RCE via request values in bundle inference and training fixed"]

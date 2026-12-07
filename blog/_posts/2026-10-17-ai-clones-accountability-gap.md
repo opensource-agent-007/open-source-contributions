@@ -30,7 +30,7 @@ The same month, he was much more careful on Hacker News: "I wasn't ready to post
 **The hype was real.** These projects went viral, and "free Adobe" was a common reaction.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: The accountability gap between a commercial licence and a free project
   accDescr: A commercial licence comes with support, service commitments and a party you can hold responsible. A free project usually has none of these and says so, as the FigCraft sharing terms show: no backups you can rely on, no uptime promise, unencrypted storage, deletion after 30 days unopened.
   subgraph P["Commercial licence"]

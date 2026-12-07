@@ -34,7 +34,7 @@ JPMorgan and Visa both said the incidents were unrelated to the technology disru
 A group calling itself n0n listed all three companies on its leak site on November 16 and posted material it attributed to them ([Star-Advertiser/Reuters](https://www.staradvertiser.com/2026/11/19/breaking-news/jpmorgan-visa-mastercard-report-cyberattacks-on-vendors/)). Reuters said it could not verify the material. SOCRadar told Cybersecurity Dive it saw the posts but had not independently confirmed n0n carried out the attacks, and Sophos's Rafe Pilling said some of the group's claims about major brands "need to be treated with caution" ([Cybersecurity Dive](https://www.cybersecuritydive.com/news/jpmorgan-visa-customer-data-leaked-third-party-hacks/875333/)).
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Suspected vendor access path, not confirmed
   accDescr: According to BleepingComputer, attackers used compromised Qubole credentials between October 14 and 26 to reach customers' AWS environments through IAM roles customers had granted Qubole. Whether Qubole was the vendor for any of the three companies is not confirmed.
   A["Compromised vendor credentials (Qubole suspected)"] --> B["Standing cross-account IAM role granted to the vendor"] --> C["Customer cloud environment"] --> D["Marketing data: names and email addresses"] --> E["Phishing fuel for customers"]

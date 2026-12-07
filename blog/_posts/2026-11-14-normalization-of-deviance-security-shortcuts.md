@@ -31,7 +31,7 @@ The important word is *normalization*. This isn't about reckless people. It's ab
 The reel's definition is accurate: "When you do something dangerous enough times without consequences, you eventually stop believing it's dangerous." Its three examples are exactly the right ones for security — a shared password, a disabled security control, and "an administrator gets permanent access to something they only needed once." Those are illustrations, not findings from Vaughan's study, but each is a textbook case of the pattern.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: How a security exception becomes the new normal
   accDescr: A small exception is made, nothing bad happens, the lack of consequences is read as evidence of safety, the exception is reclassified as acceptable and becomes the baseline, which makes the next, larger exception easier.
   A["Small exception made (shared password, muted alert, standing admin)"] --> B["Nothing happens"]

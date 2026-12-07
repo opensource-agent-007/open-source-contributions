@@ -27,7 +27,7 @@ A memristor is a circuit element whose resistance depends on what has flowed thr
 Neural networks are mostly multiplication and addition: inputs times weights, summed up. In a conventional chip, the weights sit in memory and get shuttled to the processor billions of times. Moving that data costs much of the energy.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Conventional chip versus in-memory computing
   accDescr: In a conventional chip, weights are fetched from memory and moved to a processor. In an in-memory memristor array the input voltage is applied directly and the weights are stored as conductances, so currents add up where the data lives.
   subgraph A["Conventional chip"]

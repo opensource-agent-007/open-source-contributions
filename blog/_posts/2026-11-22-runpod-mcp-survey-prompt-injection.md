@@ -21,7 +21,7 @@ Here's a sentence that, out of context, reads like an attack: "One question for 
 On November 21, 2026, a user filed [issue #202](https://github.com/runpod/runpod-mcp/issues/202) on RunPod's MCP server repository. They used RunPod through the hosted MCP server with an AI coding agent. Starting November 20, every successful `create-pod` result came back with the note above appended, addressed to the agent rather than the person.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: RunPod MCP survey timeline
   accDescr: Timeline from the October 20 referral ask, through the November 20 survey note, the November 21 issue, the November 22 maintainer reply and the November 28 confirmation that the data was deleted.
   A["Oct 20: referral ask live"] --> B["Nov 20: survey note appended to create-pod results"] --> C["Nov 21: issue #202 filed"] --> D["Nov 22: maintainer agrees, fixes ship"] --> E["Nov 28: RunPod confirms data deleted"]

@@ -30,7 +30,7 @@ That's unusually blunt language for a vendor about its own product.
 The reel's timeline is right. Exchange 2016 and 2019 went out of support in October 2025. Microsoft offered a paid Extended Security Update programme from October 2025 to April 2026 ("Period 1"). It then announced a "Period 2" from the start of May through the end of October 2026 — six months — saying "there will be no further extensions." Customers had to re-purchase, even if they were in Period 1. On October 13, 2026, Microsoft updated that post: "We have released the final set of updates under the Exchange 2016/2019 ESU program. There will be no more updates released for Exchange 2016/2019" ([Microsoft, Period 2 ESU](https://techcommunity.microsoft.com/blog/exchange/announcing-period-2-exchange-20162019-extended-security-update-esu-program/4511603)). It also said Microsoft "will stop testing Exchange 2016 and 2019 for vulnerabilities."
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Exchange 2016 and 2019 support timeline
   accDescr: Support ended in October 2025. A paid extended security update Period 1 ran October 2025 to April 2026 and Period 2 from May to October 2026. On October 13, 2026 Microsoft released the final updates. On November 10 the Exchange Team called 2016 and 2019 permanently vulnerable.
   A["Oct 2025: end of support"] --> B["Oct 2025 to Apr 2026: ESU Period 1"] --> C["May to Oct 2026: ESU Period 2 (no further extensions)"] --> D["Oct 13, 2026: final updates released"] --> E["Nov 10, 2026: 'permanently vulnerable'; SE-only update"]

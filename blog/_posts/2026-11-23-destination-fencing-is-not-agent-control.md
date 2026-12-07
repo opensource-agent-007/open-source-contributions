@@ -37,7 +37,7 @@ He makes the same argument at more length in a Zentera webinar: "It's not enough
 The distinction in this post's title is the useful part.
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Destination control versus content control for an AI agent
   accDescr: With only a destination allowlist, an agent can reach an allowed service and ask it to do things on its behalf. With a mandatory layer 7 gateway, the content of each prompt, tool call and upload is inspected before it reaches the allowed destination.
   subgraph D["Destination control only"]

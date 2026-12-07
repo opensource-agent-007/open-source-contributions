@@ -51,7 +51,7 @@ It's also worth noting that both the paper and whitepaper come from Horizon3.ai,
 Here's the part the reel misses. Classic deception had two jobs: *distract* attackers from real assets, and *detect* them when they touch bait. With humans, the study's baseline showed deception cut real-risk targeting by 22% — the classic "defender benefit." With AI, that diversion effect was statistically absent. A parallelised agent "simply grabs the bait and the real risk."
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Deception against humans versus AI attackers
   accDescr: Against humans, deception both diverts attackers from real assets and detects them. Against AI attackers the study found no diversion effect, so deception works as detection only.
   subgraph H["Human attackers"]

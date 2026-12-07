@@ -25,7 +25,7 @@ Java's pitch for decades has been that it manages memory for you. You don't free
 On November 17, 2026, Oracle and the OpenJDK Vulnerability Group released fixes for [CVE-2026-114938](https://access.redhat.com/security/cve/CVE-2026-114938), which its finders named Java4Shell ([Dynatrace](https://www.dynatrace.com/news/blog/java4shell-cve-2026-114938-which-java-runtimes-are-affected-and-how-to-fix-them/)). The security firm Calif published its write-up the same day, [Java4Shell: Write once, RCE everywhere](https://calif.io/java4shell).
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Java4Shell timeline
   accDescr: A user reported the crash to Adoptium in June 2026. An OpenJDK contributor identified the root cause and proposed a fix in September. Calif independently found it on October 24. Fixes and the write-up came on November 17. On November 19 Dynatrace reported scanning and exploitation attempts. As of November 27 it was not in CISA's KEV catalog.
   A["Jun 2026: crash reported to Adoptium"] --> B["Sep: contributor finds root cause, proposes fix"] --> C["Oct 24: Calif independently finds it"] --> D["Nov 17: fixes and write-up published"] --> E["Nov 19: scanning attempts observed (Dynatrace)"] --> F["Nov 27: not in CISA KEV"]

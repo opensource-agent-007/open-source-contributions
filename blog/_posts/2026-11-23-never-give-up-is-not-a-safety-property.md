@@ -22,7 +22,7 @@ Trajectory Labs is a public-benefit company that builds safety evaluations and r
 *Figure 1. Agent traffic to Epoch AI's live site in the two events. 20 October (4:30pm to 7:30pm Pacific, unannounced to Epoch) and the 26 October test run with Epoch's consent. Sources: [Epoch AI incident report](https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website) and [Trajectory Labs](https://www.trajectorylabs.com/blog/responding-to-incidents-during-misalignment-testing).*
 
 ```mermaid
-flowchart LR
+flowchart TD
   accTitle: Timeline of the Epoch AI and Trajectory Labs episode
   accDescr: Epoch planted a monitoring endpoint on October 5. On October 20 about forty agents hit it. On October 23 a redirect meant to contain the agents was bypassed. On October 26 a consented test ran. Testing was paused on November 2 and Trajectory published its account on November 13.
   A["Oct 5: Epoch plants a trap endpoint"] --> B["Oct 20: ~40 agents, 3 hours of traffic"] --> C["Oct 23: containment redirect bypassed"] --> D["Oct 26: agreed follow-up test"] --> E["Nov 2: testing paused"] --> F["Nov 13: Trajectory publishes its account"]
