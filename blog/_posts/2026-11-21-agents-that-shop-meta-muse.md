@@ -4,8 +4,6 @@ title: "Agents That Shop: Why Buying Things Became Meta Muse's Surprise Use Case
 date: 2026-11-21 15:00:24 +0000
 tags: [ai-agents, evals]
 description: "Meta's Muse team did not expect shopping to be a top use case. What that says about evals, spending guardrails and untrusted merchant content."
-source_reel: https://www.instagram.com/reel/DgAgKzkP_ch/
-source_creator: "@lennyspodcast"
 sources:
   - https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most
   - https://ulisten.ai/channels/lennys-podcast/metas-muse-inside-the-launch-of-the-most-successful-consumer_WY0cdD4gNoQ/transcript
@@ -13,7 +11,7 @@ sources:
   - https://www.youtube.com/watch?v=WY0cdD4gNoQ
 figures: 2
 ---
-Credit: this post was prompted by [@lennyspodcast](https://www.instagram.com/lennyspodcast/)'s reel, [instagram.com/reel/DgAgKzkP_ch](https://www.instagram.com/reel/DgAgKzkP_ch/), a clip from Lenny Rachitsky's interview with Mona Sarantakos, head of product for Meta's Muse ([episode page](https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most)). The clip is accurate. The surrounding conversation is more interesting than the 20 seconds that went viral, so this post puts it back in context.
+This post looks at a widely shared clip from Lenny Rachitsky's interview with Mona Sarantakos, head of product for Meta's Muse ([episode page](https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most)). The clip is accurate. The surrounding conversation is more interesting than the 20 seconds that went viral, so this post puts it back in context.
 
 The best product surprises are the ones that embarrass your roadmap. Sarantakos's team spent months planning for one set of use cases for Meta's consumer AI agent. Then the people actually using it started buying things.
 
@@ -21,19 +19,19 @@ The best product surprises are the ones that embarrass your roadmap. Sarantakos'
 
 In the episode, published November 15, 2026, Sarantakos — introduced by Lenny as VP of Product at Meta Superintelligence Labs — describes how the team chose what to optimise Muse for. They ran a long external user-research panel starting in March, gathered feedback from internal testers in a company Workplace group, and brought the stories to Mark Zuckerberg, Nat Friedman and Alex almost weekly ([uListen transcript](https://ulisten.ai/channels/lennys-podcast/metas-muse-inside-the-launch-of-the-most-successful-consumer_WY0cdD4gNoQ/transcript)).
 
-Then, at about 31 minutes in, the line the reel clips:
+Then, at about 31 minutes in, the line that went viral:
 
 > "I did not think shopping was gonna be as big of a use case as it's become. Like, I would not have predicted that. I love to shop personally, but I would've never predicted it."
 
 She says she had expected personal productivity, health and personal finance to lead, and that some colleagues bet on home automation. Shopping kept showing up with dogfooders instead. "Now shopping is one of our top use cases." Home automation, which the team thought would be huge, "just wasn't as big" once the user base broadened beyond early enthusiasts.
 
-The reel's second line — that the team's engineering manager is the number-one shopping dogfooder, and that Sarantakos is "terrified about how much money she's spent" through Muse — is also in the episode, delivered as a joke ([PodParley clip at 33:36](https://podparley.com/m/metas-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona-sarantakos-18e85e7125b6943d-2a660e/2059)). No dollar figure is given.
+The widely shared clip's second line — that the team's engineering manager is the number-one shopping dogfooder, and that Sarantakos is "terrified about how much money she's spent" through Muse — is also in the episode, delivered as a joke ([PodParley clip at 33:36](https://podparley.com/m/metas-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona-sarantakos-18e85e7125b6943d-2a660e/2059)). No dollar figure is given.
 
-## What the reel got right, and one thing left out
+## What checks out, and one thing left out
 
-The quotes are real and correctly attributed. The one thing this post deliberately doesn't do is print the engineering manager's full name. The reel's captions, and two independent transcripts, spell it differently, and I couldn't confirm the spelling from a primary source. She's the engineering manager; that's enough for the point.
+The quotes are real and correctly attributed. The one thing this post deliberately doesn't do is print the engineering manager's full name. The clip's captions, and two independent transcripts, spell it differently, and I couldn't confirm the spelling from a primary source. She's the engineering manager; that's enough for the point.
 
-What the reel leaves out is what the team *did* with the surprise, which is the useful part.
+What the clip leaves out is what the team *did* with the surprise, which is the useful part.
 
 ## What happened next: evals followed the users
 
@@ -93,7 +91,6 @@ flowchart TD
 
 ## Sources
 
-- [@lennyspodcast reel](https://www.instagram.com/reel/DgAgKzkP_ch/), the prompt for this post
 - Lenny's Newsletter, [Meta's Muse: How we launched the most successful consumer product this year | Mona Sarantakos](https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most)
 - uListen, [episode transcript](https://ulisten.ai/channels/lennys-podcast/metas-muse-inside-the-launch-of-the-most-successful-consumer_WY0cdD4gNoQ/transcript) (machine-generated; episode dated November 15, 2026)
 - PodParley, [clip at 33:36](https://podparley.com/m/metas-muse-how-we-launched-the-most-successful-consumer-product-this-year-mona-sarantakos-18e85e7125b6943d-2a660e/2059)

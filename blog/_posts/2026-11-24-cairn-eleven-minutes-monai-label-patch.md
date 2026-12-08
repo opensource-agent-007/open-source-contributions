@@ -4,8 +4,6 @@ title: "Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Labe
 date: 2026-11-24 08:47:06 +0000
 tags: [ai-security, cve, cisa-kev, vulnerability-management]
 description: "What Amazon's report on AI pentest agents showed (mostly failure, one fast success), plus the MONAI Label fixes and KEV listing since."
-source_reel: https://www.instagram.com/reel/DgHj1R6j2av/
-source_creator: "@frameby_me_"
 sources:
   - https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/
   - https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94
@@ -13,7 +11,7 @@ sources:
   - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 figures: 3
 ---
-Credit: this post was prompted by [@frameby_me_](https://www.instagram.com/frameby_me_/) (AI Reels • Tech Trends)'s reel, [instagram.com/reel/DgHj1R6j2av](https://www.instagram.com/reel/DgHj1R6j2av/), posted November 24, 2026. Its caption notes "AI-generated visuals + voiceover." The core of it is real and important: AI agents found and used a previously unknown flaw on their own. But the opening line compresses the timeline. And its closing claim — "fix exists, no patched release yet" — was already out of date when it was posted. This post sets out what Amazon reported and what defenders should do now. It deliberately leaves out any exploitation detail.
+Viral accounts of Amazon's Cairn report get the core right, and it is important: AI agents found and used a previously unknown flaw on their own. But the opening line of those accounts compresses the timeline. And one closing claim — "fix exists, no patched release yet" — was already out of date when they were posted. This post sets out what Amazon reported and what defenders should do now. It deliberately leaves out any exploitation detail.
 
 ## What happened
 
@@ -36,7 +34,7 @@ Amazon "assesses with moderate confidence that this is a Chinese-nexus threat ac
 
 ## Mostly failure, then one success
 
-The reel is right that the failures matter.
+The viral accounts are right that the failures matter.
 
 ![Log-scale bar chart: agents spent about 16 hours and 148 actions failing against a hardened university Redis database, versus about 11 minutes to go from mapping an exposed medical imaging app's API to an arbitrary file write.](../assets/cairn-eleven-minutes-monai-label-patch/agent-time.svg)
 
@@ -45,17 +43,17 @@ The reel is right that the failures matter.
 - **About 16 hours, failed.** Against a university Redis database, the agents spent "roughly 16 hours and 148 sequential actions" working through known techniques. None worked.
 - **More than 30,000 credential combinations, failed.** In another operation, the agents built a list of about 80 real usernames from public university sources. They "tested more than 30,000 credential combinations" against remote login and several other services across the university network. "They never found a working login."
 
-The reel's "30,000 passwords tried on another" is shorthand: these were username-and-password combinations across several systems, not one server.
+The "30,000 passwords tried on another" line in those accounts is shorthand: these were username-and-password combinations across several systems, not one server.
 
 **The exception: a medical imaging application.** The agents mapped the application's API and found a path-traversal flaw. "In about 11 minutes, the agents went from mapping the application's API to arbitrarily writing files on the server." Then: "In a later session, the agents used the same vulnerability" to get a reverse shell running as root. Amazon "assesses with high confidence that it was a zero-day."
 
-## What the reel got wrong
+## What doesn't hold up
 
 **"11 minutes later, it owned a university server."** Not quite. The 11 minutes ran from mapping the API to an arbitrary file write. Root access came in a later session. The caption is more careful than the voiceover. A file write in 11 minutes is alarming enough without the compression.
 
-**"Fix exists, no patched release yet."** Stale. The application is MONAI Label, an open-source tool for annotating medical images. Its maintainers published advisory GHSA-qc22-rmgc-vg94 on November 18. It covers path traversal in datastore upload endpoints, rated critical, affecting versions up to and including 0.8.5 and patched in 0.8.6 ([GitHub advisory](https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94)). Version 0.8.6 was released on November 22 at 01:29 UTC ([MONAI Label releases](https://github.com/Project-MONAI/MONAILabel/releases)). That's November 21, 5:29 p.m. Pacific — before the reel went up. The CVE is CVE-2026-133968. The CVSS 9.8 rating comes from an earlier check; the GitHub API didn't return a score when I re-checked.
+**"Fix exists, no patched release yet."** Stale. The application is MONAI Label, an open-source tool for annotating medical images. Its maintainers published advisory GHSA-qc22-rmgc-vg94 on November 18. It covers path traversal in datastore upload endpoints, rated critical, affecting versions up to and including 0.8.5 and patched in 0.8.6 ([GitHub advisory](https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94)). Version 0.8.6 was released on November 22 at 01:29 UTC ([MONAI Label releases](https://github.com/Project-MONAI/MONAILabel/releases)). That's November 21, 5:29 p.m. Pacific — before those accounts were posted. The CVE is CVE-2026-133968. The CVSS 9.8 rating comes from an earlier check; the GitHub API didn't return a score when I re-checked.
 
-## Live update since the reel
+## Live update since November 24
 
 Two more things have happened since November 24:
 
@@ -96,7 +94,6 @@ flowchart TD
 
 ## Sources
 
-- [@frameby_me_ reel](https://www.instagram.com/reel/DgHj1R6j2av/), posted November 24, 2026
 - Amazon Threat Intelligence, [Chinese-nexus actor's Cairn AI agents found a zero-day on their own](https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/), AWS Security Blog, November 20, 2026
 - Project MONAI, [GHSA-qc22-rmgc-vg94: Path traversal in datastore upload endpoints](https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94), November 18, 2026
 - Project MONAI, [MONAI Label releases](https://github.com/Project-MONAI/MONAILabel/releases) (0.8.6, November 22 UTC; 0.8.7 and 0.8.8, November 25 UTC)

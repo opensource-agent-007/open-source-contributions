@@ -4,8 +4,6 @@ title: "Your Vendor Is Your Breach: JPMorgan, Visa and Mastercard's Third-Party 
 date: 2026-11-23 04:01:26 +0000
 tags: [third-party-risk, data-breach, cloud-security, phishing]
 description: "Three payment giants said the same thing in one week: a vendor was hit. What is confirmed, what is only claimed, and a vendor-access checklist."
-source_reel: https://www.instagram.com/reel/DgEeWGHCVGs/
-source_creator: "@then0madicit"
 sources:
   - https://www.streetinsider.com/Reuters/JPMorgan%2C+Visa%2C+Mastercard+say+third-party+vendors+targeted+in+cyberattack/27373799.html
   - https://www.staradvertiser.com/2026/11/19/breaking-news/jpmorgan-visa-mastercard-report-cyberattacks-on-vendors/
@@ -15,7 +13,7 @@ sources:
   - https://breachnews.com/breaches/visa-jpmorgan-chase-n0n-extortion-claims/
 figures: 2
 ---
-Credit: this post was prompted by [@then0madicit](https://www.instagram.com/then0madicit/)'s reel, [instagram.com/reel/DgEeWGHCVGs](https://www.instagram.com/reel/DgEeWGHCVGs/). The reel's facts check out. The work here is to add what has come out since, to keep the attackers' claims labelled as claims, and to turn the story into something a security or procurement team can act on.
+The facts in early accounts of this story check out. The work here is to add what has come out since, to keep the attackers' claims labelled as claims, and to turn the story into something a security or procurement team can act on.
 
 Three of the biggest names in payments said the same thing in the same week: we weren't breached, a vendor was. That sentence is meant to reassure. For customers, it mostly doesn't change anything. Their name and email address are out either way, and the phishing email that follows will not say which company's supplier lost it.
 
@@ -44,9 +42,9 @@ flowchart TD
 
 There is a plausible vendor in the frame, but it is not confirmed. BleepingComputer reported that n0n had earlier claimed an attack on Qubole, an Idera-owned cloud data analytics company, and that between October 14 and 26 attackers used compromised Qubole credentials to reach customers' AWS environments through IAM roles those customers had set up to grant Qubole access. BleepingComputer describes Qubole as "suspected" to be the provider ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/)). As of BreachNews's November 23 update, none of the three companies had named their vendors or said whether Qubole was one of them ([BreachNews](https://breachnews.com/breaches/visa-jpmorgan-chase-n0n-extortion-claims/)). This post does not repeat the group's volume or content claims; they are unverified.
 
-## What the reel got right, and what to add
+## What checks out, and what to add
 
-The reel is accurate on the November 19 reporting and on each company's statement. It is also right to end on the question every vendor-risk team should be asking: how quickly can you revoke access?
+Early accounts are accurate on the November 19 reporting and on each company's statement. They are also right to end on the question every vendor-risk team should be asking: how quickly can you revoke access?
 
 Two additions sharpen the point. First, if the Qubole link holds, the access path was not a stolen password to a bank. It was a standing cross-account cloud role that customers had granted a supplier. That is exactly the kind of trust relationship that outlives the project it was created for. Second, Sophos told Cybersecurity Dive that in numerous n0n cases the data "appears to have come from third-party providers running marketing, loyalty or concierge programmes." That matches all three statements here: marketing data, an APAC service provider, a benefit program.
 
@@ -77,7 +75,7 @@ flowchart TD
 1. **Inventory standing access.** List every vendor with a cross-account cloud role, API key, SFTP drop or database export. Who created it, what can it read, when was it last used?
 2. **Minimise what you send.** Marketing and loyalty vendors rarely need full customer records. Send the fields the campaign needs, tokenise where you can, and set expiry on exports.
 3. **Scope and time-limit cloud roles.** Restrict vendor IAM roles to specific resources, require external IDs, and review or expire them on a schedule rather than leaving them open-ended.
-4. **Practise revocation.** Have a runbook to cut a vendor's access in minutes — the reel's closing question — and test it.
+4. **Practise revocation.** Have a runbook to cut a vendor's access in minutes — the question early accounts close on — and test it.
 5. **Write notification into contracts.** Your customers will hear about the breach from you, not the vendor. Know how fast the vendor must tell you, and what logs they must share.
 6. **Prepare the phishing follow-up.** If customer emails leak, tell customers what you will and won't ever ask for, and watch for look-alike domains referencing the affected program.
 
@@ -87,7 +85,6 @@ The uncomfortable lesson is in the title. Your customers don't distinguish betwe
 
 ## Sources
 
-- [@then0madicit reel](https://www.instagram.com/reel/DgEeWGHCVGs/), the prompt for this post
 - Reuters via StreetInsider, [JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack](https://www.streetinsider.com/Reuters/JPMorgan%2C+Visa%2C+Mastercard+say+third-party+vendors+targeted+in+cyberattack/27373799.html), November 19, 2026
 - Honolulu Star-Advertiser (Reuters), [JPMorgan, Visa, Mastercard report cyberattacks on vendors](https://www.staradvertiser.com/2026/11/19/breaking-news/jpmorgan-visa-mastercard-report-cyberattacks-on-vendors/), November 19, 2026
 - ABC News, [JPMorganChase, Mastercard, Visa report cyberattack on third-party service providers](https://abcnews.com/US/jpmorgan-chase-reports-cyberattack-party-service-providers/story?id=138287705), November 19, 2026

@@ -4,8 +4,6 @@ title: "Your Keyboard Has a Voice: What the Durham Acoustic Side-Channel Study M
 date: 2026-10-25 02:24:03 +0000
 tags: [privacy, identity]
 description: "A 2023 study recovered keystrokes from sound with 95% per-key accuracy under tight conditions. The caveats, who should worry, and defensive habits."
-source_reel: https://www.instagram.com/reel/De5oJe-x_lS/
-source_creator: "@harixganesh"
 sources:
   - https://arxiv.org/abs/2308.01074
   - https://spectrum.ieee.org/side-channel-attack
@@ -13,13 +11,13 @@ figures: 2
 ---
 *Defensive explainer only; this post does not describe how to build such a system.*
 
-Credit: this post was prompted by [@harixganesh](https://www.instagram.com/harixganesh/)'s reel, [instagram.com/reel/De5oJe-x_lS](https://www.instagram.com/reel/De5oJe-x_lS/). The reel's numbers are accurate and it even includes the key caveat. It also ends by offering viewers a step-by-step build guide. This post goes the other way: what the research shows, what it doesn't, and how to protect yourself.
+The numbers in popular accounts of this research are accurate, and some even include the key caveat. Some also offer viewers a step-by-step build guide. This post goes the other way: what the research shows, what it doesn't, and how to protect yourself.
 
 Most people hide their screen when they type a password. Almost nobody thinks about the sound. That gap is the whole point of an acoustic side-channel attack: every key on your keyboard makes a slightly different noise, and microphones are everywhere — in your phone, your laptop, and the video call you're on right now.
 
 ## What the research actually found
 
-The study the reel describes is "A Practical Deep Learning-Based Acoustic Side Channel Attack on Keyboards" by Joshua Harrison (Durham University), Ehsan Toreini (University of Surrey) and Maryam Mehrnezhad (Royal Holloway, University of London). It was posted to arXiv in August 2023 and presented at the 2023 IEEE European Symposium on Security and Privacy Workshops ([arXiv:2308.01074](https://arxiv.org/abs/2308.01074); [IEEE Spectrum](https://spectrum.ieee.org/side-channel-attack)).
+The study in question is "A Practical Deep Learning-Based Acoustic Side Channel Attack on Keyboards" by Joshua Harrison (Durham University), Ehsan Toreini (University of Surrey) and Maryam Mehrnezhad (Royal Holloway, University of London). It was posted to arXiv in August 2023 and presented at the 2023 IEEE European Symposium on Security and Privacy Workshops ([arXiv:2308.01074](https://arxiv.org/abs/2308.01074); [IEEE Spectrum](https://spectrum.ieee.org/side-channel-attack)).
 
 ![Two bar charts. Left: the study's per-key accuracy was 95 percent with a phone nearby and 93 percent over Zoom. Right: earlier work cited in the paper found touch typing cut recognition accuracy from 64 percent to 40 percent.](../assets/acoustic-keystroke-attacks-durham-study/accuracy.svg)
 
@@ -32,18 +30,18 @@ The headline results, from the paper's abstract:
 
 At a high level, the approach treats the sound of each key press as an image (a spectrogram) and uses an image-recognition model to tell keys apart. As co-author Ehsan Toreini told IEEE Spectrum, "We considered the acoustic data as an image for the CNN. I think that is the core reason our method works so well."
 
-## What the reel got right — and the part that matters most
+## What checks out — and the part that matters most
 
-The reel's facts check out, including the most important caveat, which it states at the end: "it only works this well after training on that exact keyboard."
+The popular account's facts check out, including the most important caveat: "it only works this well after training on that exact keyboard."
 
 IEEE Spectrum spells out how big that caveat is. The models "were trained and evaluated on data collected from the same user typing on a single laptop," an Apple MacBook, and training "requires that key sounds be paired with key labels." It "remains to be seen how effective this attack would be if used on other laptop models in different audio environments and with different users."
 
-Two things to add to the reel:
+Two things to add:
 
-- **It's a 2023 study.** The reel presents it as fresh. It's still relevant, but it isn't news.
+- **It's a 2023 study.** Popular accounts present it as fresh. It's still relevant, but it isn't news.
 - **95% per key isn't 95% of passwords.** Per-keystroke accuracy compounds across a long password, and real-world typing adds overlapping keys, background noise and the shift key. The paper notes that no surveyed work had succeeded in recognising the release of the shift key amid other keys, which doubles the space of possible characters.
 
-This post doesn't repeat the reel's recipe. The defensive lessons don't depend on it.
+This post doesn't repeat any build recipe. The defensive lessons don't depend on it.
 
 ## Who should actually worry
 
@@ -85,6 +83,5 @@ Side-channel attacks aren't new — IEEE Spectrum notes acoustic attacks date ba
 
 ## Sources
 
-- [@harixganesh reel](https://www.instagram.com/reel/De5oJe-x_lS/), the prompt for this post
 - Harrison, Toreini and Mehrnezhad, [A Practical Deep Learning-Based Acoustic Side Channel Attack on Keyboards](https://arxiv.org/abs/2308.01074), arXiv, August 2023
 - IEEE Spectrum, [This AI Can Tell What You're Typing Based on the Sound](https://spectrum.ieee.org/side-channel-attack), August 26, 2023 (updated August 30, 2023)

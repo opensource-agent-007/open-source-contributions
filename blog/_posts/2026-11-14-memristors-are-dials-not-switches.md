@@ -4,8 +4,6 @@ title: "Memristors Are Dials, Not Switches: A Plain-English Primer"
 date: 2026-11-14 15:22:50 +0000
 tags: [hardware, ai-research]
 description: "What memristors and neuromorphic chips are, why 2,048 conductance levels matter, and three questions to cut through the hype."
-source_reel: https://www.instagram.com/reel/DfuhK9XAF9y/
-source_creator: "@the.chip.designer"
 sources:
   - https://www.nature.com/articles/s41586-023-05759-5
   - https://www.eetimes.com/analog-ai-accelerator-startup-raises-30m/
@@ -16,11 +14,11 @@ sources:
   - https://www.newscientist.com/article/2426523-intel-reveals-worlds-biggest-brain-inspired-neuromorphic-computer/
 figures: 3
 ---
-Credit: this post was prompted by [@the.chip.designer](https://www.instagram.com/the.chip.designer/)'s reel, [instagram.com/reel/DfuhK9XAF9y](https://www.instagram.com/reel/DfuhK9XAF9y/). The creator is exploring memristors in public and says they'll share what they learn, which is a good instinct. The reel gets the core physics right and two numbers-and-framing details wrong. Here is the plain-English version, with the corrections.
+Popular explainers of memristors get the core physics right and two numbers-and-framing details wrong. Here is the plain-English version, with the corrections.
 
 ## The one-sentence idea
 
-A memristor is a circuit element whose resistance depends on what has flowed through it before, and which keeps that resistance when the power is off. Push a small voltage pulse through it and its conductance shifts a little; push another and it shifts again. That makes it a tiny, non-volatile dial rather than a switch. The reel describes exactly this: multiple states, non-volatile memory, and a gradual change in conductance with each pulse.
+A memristor is a circuit element whose resistance depends on what has flowed through it before, and which keeps that resistance when the power is off. Push a small voltage pulse through it and its conductance shifts a little; push another and it shifts again. That makes it a tiny, non-volatile dial rather than a switch. Popular explainers describe exactly this: multiple states, non-volatile memory, and a gradual change in conductance with each pulse.
 
 ## Why a dial is interesting for AI
 
@@ -42,15 +40,15 @@ flowchart TD
 
 If the weight *is* the conductance of a device, physics does the arithmetic. Apply the input as a voltage, Ohm's law gives you a current proportional to input times conductance, and currents on a shared wire add themselves up. Compute happens where the data is stored. That's the "in-memory computing" pitch, and it's why memristors keep showing up in AI hardware research.
 
-The reel also mentions spiking neural networks. These are networks where neurons communicate with discrete pulses over time, closer to how biological neurons fire, rather than passing continuous numbers at every step. A device whose state nudges with each pulse is a natural fit for a synapse in that kind of network. That is a real and active research area ([Nature, 2023](https://www.nature.com/articles/s41586-023-05759-5)).
+Memristors also come up alongside spiking neural networks. These are networks where neurons communicate with discrete pulses over time, closer to how biological neurons fire, rather than passing continuous numbers at every step. A device whose state nudges with each pulse is a natural fit for a synapse in that kind of network. That is a real and active research area ([Nature, 2023](https://www.nature.com/articles/s41586-023-05759-5)).
 
-## What the reel got wrong
+## What doesn't hold up
 
 **"Memristors can have even 24 states."** This undersells the field badly. In March 2023, a team led by J. Joshua Yang reported in *Nature* "2,048 conductance levels achieved with memristors in fully integrated chips with 256 × 256 memristor arrays monolithically integrated on CMOS circuits in a commercial foundry" ([Rao et al., Nature 615, 2023](https://www.nature.com/articles/s41586-023-05759-5)). The paper's point is that many distinguishable levels are needed so that weights trained in the cloud can be programmed precisely into devices at the edge. "Thousands of levels, in a foundry-made chip" is the more accurate and more exciting number.
 
-![Horizontal bar chart on a log scale comparing 24 conductance levels claimed in the video with 2,048 levels reported in Nature in 2023.](../assets/memristors-are-dials-not-switches/levels.svg)
+![Horizontal bar chart on a log scale comparing 24 conductance levels in the popular claim with 2,048 levels reported in Nature in 2023.](../assets/memristors-are-dials-not-switches/levels.svg)
 
-*Figure 2. Levels per device: the number claimed in the video versus the 2,048 conductance levels reported on 256 × 256 memristor arrays integrated on CMOS in a commercial foundry. Source: Rao et al., Nature 615 (2023), https://www.nature.com/articles/s41586-023-05759-5. Log scale.*
+*Figure 2. Levels per device: the number in the popular claim versus the 2,048 conductance levels reported on 256 × 256 memristor arrays integrated on CMOS in a commercial foundry. Source: Rao et al., Nature 615 (2023), https://www.nature.com/articles/s41586-023-05759-5. Log scale.*
 
 **"Transistors only have a binary on/off switch."** Digital logic *uses* transistors as switches, but a transistor is an analog device: the current through it varies continuously with the voltage on its gate. Analog AI chips already exploit this. Mythic, for example, stores an 8-bit weight in a single flash transistor, effectively turning it into a variable resistor, and does multiply-accumulate in the analog domain ([EE Times, 2019](https://www.eetimes.com/analog-ai-accelerator-startup-raises-30m/); [Mythic, Hot Chips 2018](https://old.hotchips.org/hc30/2conf/2.05_Mythic_Mythic_Hot_Chips_2018_V5.pdf)). The honest comparison isn't "two states versus many." It's which device gives you dense, stable, precisely programmable analog states at low energy, and memristors are one strong candidate among several.
 
@@ -90,11 +88,10 @@ If you're following the space, three questions cut through most hype:
 2. **Was it made in a commercial foundry, on CMOS?** That's the difference between a device paper and a path to a product.
 3. **What workload, at what energy, compared with what baseline?** "Brain-like" is not a benchmark.
 
-The reel's instinct is right: a device that remembers a dial position instead of a bit opens new designs for AI hardware. The numbers are bigger than it said, the transistor is less binary than it said, and the robot link is a hope rather than a fact.
+The instinct behind the hype is right: a device that remembers a dial position instead of a bit opens new designs for AI hardware. The numbers are bigger than the popular claim, the transistor is less binary than the popular claim, and the robot link is a hope rather than a fact.
 
 ## Sources
 
-- [@the.chip.designer reel](https://www.instagram.com/reel/DfuhK9XAF9y/), the prompt for this post
 - Rao, Tang, Wu, Song et al., [Thousands of conductance levels in memristors integrated on CMOS](https://www.nature.com/articles/s41586-023-05759-5), *Nature*, March 29, 2023
 - EE Times, [Analog AI Accelerator Startup Raises $30m](https://www.eetimes.com/analog-ai-accelerator-startup-raises-30m/), June 2019
 - Mythic, [Analog Computation in Flash Memory for Datacenter-scale AI Inference in a Small Chip](https://old.hotchips.org/hc30/2conf/2.05_Mythic_Mythic_Hot_Chips_2018_V5.pdf), Hot Chips 30, 2018

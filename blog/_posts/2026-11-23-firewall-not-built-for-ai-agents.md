@@ -4,15 +4,13 @@ title: "Your Firewall Wasn't Built for AI Agents: Understand First, Then Control
 date: 2026-11-23 21:04:26 +0000
 tags: [ai-agents, agent-security, governance]
 description: "A 251-leader survey shows agent fleets growing faster than proof of what they are allowed to do. A two-stage plan: understand, then control."
-source_reel: https://www.instagram.com/reel/DgGTa2rqhGk/
-source_creator: "@arunansuspeaks"
 sources:
   - https://www.zentera.net/news/agents-of-change-press-release
   - https://www.zentera.net/resources/agents-of-change-ebook
   - https://www.zentera.net/resources/securing-claude-agentic-workflows-webinar
 figures: 2
 ---
-Credit: this post was prompted by [@arunansuspeaks](https://www.instagram.com/arunansuspeaks/)'s reel, [instagram.com/reel/DgGTa2rqhGk](https://www.instagram.com/reel/DgGTa2rqhGk/), another clip from Arunansu Pattanayak's *What Comes Next* episode with Nathanael Iversen of Zentera Systems (published November 21, 2026). Disclosure: Zentera sells agent-security controls and sponsored the survey discussed below. The reel cuts off just as Iversen starts describing that survey, so this post fills in what it found — with the sponsor clearly labelled.
+This post looks at another clip from Arunansu Pattanayak's *What Comes Next* episode with Nathanael Iversen of Zentera Systems (published November 21, 2026). Disclosure: Zentera sells agent-security controls and sponsored the survey discussed below. The clip ends just as Iversen starts describing that survey, so this post fills in what it found — with the sponsor clearly labelled.
 
 Firewalls and network segmentation answer one question very well: who is allowed to connect to what? For thirty years that was most of the question. Applications talked on known ports to known servers; people logged in from known places. AI agents break the assumption underneath, because the risky part of what an agent does often happens inside a connection that's perfectly allowed.
 
@@ -22,9 +20,9 @@ In the clip, Iversen frames the question his company set out to answer: "What ar
 
 The host notes that people are already building "control panels" to keep tabs on agents. That's a fair description of an emerging product area, though "control panel" isn't a formal category.
 
-Then the host asks about a survey of cybersecurity leaders Iversen recently published, and the reel ends.
+Then the host asks about a survey of cybersecurity leaders Iversen recently published, and the clip ends.
 
-## The survey the reel didn't get to
+## The survey the clip didn't get to
 
 The survey is Zentera's "Agents of Change," released September 15, 2026. It's based on 251 security leaders and was run with research agency TrendCandy ([Zentera press release](https://www.zentera.net/news/agents-of-change-press-release)). Respondents were concentrated in semiconductors (70%), software and SaaS (51%) and financial services (43%), per the release. Because Zentera sponsored it and sells into this problem, read the findings as a useful signal from a vendor-commissioned sample, not a neutral census.
 
@@ -46,9 +44,9 @@ The survey's second finding is the crux. "A technically correct action can still
 
 That's why "understand first" comes before "control." Iversen describes, in a Zentera webinar, a customer that turned out to have "fifteen hundred agents running in the environment and did not know" ([Zentera webinar](https://www.zentera.net/resources/securing-claude-agentic-workflows-webinar)). You can't write sensible policy for agents you haven't found, and you can't scope them without knowing what they're for.
 
-## What the reel got right
+## What checks out
 
-The framing is accurate and the reel doesn't overclaim; it just stops early. The year-long journey and the survey are confirmed. The statement that a security stack built for people and applications isn't enough for autonomous agents is the host's and guest's thesis — a reasonable one, but an argument rather than a measurement.
+The framing is accurate and the clip doesn't overclaim; it just stops early. The year-long journey and the survey are confirmed. The statement that a security stack built for people and applications isn't enough for autonomous agents is the host's and guest's thesis — a reasonable one, but an argument rather than a measurement.
 
 ## What to do: understand, then control
 
@@ -84,6 +82,5 @@ The survey's most telling number may be the last one: 79% expect to pull back. T
 
 ## Sources
 
-- [@arunansuspeaks reel](https://www.instagram.com/reel/DgGTa2rqhGk/), clip from *What Comes Next* with Nathanael Iversen (episode published November 21, 2026)
 - Zentera Systems, [New Zentera Systems Research Reveals Security Leaders' Struggles to Govern AI Agents](https://www.zentera.net/news/agents-of-change-press-release), September 15, 2026 (vendor-sponsored survey; full report at [zentera.net/resources/agents-of-change-ebook](https://www.zentera.net/resources/agents-of-change-ebook))
 - Zentera Systems, [AI Without Exposure: Securing Claude and Agentic Workflows](https://www.zentera.net/resources/securing-claude-agentic-workflows-webinar), webinar (vendor source)

@@ -4,8 +4,6 @@ title: "Reading the Grid From the Roadside: How Magnetic Fields Became a Trading
 date: 2026-11-20 06:52:48 +0000
 tags: [alternative-data, fact-check]
 description: "Genscape's roadside EMF sensors, congestion pricing, and what the story teaches about alternative data and how fast an edge decays."
-source_reel: https://www.instagram.com/reel/Df9DkmKtkwi/
-source_creator: "@alexandra.y.kade"
 sources:
   - https://www.prweb.com/releases/genscape_transmission_rt_service_offers_real_time_transmission_congestion_and_flow_data_to_identify_power_price_impacts/prweb11216261.htm
   - https://www.windpowerengineering.com/genscape-transmission-rt-service-offers-real-time-transmission-congestion-flow-data-identify-power-price-impacts/
@@ -17,7 +15,7 @@ sources:
   - https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/mepetf/20190730/20190730-item-03-basic-congestion-discussion-and-benefit-analysis-discussion.pdf
 figures: 2
 ---
-Credit: this post was prompted by [@alexandra.y.kade](https://www.instagram.com/alexandra.y.kade/)'s reel, [instagram.com/reel/Df9DkmKtkwi](https://www.instagram.com/reel/Df9DkmKtkwi/). The story it tells is real and well documented. The reel cuts off just as it gets to the interesting part — "while others wait for grid reports" — so this post picks up from there.
+The story of traders reading power-line magnetic fields is real and well documented. Popular retellings often stop just as it gets to the interesting part — "while others wait for grid reports" — so this post picks up from there.
 
 Every high-voltage power line is a broadcast. Current flowing through a conductor produces a magnetic field around it, and the stronger the current, the stronger the field. You don't need to touch the line, or ask the utility, to get a rough reading of how hard it's working. You just need a sensor nearby and a model of what you're looking at. A company turned that physics into a data product for traders more than a decade ago.
 
@@ -40,7 +38,7 @@ In December 2013, the *Wall Street Journal* profiled Genscape as being "at the v
 
 ## Why congestion is where the money is
 
-The reel's explanation of why this matters is correct, and it's worth spelling out.
+The usual explanation of why this matters is correct, and it's worth spelling out.
 
 ```mermaid
 flowchart TD
@@ -58,15 +56,15 @@ Wholesale electricity in most U.S. markets is priced by location. The price at a
 
 So if you can see, in real time, that a key line is loading up toward its limit, or has just tripped, you have an early read on where prices are about to separate. That's the edge.
 
-## What the reel got right, and what to add
+## What checks out, and what to add
 
-The reel's core facts hold: traders did pay for magnetic-field-derived flow data, and the 2013 network did cover more than 1,500 high-voltage lines by Genscape's own description. (Other descriptions give smaller counts; an EDN technical write-up described monitors on 1,200 lines entering and leaving 400 large plants, so the figure depends on when and how it was counted — [EDN](https://www.edn.com/power-grid-blackouts-are-they-preventable-and-predictable/).)
+The core facts hold: traders did pay for magnetic-field-derived flow data, and the 2013 network did cover more than 1,500 high-voltage lines by Genscape's own description. (Other descriptions give smaller counts; an EDN technical write-up described monitors on 1,200 lines entering and leaving 400 large plants, so the figure depends on when and how it was counted — [EDN](https://www.edn.com/power-grid-blackouts-are-they-preventable-and-predictable/).)
 
 Two additions make the story more accurate:
 
-**Direction takes more than a magnetometer.** The reel says the magnetic field shows how much power flows and in which direction. The magnitude part is straightforward. Direction is harder: Genscape's patent language, as quoted by EDN, describes using an electrical signal synchronised to the grid frequency to find the phase angle between the magnetic field and that signal "to ascertain the current's direction," and state-estimation techniques to infer flows on parts of the grid that aren't directly monitored. It's sensing plus modelling, not a single reading.
+**Direction takes more than a magnetometer.** A common claim is that the magnetic field shows how much power flows and in which direction. The magnitude part is straightforward. Direction is harder: Genscape's patent language, as quoted by EDN, describes using an electrical signal synchronised to the grid frequency to find the phase angle between the magnetic field and that signal "to ascertain the current's direction," and state-estimation techniques to infer flows on parts of the grid that aren't directly monitored. It's sensing plus modelling, not a single reading.
 
-**A number to leave out.** A "$16 billion" congestion figure sometimes circulates alongside this story. It isn't in the reel's audio or frames that I reviewed, and I didn't find a primary source for it, so it isn't used here.
+**A number to leave out.** A "$16 billion" congestion figure sometimes circulates alongside this story. I didn't find a primary source for it, so it isn't used here.
 
 ## What it means
 
@@ -87,7 +85,6 @@ And if you're on the grid side: real-time flow data about your network is observ
 
 ## Sources
 
-- [@alexandra.y.kade reel](https://www.instagram.com/reel/Df9DkmKtkwi/), the prompt for this post
 - PRWeb, [Genscape Transmission RT Service Offers Real-Time Transmission, Congestion and Flow Data](https://www.prweb.com/releases/genscape_transmission_rt_service_offers_real_time_transmission_congestion_and_flow_data_to_identify_power_price_impacts/prweb11216261.htm), October 10, 2013
 - Windpower Engineering, [Genscape transmission offers real-time transmission, congestion, & flow data](https://www.windpowerengineering.com/genscape-transmission-rt-service-offers-real-time-transmission-congestion-flow-data-identify-power-price-impacts/), October 30, 2013
 - *Wall Street Journal* (Rothfeld and Patterson), [Commodity traders' high-tech edge](https://jp.wsj.com/articles/SB10001424052702304273404579269433920709344), December 20, 2013

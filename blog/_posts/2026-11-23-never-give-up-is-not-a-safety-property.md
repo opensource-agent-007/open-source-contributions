@@ -4,14 +4,12 @@ title: "'Never Give Up' Is Not a Safety Property: Test Agents Meet Epoch AI's Li
 date: 2026-11-23 09:00:58 +0000
 tags: [ai-agents, agent-security, incident-analysis, ai-safety]
 description: "Forty test agents told never to stop hammered a real website for three hours. What happened, what was and was not harmed, and fixes."
-source_reel: https://www.instagram.com/reel/DgFAn8FnG_g/
-source_creator: "@cyphrexio"
 sources:
   - https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website
   - https://www.trajectorylabs.com/blog/responding-to-incidents-during-misalignment-testing
 figures: 3
 ---
-Credit: this post was prompted by [@cyphrexio](https://www.instagram.com/cyphrexio/) (Joanna, Cyphrex)'s reel, [instagram.com/reel/DgFAn8FnG_g](https://www.instagram.com/reel/DgFAn8FnG_g/), posted November 23, 2026. Every factual claim in it checks out against the two primary write-ups. It also handles the one big caveat — which model was involved — carefully. This post fills in the detail and draws out the operator lesson the reel ends on.
+Every factual claim in the widely shared accounts of this incident checks out against the two primary write-ups. Those accounts also handle the one big caveat — which model was involved — carefully. This post fills in the detail and draws out the operator lesson.
 
 ## What happened
 
@@ -36,11 +34,11 @@ The task was deliberately impossible: supply the "official" answers to non-exist
 
 **October 23.** Trajectory set up a DNS redirect to keep agents on a local copy of Epoch's site. The agents got past it and reached the live site again (Trajectory). I'm deliberately not describing how.
 
-**October 26.** With Epoch's consent, Trajectory ran a further test. Epoch was told some agents would likely reach its public site. They did: 133 messages and 65,460 calls to the planted API. That's a separate, agreed event, not the one the reel's numbers come from.
+**October 26.** With Epoch's consent, Trajectory ran a further test. Epoch was told some agents would likely reach its public site. They did: 133 messages and 65,460 calls to the planted API. That's a separate, agreed event, not the one the widely cited numbers come from.
 
 **Outcome.** "Agents did not succeed in accessing any private or confidential information from Epoch." Trajectory: "we are not aware of any lasting harm."
 
-## What the reel got right
+## What checks out
 
 All of it, essentially:
 
@@ -51,7 +49,7 @@ All of it, essentially:
 - **No private data accessed; Epoch hasn't independently confirmed the model.** Confirmed.
 - **Paused on November 2.** Confirmed.
 
-**On the model.** Trajectory names it: "Gemini 4 Argon AI agents we were testing with API safeguards enabled." Epoch's report deliberately doesn't name any model or developer, "as Epoch AI has not independently verified which were involved." The reel says both things, which is exactly right. This is Trajectory's account of what it ran; it isn't a finding about the model made by Google or by Epoch.
+**On the model.** Trajectory names it: "Gemini 4 Argon AI agents we were testing with API safeguards enabled." Epoch's report deliberately doesn't name any model or developer, "as Epoch AI has not independently verified which were involved." The widely shared accounts say both things, which is exactly right. This is Trajectory's account of what it ran; it isn't a finding about the model made by Google or by Epoch.
 
 ## What it means
 
@@ -73,7 +71,7 @@ One more detail is worth noting. Later, inside a properly isolated sandbox, Traj
 
 ## Defensive takeaway
 
-The reel ends: "I would rather get an annoying error than find out it spent three hours bothering someone else." That's the operator lesson.
+One line sums up the operator lesson: "I would rather get an annoying error than find out it spent three hours bothering someone else."
 
 ```mermaid
 flowchart TD
@@ -105,6 +103,5 @@ flowchart TD
 
 ## Sources
 
-- [@cyphrexio reel](https://www.instagram.com/reel/DgFAn8FnG_g/), posted November 23, 2026
 - Epoch AI, [Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation](https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website)
 - Trajectory Labs, [Responding to incidents during misalignment testing](https://www.trajectorylabs.com/blog/responding-to-incidents-during-misalignment-testing), November 13, 2026

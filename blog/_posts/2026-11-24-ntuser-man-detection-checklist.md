@@ -4,8 +4,6 @@ title: "NTUSER.MAN Is Rare for a Reason: A Detection Checklist"
 date: 2026-11-24 15:40:22 +0000
 tags: [windows, detection-engineering]
 description: "A rarely used Windows profile file can hide from registry-write monitoring. Why defenders should care and a five-point hunting checklist."
-source_reel: https://www.instagram.com/reel/DgITIMNnLJh/
-source_creator: "@cybersecurityday"
 sources:
   - https://www.linkedin.com/posts/johnhammond010_video-demo-of-the-ntuser-dot-man-trick-i-activity-7417566488477466625-Q7CD
   - https://deceptiq.com/blog/ntuser-man-registry-persistence
@@ -13,7 +11,7 @@ sources:
   - https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/windows/persistence_suspicious_user_mandatory_profile_file
 figures: 2
 ---
-Credit: this post was prompted by a reel posted by [@cybersecurityday](https://www.instagram.com/cybersecurityday/), [instagram.com/reel/DgITIMNnLJh](https://www.instagram.com/reel/DgITIMNnLJh/), on November 24, 2026. It's labelled "Part 27/29 — NTUSER.MAN" under the caption "What hackers don't want you to know." The 60-second clip is the closing section of a video by security researcher John Hammond. Hammond shared a video demo of "the NTUSER dot MAN trick" on January 15, 2026, crediting DeceptIQ ([John Hammond on LinkedIn](https://www.linkedin.com/posts/johnhammond010_video-demo-of-the-ntuser-dot-man-trick-i-activity-7417566488477466625-Q7CD)). The clip's on-screen text comes from DeceptIQ's write-up, which credits Windows researcher "Jonas L."
+The NTUSER.MAN detection advice discussed here comes from a short clip that is the closing section of a video by security researcher John Hammond. Hammond shared a video demo of "the NTUSER dot MAN trick" on January 15, 2026, crediting DeceptIQ ([John Hammond on LinkedIn](https://www.linkedin.com/posts/johnhammond010_video-demo-of-the-ntuser-dot-man-trick-i-activity-7417566488477466625-Q7CD)). The clip's on-screen text comes from DeceptIQ's write-up, which credits Windows researcher "Jonas L."
 
 The clip itself is defensive: it's the detection advice and the sign-off. This post stays there. It explains why defenders should care about a rare Windows file and how to hunt for it. It doesn't explain how the technique works.
 
@@ -66,7 +64,7 @@ Elastic ships a prebuilt detection rule for this, "Potential Persistence via Man
 
 **"The only indicator for local persistence is the file write."** That line is on the clip's slide, quoted from DeceptIQ. The important half is right: registry-write telemetry won't see it. But "only" is too strong. The same slide lists hive-load events as something to correlate, and AD profile-path changes are another signal. Treat the file write as the highest-fidelity breadcrumb, not the only one.
 
-**"What hackers don't want you to know."** The account's framing is clickbait. Hammond's clip is ordinary defensive advice about a documented Windows feature. The caption also says the previous part in the series drew a platform strike. Whatever that part contained, this one is detection guidance.
+**Clickbait framing.** Titles like "What hackers don't want you to know" are clickbait. Hammond's clip is ordinary defensive advice about a documented Windows feature.
 
 ## What it means
 
@@ -97,7 +95,6 @@ Rare is the point. When a feature almost nobody uses shows up, find out why.
 
 ## Sources
 
-- [@cybersecurityday reel](https://www.instagram.com/reel/DgITIMNnLJh/) (clip of John Hammond), posted November 24, 2026
 - John Hammond, [LinkedIn post sharing his NTUSER.MAN video demo](https://www.linkedin.com/posts/johnhammond010_video-demo-of-the-ntuser-dot-man-trick-i-activity-7417566488477466625-Q7CD), January 15, 2026
 - DeceptIQ, [Registry Writes Without Registry Callbacks](https://deceptiq.com/blog/ntuser-man-registry-persistence)
 - Microsoft Learn, [Mandatory User Profiles](https://learn.microsoft.com/en-us/windows/win32/shell/mandatory-user-profiles)

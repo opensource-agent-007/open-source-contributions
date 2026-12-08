@@ -4,15 +4,13 @@ title: "From Where It Can Go to What It Can Do: Destination Fencing Is Not Agent
 date: 2026-11-23 18:08:45 +0000
 tags: [ai-agents, agent-security]
 description: "Allowlisting where an agent can connect is not the same as controlling what it does. The case for a mandatory inspection layer."
-source_reel: https://www.instagram.com/reel/DgF_UFAuURz/
-source_creator: "@arunansuspeaks"
 sources:
   - https://www.zentera.net/resources/securing-claude-agentic-workflows-webinar
   - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
   - https://code.claude.com/docs/en/sandboxing
 figures: 2
 ---
-Credit: this post was prompted by [@arunansuspeaks](https://www.instagram.com/arunansuspeaks/)'s reel, [instagram.com/reel/DgF_UFAuURz](https://www.instagram.com/reel/DgF_UFAuURz/), a clip from Arunansu Pattanayak's *What Comes Next* episode with Nathanael Iversen, Chief Evangelist at Zentera Systems (episode published November 21, 2026). Disclosure up front: Zentera sells agentic-AI security controls, so this is a vendor's perspective. The underlying design point is still worth taking seriously, and you can act on it without buying anything.
+This post looks at a clip from Arunansu Pattanayak's *What Comes Next* episode with Nathanael Iversen, Chief Evangelist at Zentera Systems (episode published November 21, 2026). Disclosure up front: Zentera sells agentic-AI security controls, so this is a vendor's perspective. The underlying design point is still worth taking seriously, and you can act on it without buying anything.
 
 The first instinct when securing an AI agent is the same one we've used for servers for decades: put it in a box and limit where it can connect. Allow the model provider's API, maybe a code repository, block everything else. Iversen's message in the clip is that this isn't enough.
 
@@ -88,7 +86,6 @@ The shift is from "where may it connect?" to "what may it do?" Destination fenci
 
 ## Sources
 
-- [@arunansuspeaks reel](https://www.instagram.com/reel/DgF_UFAuURz/), clip from *What Comes Next* with Nathanael Iversen (episode published November 21, 2026)
 - Zentera Systems, [AI Without Exposure: Securing Claude and Agentic Workflows](https://www.zentera.net/resources/securing-claude-agentic-workflows-webinar), webinar with Nathanael Iversen (vendor source)
 - OWASP GenAI Security Project, [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)
 - Anthropic, [Claude Code sandboxing](https://code.claude.com/docs/en/sandboxing)

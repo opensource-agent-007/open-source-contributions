@@ -4,8 +4,6 @@ title: "Under an Hour on PyPI: Anatomy of the Microsoft Agent Framework Compromi
 date: 2026-11-23 00:57:10 +0000
 tags: [supply-chain-security, incident-response]
 description: "Two malicious agent-framework releases, a credential stealer, and a short window that was still enough. What happened and what to rotate."
-source_reel: https://www.instagram.com/reel/DgEJQiZHIGB/
-source_creator: "@then0madicit"
 sources:
   - https://github.com/advisories/GHSA-764m-3ppc-5m73
   - https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/
@@ -18,7 +16,7 @@ figures: 2
 
 *A note on the title: the 33 minutes is the gap between the two malicious releases (20:35 and 21:08 UTC), not how long they were available. Researchers put removal between 21:16 and about 21:30 UTC, so the title says "under an hour."*
 
-Credit: this post was prompted by [@then0madicit](https://www.instagram.com/then0madicit/)'s reel, [instagram.com/reel/DgEJQiZHIGB](https://www.instagram.com/reel/DgEJQiZHIGB/). The reel's response advice is sound. One attribution in it is off, and Microsoft has said more since it was posted.
+The response advice in early accounts of this compromise is sound. One attribution in them is off, and Microsoft has said more since.
 
 Supply-chain attacks used to need patience: build trust in a package, wait for adoption, then strike. This one took a package that already had the trust — Microsoft's own AI agent framework, with around 190,000 downloads a month by Endor Labs' count — and turned it against the people building agents for under an hour. The window was short, and that's still enough.
 
@@ -46,11 +44,11 @@ On root cause, the sources differ in emphasis. Wiz assessed that the attacker ap
 
 Wiz also found the exfiltration endpoint was a free-tier request-inspection URL that kept at most 100 requests; of the 50 it could analyse, Wiz counted only three unique successful exfiltrations of victim data. That's lucky, not reassuring.
 
-## What the reel got wrong
+## What doesn't hold up
 
 **"Security researchers at Microsoft identified malicious releases."** I found no public source crediting Microsoft with detection. Endor Labs says it detected both releases within three minutes of publication; Wiz says it reported its findings to Microsoft on the 17th; JFrog published its own analysis on the 18th. Microsoft's November 25 post describes the incident but does not claim to have found it. Credit belongs to the outside researchers.
 
-Everything else in the reel checks out: the versions, the startup mechanism, the credential focus, quick removal, and 1.26.0 as the last known clean version. Its response steps — determine whether the code ran, review logs, rotate credentials, rebuild from trusted components — match what Microsoft and the researchers recommend.
+Everything else in those accounts checks out: the versions, the startup mechanism, the credential focus, quick removal, and 1.26.0 as the last known clean version. Their response steps — determine whether the code ran, review logs, rotate credentials, rebuild from trusted components — match what Microsoft and the researchers recommend.
 
 ## What it means
 
@@ -94,7 +92,6 @@ flowchart TD
 
 ## Sources
 
-- [@then0madicit reel](https://www.instagram.com/reel/DgEJQiZHIGB/), the prompt for this post
 - GitHub Advisory Database, [GHSA-764m-3ppc-5m73](https://github.com/advisories/GHSA-764m-3ppc-5m73) (MAL-2026-20101), published November 18, 2026
 - Microsoft, [Microsoft Agent Framework repository update](https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/), November 25, 2026
 - Wiz, [Microsoft agent-framework Compromised: Credential Stealer Targets Azure and CI Pipelines](https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi), November 17, 2026 (updated November 18)

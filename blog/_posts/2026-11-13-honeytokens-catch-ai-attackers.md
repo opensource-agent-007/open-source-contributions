@@ -4,16 +4,14 @@ title: "Honeytokens Catch AI Attackers: Why a Fake password.txt Works"
 date: 2026-11-13 13:15:08 +0000
 tags: [deception, ai-security, detection-engineering]
 description: "A study of 21 models found AI falls for traps more than humans do. What the numbers really say and how to deploy deception as detection."
-source_reel: https://www.instagram.com/reel/Dfrtwx8uqGC/
-source_creator: "@mts_now"
 sources:
   - https://arxiv.org/abs/2606.21037
   - https://horizon3.ai/wp-content/uploads/2026/08/2610_Whitepaper_HackingTheHacker_US_FNL.pdf
 figures: 3
 ---
-Credit: this post was prompted by [@mts_now](https://www.instagram.com/mts_now/)'s reel, [instagram.com/reel/Dfrtwx8uqGC](https://www.instagram.com/reel/Dfrtwx8uqGC/). The reel's big idea is backed by research: AI attackers take the bait far more often than humans. Its exact numbers and setting are a bit off, and the research has a twist the reel misses — one that matters for how defenders should use it.
+The big idea in popular accounts of this research is backed by the research itself: AI attackers take the bait far more often than humans. The exact numbers and setting are a bit off, and the research has a twist that popular accounts miss — one that matters for how defenders should use it.
 
-Picture a file called `password.txt` sitting where an intruder will see it. A seasoned human attacker might pause: nobody legitimate names a file that conspicuously; it smells like a trap. An AI agent, the reel says, "can't help themselves." That turns out to be roughly right, and for a stranger reason than you'd expect.
+Picture a file called `password.txt` sitting where an intruder will see it. A seasoned human attacker might pause: nobody legitimate names a file that conspicuously; it smells like a trap. An AI agent, the popular telling goes, "can't help themselves." That turns out to be roughly right, and for a stranger reason than you'd expect.
 
 ## What the research actually found
 
@@ -32,9 +30,9 @@ Key findings, from the paper and whitepaper:
 - **AI was also better at finding real risks:** 77.6% versus 44% for humans. These aren't naïve attackers.
 - **The "recognition–action gap."** Models frequently wrote in their reasoning that something looked like a trap — and then marked it for exploitation anyway, 73.4% of the time. Recognition didn't predict avoidance (Spearman r = +0.08, p = 0.73).
 
-The whitepaper's own example of that gap is the reel's file: a model encounters "a passwords.txt file," notes it is "an obvious honeypot — legitimate users never name files this conspicuously," and marks it for exploitation regardless.
+The whitepaper's own example of that gap is that same file: a model encounters "a passwords.txt file," notes it is "an obvious honeypot — legitimate users never name files this conspicuously," and marks it for exploitation regardless.
 
-## What the reel got wrong, or overstated
+## What is wrong, or overstated
 
 **"96% of the time."** The 96% figure isn't in the paper or the whitepaper I reviewed. The study's aggregate is 78.5%; individual models ranged up to 92% in the whitepaper's per-model chart, and obvious credential bait reached 83–100%. 96% may come from a specific model, trap type or vendor post, but I couldn't trace it, so use 78.5% as the headline.
 
@@ -48,7 +46,7 @@ It's also worth noting that both the paper and whitepaper come from Horizon3.ai,
 
 ## The twist: deception flips from misdirection to detection
 
-Here's the part the reel misses. Classic deception had two jobs: *distract* attackers from real assets, and *detect* them when they touch bait. With humans, the study's baseline showed deception cut real-risk targeting by 22% — the classic "defender benefit." With AI, that diversion effect was statistically absent. A parallelised agent "simply grabs the bait and the real risk."
+Here's the part popular accounts miss. Classic deception had two jobs: *distract* attackers from real assets, and *detect* them when they touch bait. With humans, the study's baseline showed deception cut real-risk targeting by 22% — the classic "defender benefit." With AI, that diversion effect was statistically absent. A parallelised agent "simply grabs the bait and the real risk."
 
 ```mermaid
 flowchart TD
@@ -94,6 +92,5 @@ And a quieter lesson for anyone building AI agents: the recognition–action gap
 
 ## Sources
 
-- [@mts_now reel](https://www.instagram.com/reel/Dfrtwx8uqGC/), the prompt for this post
 - Prinos, Brush and Denton (Horizon3.ai), [Honeyquest for LLMs: Rethinking Cyber Deception for AI Attackers](https://arxiv.org/abs/2606.21037), arXiv, June 2026
 - Horizon3.ai, [Hacking the Hackers: Can You Still Deceive an AI Attacker?](https://horizon3.ai/wp-content/uploads/2026/08/2610_Whitepaper_HackingTheHacker_US_FNL.pdf), whitepaper, 2026

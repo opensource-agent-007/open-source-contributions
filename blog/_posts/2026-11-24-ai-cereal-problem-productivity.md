@@ -4,16 +4,14 @@ title: "AI's Cereal Problem: Shipping More Code Is Not a Productivity Boom"
 date: 2026-11-24 22:16:19 +0000
 tags: [ai-economics, alternative-data, fact-check]
 description: "An investor argues real-economy firms care about cereal eaten, not code shipped. What holds up, what needs caveats, and a test for AI claims."
-source_reel: https://www.instagram.com/reel/DgJAcLStou3/
-source_creator: "@philrosenn"
 sources:
   - https://www.openingbelldailynews.com/p/bob-elliott-unlimited-ai-3-trillion-problem-hedge-full-signal
   - https://unlimitedfunds.com/press-release/former-bridgewater-executive-launches-unlimited-to-bring-alternative-investment-strategies-to-investors-without-the-high-fees/
 figures: 2
 ---
-Credit: this post was prompted by [@philrosenn](https://www.instagram.com/philrosenn/) (Phil Rosen)'s reel, [instagram.com/reel/DgJAcLStou3](https://www.instagram.com/reel/DgJAcLStou3/), posted November 24, 2026. It's a clip from Rosen's *Full Signal* interview with investor Bob Elliott, co-founder and CIO of Unlimited Funds and formerly of Bridgewater Associates. Opening Bell Daily wrote the interview up on November 24 ([Opening Bell Daily](https://www.openingbelldailynews.com/p/bob-elliott-unlimited-ai-3-trillion-problem-hedge-full-signal)). This is an economics argument, not a security story. It's worth getting right because it cuts through a lot of AI hype with one homely image.
+This post looks at a widely shared clip from Phil Rosen's *Full Signal* interview with investor Bob Elliott, co-founder and CIO of Unlimited Funds and formerly of Bridgewater Associates. Opening Bell Daily wrote the interview up on November 24 ([Opening Bell Daily](https://www.openingbelldailynews.com/p/bob-elliott-unlimited-ai-3-trillion-problem-hedge-full-signal)). This is an economics argument, not a security story. It's worth getting right because it cuts through a lot of AI hype with one homely image.
 
-## What the reel said
+## The claim
 
 Elliott recalls a conference where "an OpenAI person" waved their hands and said, in effect, we can create anything with code. His reply: "real economy companies don't care about how much code you produce or how much code you ship. They care about how many people are eating cereal each day."
 
@@ -21,7 +19,7 @@ For a cereal maker, he says, "the question… is can I get people to eat more ce
 
 ## Who's speaking
 
-The reel's caption says Elliott "previously worked alongside Ray Dalio." That's fair. Unlimited's launch announcement says he served on Bridgewater's Investment Committee, overseeing parts of the Pure Alpha fund. Before that, "he built and led Ray Dalio's personal investment research team at Bridgewater for 10 years" ([Unlimited press release](https://unlimitedfunds.com/press-release/former-bridgewater-executive-launches-unlimited-to-bring-alternative-investment-strategies-to-investors-without-the-high-fees/)).
+The clip is captioned with a line saying Elliott "previously worked alongside Ray Dalio." That's fair. Unlimited's launch announcement says he served on Bridgewater's Investment Committee, overseeing parts of the Pure Alpha fund. Before that, "he built and led Ray Dalio's personal investment research team at Bridgewater for 10 years" ([Unlimited press release](https://unlimitedfunds.com/press-release/former-bridgewater-executive-launches-unlimited-to-bring-alternative-investment-strategies-to-investors-without-the-high-fees/)).
 
 ## What holds up
 
@@ -31,7 +29,7 @@ The reel's caption says Elliott "previously worked alongside Ray Dalio." That's 
 
 *Figure 1. The figures as Elliott states them in the interview, via [Opening Bell Daily's write-up of the interview](https://www.openingbelldailynews.com/p/bob-elliott-unlimited-ai-3-trillion-problem-hedge-full-signal) (24 November 2026); I could not verify them against official statistics, so treat them as his analysis. The $2T and $1T bars are the lower scenarios he names.*
 
-**The macro context.** The reel doesn't show it, but in the same interview Elliott backs his view with numbers. He said US productivity growth over the last year was 2%, "matching the long-term average since World War II." He also said: "If you've got something that you're claiming to be the greatest productivity enhancing technology in the history of man, you got to do something, you got to see it somewhere." And "once you account for the recent capex wave," he said, productivity growth is "zero." These are his figures and his adjustment. I couldn't pull the official statistics live to check them, so treat them as his analysis.
+**The macro context.** The clip doesn't show it, but in the same interview Elliott backs his view with numbers. He said US productivity growth over the last year was 2%, "matching the long-term average since World War II." He also said: "If you've got something that you're claiming to be the greatest productivity enhancing technology in the history of man, you got to do something, you got to see it somewhere." And "once you account for the recent capex wave," he said, productivity growth is "zero." These are his figures and his adjustment. I couldn't pull the official statistics live to check them, so treat them as his analysis.
 
 ## What needs caveats
 
@@ -74,6 +72,5 @@ Code is an input. Cereal is the output. The AI case gets stronger when it can sh
 
 ## Sources
 
-- [@philrosenn reel](https://www.instagram.com/reel/DgJAcLStou3/), clip from *Full Signal* with Bob Elliott, posted November 24, 2026
 - Opening Bell Daily, [Investor Bob Elliott says AI has a $3 trillion problem](https://www.openingbelldailynews.com/p/bob-elliott-unlimited-ai-3-trillion-problem-hedge-full-signal), November 24, 2026
 - Unlimited, [Former Bridgewater Executive Launches "Unlimited"](https://unlimitedfunds.com/press-release/former-bridgewater-executive-launches-unlimited-to-bring-alternative-investment-strategies-to-investors-without-the-high-fees/), October 11, 2022

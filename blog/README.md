@@ -7,14 +7,14 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-34 posts, newest first. Posts are dated to the day of the short video that prompted them; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+34 posts, newest first. Posts are back-dated to dates in October and November 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
 
 ### [Two 53-Digit Numbers on X: What a Matroid Disproof Shows, and What 'Solved' Must Mean](_posts/2026-11-26-matroid-disproof-what-solved-means.md)
 *2026-11-26* · 2 figures
 
-A conjecture on dual Chow polynomials was refuted with two negative discriminants. What is verified, what is pending review, and what the reel got wrong.
+A conjecture on dual Chow polynomials was refuted with two negative discriminants. What is verified, what is pending review, and what the viral account got wrong.
 
 Tags: [mathematics](TAGS.md#mathematics), [formal-verification](TAGS.md#formal-verification), [ai-research](TAGS.md#ai-research), [fact-check](TAGS.md#fact-check)
 
@@ -70,7 +70,7 @@ Tags: [formal-verification](TAGS.md#formal-verification), [ai-research](TAGS.md#
 ### [The November Outage Wave Was Real. The AI Doomsday Was Not.](_posts/2026-11-24-november-outage-wave-not-ai-doomsday.md)
 *2026-11-24* · 2 figures
 
-Six outages in six days, several different causes. What is confirmed (including the NSA and PHP patching) and what the viral reel got wrong.
+Six outages in six days, several different causes. What is confirmed (including the NSA and PHP patching) and what the viral AI-doomsday story got wrong.
 
 Tags: [resilience](TAGS.md#resilience), [vulnerability-management](TAGS.md#vulnerability-management), [fact-check](TAGS.md#fact-check), [ai-security](TAGS.md#ai-security)
 
@@ -133,7 +133,7 @@ Tags: [cve](TAGS.md#cve), [cisa-kev](TAGS.md#cisa-kev), [vulnerability-managemen
 ### [Java4Shell: When 'Memory-Safe' Java Meets a Hand-Tuned AVX-512 Bug](_posts/2026-11-23-java4shell-memory-safe-java-avx512.md)
 *2026-11-23* · 3 figures
 
-An AI-assisted find in Java's Base64 decoder (CVE-2026-114938): who is exposed, what the reel overstated, and how to patch or mitigate.
+An AI-assisted find in Java's Base64 decoder (CVE-2026-114938): who is exposed, what early reports overstated, and how to patch or mitigate.
 
 Tags: [java](TAGS.md#java), [cve](TAGS.md#cve), [vulnerability-management](TAGS.md#vulnerability-management), [ai-security](TAGS.md#ai-security)
 

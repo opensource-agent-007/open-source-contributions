@@ -4,21 +4,19 @@ title: "Seat Maps, Ghost Jobs and Oil-Tank Shadows: What AI Agents Add to Old Al
 date: 2026-11-26 10:39:21 +0000
 tags: [alternative-data, ai-agents, fact-check]
 description: "Three trades that predate AI agents. What agents change (cost and scale), what they do not, and why signals decay once crowded."
-source_reel: https://www.instagram.com/reel/DgM6RNHKDtS/
-source_creator: "@lihong_062"
 sources:
   - https://freeportmarkets.com/logbook/professional-punters-s1e6.html
   - https://medium.com/from-the-macroscope/the-science-behind-the-signal-tracking-unknown-oil-tanks-around-the-world-9fc917e25795
   - https://www.resumebuilder.com/3-in-10-companies-currently-have-fake-job-posting-listed/
 figures: 2
 ---
-Credit: this post was prompted by [@lihong_062](https://www.instagram.com/lihong_062/) (Lihong Wang, Freeport)'s reel, [instagram.com/reel/DgM6RNHKDtS](https://www.instagram.com/reel/DgM6RNHKDtS/), posted November 26, 2026. It's a clip from her *Professional Punters* conversation with Brian Huang, co-founder of Glider, with the chyron "Hedge funds book fake flights to predict airline earnings." The underlying ideas are real and interesting. The framing — that these are trades "AI agents uniquely enable" — oversells what's new. One credential in the caption is wrong.
+This post looks at a widely shared clip from Lihong Wang's *Professional Punters* conversation with Brian Huang, co-founder of Glider, with the on-screen caption "Hedge funds book fake flights to predict airline earnings." The underlying ideas are real and interesting. The framing — that these are trades "AI agents uniquely enable" — oversells what's new. One credential given for Huang is wrong.
 
-## What the reel said
+## The claim
 
 Huang lists three examples. First, corporate job postings: LLMs "can kind of match what those postings are to which part of the company and then do some reasonable inference on whether this company is actually growing." Firms push back: "They don't want to get shorted by hedge funds, so they put out fake job postings." Second, airlines: funds "had agents book tickets on airlines, basically, and then cancel tickets, or just go into the section for seat selection," to see "how full the actual flight is," and "then you can basically calculate the earnings of the airlines." Third, "an older trade": satellite images and image recognition measuring "how deep the shadow cast on… oil storages are."
 
-The caption opens with the question "What trades do AI agents uniquely enable?" and describes Huang as "MIT Ex-XTX CEO @ Glider."
+The clip is introduced with the question "What trades do AI agents uniquely enable?" and describes Huang as "MIT Ex-XTX CEO @ Glider."
 
 ## Who's speaking
 
@@ -71,7 +69,6 @@ That has two consequences the clip only half covers. First, signals decay faster
 
 ## Sources
 
-- [@lihong_062 reel](https://www.instagram.com/reel/DgM6RNHKDtS/), posted November 26, 2026
 - Freeport Markets, [Professional Punters S1E6: Brian Huang on XTX & ML-Driven Trading](https://freeportmarkets.com/logbook/professional-punters-s1e6.html)
 - Orbital Insight (Jason Lohn), [The Science Behind the Signal: Tracking Unknown Oil Tanks Around the World](https://medium.com/from-the-macroscope/the-science-behind-the-signal-tracking-unknown-oil-tanks-around-the-world-9fc917e25795), September 29, 2016
 - ResumeBuilder, [3 in 10 Companies Currently Have Fake Job Postings Listed](https://www.resumebuilder.com/3-in-10-companies-currently-have-fake-job-posting-listed/), updated June 18, 2024

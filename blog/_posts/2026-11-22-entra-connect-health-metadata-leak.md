@@ -4,15 +4,13 @@ title: "Nothing Secret Was Taken. Why the Entra Connect Health Leak Still Matter
 date: 2026-11-22 03:26:33 +0000
 tags: [identity, phishing, incident-analysis]
 description: "No passwords or tokens were exposed, but admin emails and tenant details are reconnaissance gold. What Microsoft said and what to do."
-source_reel: https://www.instagram.com/reel/DgB1jxkgARo/
-source_creator: "@zerodaybriefing"
 sources:
   - https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/
   - https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths
   - https://expertinsights.com/news/microsoft-entra-connect-health-flaw
 figures: 2
 ---
-Credit: this post was prompted by [@zerodaybriefing](https://www.instagram.com/zerodaybriefing/)'s reel, [instagram.com/reel/DgB1jxkgARo](https://www.instagram.com/reel/DgB1jxkgARo/). Every factual claim in the reel matches Microsoft's own customer notice as reported. This post adds the details the reel had no room for, and makes the case for why "no passwords or tokens" isn't the end of the story.
+Early accounts of this incident match Microsoft's own customer notice as reported. This post adds the details those short accounts had no room for, and makes the case for why "no passwords or tokens" isn't the end of the story.
 
 Microsoft's notice has a reassuring list at its centre: no passwords, no password hashes, no authentication tokens, no valid keys. It's easy to read that, exhale, and move on. That would be a mistake. What was taken is a well-organised list of exactly who runs identity at each affected company, and what they run.
 
@@ -47,7 +45,7 @@ What was not exposed: user passwords, password hashes, authentication tokens, va
 
 Microsoft has not said who exploited the flaw, how many tenants were affected, or when the access began. BleepingComputer reported that more than a dozen admins said on Reddit they had received the notice, and that some managed service providers received notices for several customer tenants.
 
-## What the reel got right
+## What checks out
 
 All of it, in substance. The July-to-November 9 window, the list of exposed fields, "no passwords or tokens," the November 19 fix, and the three recommended actions — warn your team, use phishing-resistant MFA on admin accounts, check Entra sign-in logs — all line up with Microsoft's notice.
 
@@ -97,7 +95,6 @@ And as a general habit: when a vendor says "nothing sensitive was exposed," ask 
 
 ## Sources
 
-- [@zerodaybriefing reel](https://www.instagram.com/reel/DgB1jxkgARo/), the prompt for this post
 - BleepingComputer, [Microsoft Entra Connect Health flaw exploited to steal tenant data](https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/), November 21, 2026
 - Microsoft Learn, [Conditional Access authentication strengths](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-strengths)
 - Expert Insights, [Microsoft Says an Entra Connect Health Flaw Exposed Admin Emails and Tenant Details](https://expertinsights.com/news/microsoft-entra-connect-health-flaw), November 23, 2026

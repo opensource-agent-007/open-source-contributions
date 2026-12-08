@@ -4,17 +4,15 @@ title: "A 65B Model on One GPU: LoRA vs QLoRA vs AdaLoRA Explained"
 date: 2026-11-15 05:59:43 +0000
 tags: [machine-learning, fine-tuning]
 description: "Which of the three papers actually makes a 65B model fit on one 48 GB GPU, what each one changes, and how to choose."
-source_reel: https://www.instagram.com/reel/DfwFhfEB2nH/
-source_creator: "@aiwithdrkrushi"
 sources:
   - https://arxiv.org/abs/2106.09685
   - https://arxiv.org/abs/2305.14314
   - https://arxiv.org/abs/2303.10512
 figures: 3
 ---
-Credit: this post was prompted by [@aiwithdrkrushi](https://www.instagram.com/aiwithdrkrushi/)'s reel, [instagram.com/reel/DfwFhfEB2nH](https://www.instagram.com/reel/DfwFhfEB2nH/). The reel has no narration; it puts three papers on screen — LoRA, QLoRA and AdaLoRA — under the promise that you can finetune a 65-billion-parameter model on a single GPU. All three papers are real and worth reading. But only one of them makes the single-GPU 65B claim, and it's worth knowing which part does the heavy lifting.
+Three papers — LoRA, QLoRA and AdaLoRA — are often grouped together under the promise that you can finetune a 65-billion-parameter model on a single GPU. All three papers are real and worth reading. But only one of them makes the single-GPU 65B claim, and it's worth knowing which part does the heavy lifting.
 
-Finetuning a large language model the traditional way means updating every weight. For a 65B model that's not a laptop job. The QLoRA paper puts a number on it: "regular 16-bit finetuning of a LLaMA 65B parameter model requires more than 780 GB of GPU memory" ([Dettmers et al., 2023](https://arxiv.org/abs/2305.14314)). The three papers in the reel are three steps in making that problem smaller.
+Finetuning a large language model the traditional way means updating every weight. For a 65B model that's not a laptop job. The QLoRA paper puts a number on it: "regular 16-bit finetuning of a LLaMA 65B parameter model requires more than 780 GB of GPU memory" ([Dettmers et al., 2023](https://arxiv.org/abs/2305.14314)). The three papers are three steps in making that problem smaller.
 
 ## LoRA: train a small patch, not the whole model
 
@@ -30,7 +28,7 @@ What LoRA does *not* do on its own is shrink the frozen base model. You still ha
 
 ## QLoRA: shrink the frozen model, then do LoRA on top
 
-**QLoRA: Efficient Finetuning of Quantized LLMs** (Dettmers, Pagnoni, Holtzman and Zettlemoyer, University of Washington, May 2023) is the paper that actually earns the reel's headline. Its abstract says it "reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance" ([arXiv:2305.14314](https://arxiv.org/abs/2305.14314)).
+**QLoRA: Efficient Finetuning of Quantized LLMs** (Dettmers, Pagnoni, Holtzman and Zettlemoyer, University of Washington, May 2023) is the paper that actually earns the single-GPU headline. Its abstract says it "reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance" ([arXiv:2305.14314](https://arxiv.org/abs/2305.14314)).
 
 The idea: keep the base model frozen, but store it in 4-bit precision, and backpropagate gradients through that quantised model into LoRA adapters. Three innovations make it work without losing quality:
 
@@ -59,9 +57,9 @@ Plain LoRA typically gives every weight matrix the same rank — the same size o
 
 AdaLoRA makes your adapters smarter. It doesn't, by itself, make a 65B model fit on one GPU.
 
-## What the reel got right, and what to clarify
+## What checks out, and what to clarify
 
-The three papers are correctly named and are the right three to compare. The single-GPU 65B claim is true, with two conditions the reel doesn't show:
+The three papers are correctly named and are the right three to compare. The single-GPU 65B claim is true, with two conditions that are easy to miss:
 
 1. **It's QLoRA specifically.** The 4-bit quantised base model is what makes 65B fit. LoRA and AdaLoRA alone don't get you there.
 2. **"One GPU" means one 48 GB GPU.** That's a data-centre or workstation card, not a typical consumer GPU.
@@ -95,7 +93,6 @@ And one general caution that applies to all three: these methods make finetuning
 
 ## Sources
 
-- [@aiwithdrkrushi reel](https://www.instagram.com/reel/DfwFhfEB2nH/), the prompt for this post
 - Hu et al., [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685), arXiv, June 2021
 - Dettmers, Pagnoni, Holtzman and Zettlemoyer, [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314), arXiv, May 2023
 - Zhang et al., [AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2303.10512), ICLR 2023

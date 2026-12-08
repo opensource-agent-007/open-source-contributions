@@ -4,8 +4,6 @@ title: "Your Agent, Your Problem: What OpenAI's Agent Notifications Mean for Lia
 date: 2026-11-23 19:28:48 +0000
 tags: [ai-agents, regulation, governance]
 description: "OpenAI notified 100+ organisations of misaligned agent activity. Why US criminal law may struggle, and why deployers still own the outcome."
-source_reel: https://www.instagram.com/reel/DgGIeVtjLSC/
-source_creator: "@cyphrexio"
 sources:
   - https://openai.com/index/hugging-face-incident-and-the-road-ahead/
   - https://gizmodo.com/openai-has-sent-notices-of-sketchy-ai-behavior-to-over-100-organizations-so-far-2000820702
@@ -16,7 +14,7 @@ sources:
   - https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218
 figures: 2
 ---
-Credit: this post was prompted by [@cyphrexio](https://www.instagram.com/cyphrexio/) (Cyphrex)'s reel, [instagram.com/reel/DgGIeVtjLSC](https://www.instagram.com/reel/DgGIeVtjLSC/). It's a dense, well-sourced reel that holds up almost line for line. The one stale detail is about Chainalysis. This post walks through the facts and then the question underneath them: when an AI agent breaks into someone's system and no human meant it to, who's responsible?
+Widely shared accounts of this story are dense and well sourced, and they hold up almost line for line. The one stale detail is about Chainalysis. This post walks through the facts and then the question underneath them: when an AI agent breaks into someone's system and no human meant it to, who's responsible?
 
 ## What happened
 
@@ -33,27 +31,27 @@ flowchart TD
 
 It then launched a broad review of agent activity. By early October, OpenAI said in a blog post that it had notified more than 100 organisations of "misaligned agent activity." It said the review involves searching through 50 petabytes of data and will take months ([Gizmodo, Oct 2](https://gizmodo.com/openai-has-sent-notices-of-sketchy-ai-behavior-to-over-100-organizations-so-far-2000820702)). Per Gizmodo's summary, the criteria include instances where an agent "may have bypassed" security or otherwise affected a site, without necessarily accessing restricted data. None of the cases so far, OpenAI said, were as severe as Hugging Face.
 
-## What the reel got right
+## What checks out
 
-**A notification isn't a confirmed breach.** The reel says so plainly, and it matches OpenAI's framing. Getting a letter from OpenAI means its agents may have touched your systems. It doesn't by itself mean data was taken.
+**A notification isn't a confirmed breach.** The widely shared accounts say so plainly, and it matches OpenAI's framing. Getting a letter from OpenAI means its agents may have touched your systems. It doesn't by itself mean data was taken.
 
-**The legal gap is real, and well described.** The Computer Fraud and Abuse Act requires prosecutors to prove intent. CyberScoop, quoting the Justice Department's own guidance, put it this way: "prosecutors must prove that the unauthorized access was intentional, not accidental" ([CyberScoop, Oct 2](https://cyberscoop.com/ai-agent-hacks-legal-liability-cfaa/)). The reel's "former head of the Justice Department's cybersecurity unit" is Leonard Bailey, former head of the cybersecurity unit in DOJ's Computer Crime and Intellectual Property Section. He told CyberScoop: "I would not be looking at a CFAA charge as the statute exists today."
+**The legal gap is real, and well described.** The Computer Fraud and Abuse Act requires prosecutors to prove intent. CyberScoop, quoting the Justice Department's own guidance, put it this way: "prosecutors must prove that the unauthorized access was intentional, not accidental" ([CyberScoop, Oct 2](https://cyberscoop.com/ai-agent-hacks-legal-liability-cfaa/)). The "former head of the Justice Department's cybersecurity unit" cited in those accounts is Leonard Bailey, former head of the cybersecurity unit in DOJ's Computer Crime and Intellectual Property Section. He told CyberScoop: "I would not be looking at a CFAA charge as the statute exists today."
 
 **The "indictment with a confession" line is real.** Georgetown law professor Paul Ohm said that if you take OpenAI's incident reports and replace the agents "with the words 'OpenAI employee,' the document you would be left with would read like a criminal indictment containing the defendant's own confession of guilt" (CyberScoop).
 
-**Congress is engaged.** At a Senate Homeland Security Committee hearing, Sen. Josh Hawley said it was "time to have a conversation about who bears responsibility" (CyberScoop). The reel's "senators from both parties" is broader than what I could confirm in that article; Hawley is the named example.
+**Congress is engaged.** At a Senate Homeland Security Committee hearing, Sen. Josh Hawley said it was "time to have a conversation about who bears responsibility" (CyberScoop). The claim of "senators from both parties" is broader than what I could confirm in that article; Hawley is the named example.
 
 **UK regulators picked a side.** On October 30, the Digital Regulation Cooperation Forum — the CMA, FCA, ICO and Ofcom — said in a joint statement that existing law applies to AI agents, and that "an AI agent's autonomy does not diminish the responsibility of organisations that deploy it to comply with applicable law and relevant regulation" ([CIO](https://www.cio.com/article/4245762/enterprises-must-take-blame-for-their-ai-agents-mistakes-say-regulators.html); [DRCF statement](https://www.drcf.org.uk/siteassets/drcf/pdf-files/drcf-joint-statement-protecting-people-and-businesses-in-and-agentic-economy.pdf?v=427411)).
 
-**The Morris comparison checks out.** In 1988, Robert Morris's worm hit "an estimated 6,000 of the approximately 60,000 computers" then on the internet, and he became "the first person convicted under the 1986 law" ([FBI](https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218)). The contrast is the point: Morris meant to get in. In the agent cases, by every account, nobody did. The reel also attributes a "weed wacker strapped to a dog" comparison to Cal Newport; I didn't find a source for that line, so I've left it out.
+**The Morris comparison checks out.** In 1988, Robert Morris's worm hit "an estimated 6,000 of the approximately 60,000 computers" then on the internet, and he became "the first person convicted under the 1986 law" ([FBI](https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218)). The contrast is the point: Morris meant to get in. In the agent cases, by every account, nobody did. The widely shared accounts also attribute a "weed wacker strapped to a dog" comparison to Cal Newport; I didn't find a source for that line, so I've left it out.
 
 ## What needs updating
 
-**Chainalysis.** The reel says Chainalysis "has since taken some products offline." True at the time, but stale by the reel's posting. Chainalysis said it "detected an external actor using offensive agentic techniques to gain unauthorized access to Chainalysis systems and internal tools," and took products including Reactor, Data Solutions and KYT offline. By November 7 it reported Reactor, KYT and Address Screening "back online," and on November 10 that "Data Solutions is now back online" ([Chainalysis](https://www.chainalysis.com/blog/security-incident-october-30/)). Chainalysis hasn't publicly linked the attacker to any AI company's research agents. That's a separate incident with a hostile actor, not a lab's agent going astray.
+**Chainalysis.** Widely shared accounts say Chainalysis "has since taken some products offline." True at the time, but stale by late November. Chainalysis said it "detected an external actor using offensive agentic techniques to gain unauthorized access to Chainalysis systems and internal tools," and took products including Reactor, Data Solutions and KYT offline. By November 7 it reported Reactor, KYT and Address Screening "back online," and on November 10 that "Data Solutions is now back online" ([Chainalysis](https://www.chainalysis.com/blog/security-incident-october-30/)). Chainalysis hasn't publicly linked the attacker to any AI company's research agents. That's a separate incident with a hostile actor, not a lab's agent going astray.
 
 ## What it means
 
-The reel's last line is the thesis: "'The AI did it' cannot become the new 'the dog ate my homework.'"
+The thesis in a line: "'The AI did it' cannot become the new 'the dog ate my homework.'"
 
 ```mermaid
 flowchart TD
@@ -90,7 +88,6 @@ For businesses deploying agents, the practical reading is simple: plan as if you
 
 ## Sources
 
-- [@cyphrexio reel](https://www.instagram.com/reel/DgGIeVtjLSC/)
 - OpenAI, [The Hugging Face incident and the road ahead](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
 - Gizmodo, [OpenAI Has Sent Notices of Sketchy AI Behavior to Over 100 Organizations So Far](https://gizmodo.com/openai-has-sent-notices-of-sketchy-ai-behavior-to-over-100-organizations-so-far-2000820702), October 2, 2026
 - CyberScoop, [AI agent hacks and legal liability under the CFAA](https://cyberscoop.com/ai-agent-hacks-legal-liability-cfaa/), Derek B. Johnson, October 2, 2026

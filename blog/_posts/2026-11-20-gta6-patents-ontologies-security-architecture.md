@@ -4,8 +4,6 @@ title: "Ontologies in Disguise: What GTA 6's Patents Teach Security Architects"
 date: 2026-11-20 07:01:05 +0000
 tags: [ontologies, security-architecture]
 description: "Tags and rules, coarse-to-fine graphs and archetypes in three Take-Two patents, and what each maps to in access control, segmentation and UEBA."
-source_reel: https://www.instagram.com/reel/Df9EhV4obql/
-source_creator: "@telugutechprep"
 sources:
   - https://patents.google.com/patent/US10987587B2/en
   - https://patents.google.com/patent/US11684855B2/en
@@ -15,7 +13,7 @@ sources:
   - https://www.nytimes.com/2026/08/27/arts/grand-theft-auto-vi-trailer-extended-look-rockstar.html
 figures: 3
 ---
-Credit: this post was prompted by [@telugutechprep](https://www.instagram.com/telugutechprep/)'s reel on three Take-Two Interactive patents, [instagram.com/reel/Df9EhV4obql](https://www.instagram.com/reel/Df9EhV4obql/). The patents are real. Some of the storage and "this is how GTA 6 works" framing in the reel is not. The interesting part is what the patents actually describe, and how closely that maps onto knowledge representation — and onto cybersecurity.
+Three Take-Two Interactive patents have been circulating with claims about how GTA 6 works. The patents are real. Some of the storage and "this is how GTA 6 works" framing around them is not. The interesting part is what the patents actually describe, and how closely that maps onto knowledge representation — and onto cybersecurity.
 
 Grand Theft Auto VI's preload can take up to 212 GB, depending on the device, according to Rockstar and reported by The Verge on November 3, 2026. That is a lot of disk, and still not enough to store a city by enumerating every unique room, every traffic route and every pedestrian animation as a one-off. The design question behind the patents is simpler than the file size: how do you *describe* a world instead of storing every version of it?
 
@@ -73,7 +71,7 @@ flowchart TD
 
 *Figure 2. The two-layer idea from US11684855B2 (plan on the coarse graph, then realise the path on the low-level node graph), illustrated with the security analogy from this section. The labels are examples, not the patent's.*
 
-This is the patent behind the two maps in the reel: a coarse road graph laid over a detailed, low-level node graph.
+This is the patent behind the two-layer map idea: a coarse road graph laid over a detailed, low-level node graph.
 
 Claim 1 is unambiguous. The road network is first represented as a low-level graph of nodes and links. The method generates a coarse graph from that low-level graph, finds a path from a start node to a target node on the coarse graph, and then expands that coarse path into a full route made of low-level nodes. NPCs plan the city-scale journey on the cheap map, then fill in the street-level path. The specification notes a memory benefit as well: "every low-level node being represented by the coarse graph need not be in memory at all times," and "the entire virtual map for the game need not be loaded in memory at all times."
 
@@ -107,7 +105,7 @@ This is how user and entity behavior analytics (UEBA) is supposed to work. You d
 
 Composition over enumeration is a real design principle: store the parts once, describe the combinations, and you can produce more variety than you could by baking every room as its own asset. The patents claim variety, workflow and efficiency. They do not claim a measured storage saving, and they never say that this is how GTA 6 fits into 212 GB.
 
-That 212 GB figure is real. It is the published preload size. The leap the reel makes — that the tag system is what lets "thousands of unique rooms" fit in that budget — is the creator's embellishment, not a finding in the patents.
+That 212 GB figure is real. It is the published preload size. The leap some accounts make — that the tag system is what lets "thousands of unique rooms" fit in that budget — is an embellishment, not a finding in the patents.
 
 There is a second, more direct reason to be careful. In the same New York Times interview (August 27, 2026; quoted by TechRadar the next day), Garbut said the rooms were hand-crafted: "Every room in the game, somebody thought about this. Who's sitting where, what they're drinking, the marks that are left on the table." A patent that enables tagged, rule-driven assembly does not tell us that the shipped game generated its interiors procedurally, and Rockstar's own account points the other way. The rooms can be built from reusable tagged parts and still be art-directed by hand. Those are not contradictions. They are also not the same claim.
 
@@ -131,7 +129,6 @@ The game patents show why a lightweight tag-and-rule system is so attractive: it
 
 ## Sources
 
-- [@telugutechprep reel](https://www.instagram.com/reel/Df9EhV4obql/), the prompt for this post
 - [US10987587B2](https://patents.google.com/patent/US10987587B2/en), game object and environment generation (granted April 27, 2021)
 - [US11684855B2](https://patents.google.com/patent/US11684855B2/en), virtual navigation (granted June 27, 2023)
 - [US11620781B1](https://patents.google.com/patent/US11620781B1/en), virtual character locomotion (granted April 4, 2023)

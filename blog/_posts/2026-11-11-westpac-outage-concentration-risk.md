@@ -4,8 +4,6 @@ title: "One App, One Rail, One Point of Failure: Lessons From Westpac's 7-Hour O
 date: 2026-11-11 14:51:38 +0000
 tags: [resilience, incident-analysis]
 description: "Four bank failures in November, four different causes, one lesson about hidden concentration in brands, data centres and payment rails."
-source_reel: https://www.instagram.com/reel/DfmvN18B_Qy/
-source_creator: "@aden_gomes"
 sources:
   - https://www.nine.com.au/australia-news/westpac-outage-issues-customers-unable-to-use-app-online-banking-payid-osko-payments-20261110-p61d31.html
   - https://7news.com.au/news/westpac-hit-by-outage-as-customers-grumble-this-is-happening-way-too-often-c-23144285
@@ -17,7 +15,7 @@ sources:
   - https://g1.globo.com/economia/noticia/2026/11/06/pix-fora-do-ar-quase-10-mil-usuarios-relatam-dificuldades-em-bancos.ghtml
 figures: 2
 ---
-Credit: this post was prompted by [@aden_gomes](https://www.instagram.com/aden_gomes/)'s reel, [instagram.com/reel/DfmvN18B_Qy](https://www.instagram.com/reel/DfmvN18B_Qy/). The reel strings together four very different banking failures from one fortnight into a single, useful idea: a backup that shares the same infrastructure isn't a backup. Most of its facts hold up. A couple need sharper edges.
+Four very different banking failures from one fortnight share a single, useful idea: a backup that shares the same infrastructure isn't a backup. Most of the facts in circulation about them hold up. A couple need sharper edges.
 
 Imagine you're at the checkout and your card fails. No problem, you think, you've got your other bank's app. Then that fails too — because, it turns out, it's the same bank under a different logo. That's not a hypothetical. It's what some Australians found on Tuesday, November 10, 2026.
 
@@ -40,17 +38,17 @@ The outage reached beyond the Westpac brand. YourLifeChoices reported that custo
 
 ## The other three, and why they're different
 
-The reel's point is that four failures with four different causes had the same result for customers. That holds.
+The point is that four failures with four different causes had the same result for customers. That holds.
 
 - **Paraguay:** Ueno Bank's services stopped in the early hours of Tuesday, November 3. Ueno said it had 2.9 million customers, around 60% of Paraguay's adults; the central bank said about 1.8 million depositors. By that Saturday, almost 1.2 million customers had received an advance payment from the state deposit-guarantee fund. The collapse also led the Senate to impeach and remove President Santiago Peña ([NPR, November 9, 2026](https://www.npr.org/2026/11/09/nx-s1-6034066/paraguay-president-pena-ueno)). Cause: an insolvent bank.
 - **Japan:** On Friday, November 6, an equipment failure at the West Japan Center of the shared Shinkin Joint System took 128 shinkin banks offline at about 3,430 branches — ATMs, counter transactions and online banking — according to BlockWest, citing Bloomberg, TV Asahi and Jiji Press. Shinkin banks in eastern Japan, on a separate centre, were unaffected; some services returned later that day ([BlockWest](https://blockwest.co/japan-shinkin-banks-outage-128/)). Cause: one shared data centre.
 - **Brazil:** On the evening of Friday, November 6, users of Itaú, Bradesco, Santander, Nubank, Inter and others reported trouble with Pix instant transfers, with Downdetector complaints peaking around 10,000 at 7:15pm. The Banco Central said Pix had "uma indisponibilidade parcial" — a partial unavailability — that was "rapidamente resolvido," quickly resolved ([g1](https://g1.globo.com/economia/noticia/2026/11/06/pix-fora-do-ar-quase-10-mil-usuarios-relatam-dificuldades-em-bancos.ghtml)). Cause: the national instant-payment rail.
 
-**One correction:** the reel says Brazil's outage hit "on payday." I couldn't verify that November 6 was a payday, and the g1 report doesn't say so. It was a brief, partial outage on a Friday evening.
+**One correction:** some accounts say Brazil's outage hit "on payday." That is not stated in public sources: I couldn't verify that November 6 was a payday, and the g1 report doesn't say so. It was a brief, partial outage on a Friday evening.
 
 ## What it means: three kinds of concentration
 
-The reel's insight is that "three logos" can mean "one road." These four cases show three different ways that happens:
+The insight is that "three logos" can mean "one road." These four cases show three different ways that happens:
 
 ```mermaid
 flowchart TD
@@ -72,7 +70,7 @@ flowchart TD
 
 1. **Brand concentration.** St.George, Bank of Melbourne and Westpac look like different banks. They share systems. Your "backup bank" may not be one.
 2. **Infrastructure concentration.** 128 Japanese banks shared one regional data centre. Each was independent on paper and identical in failure.
-3. **Rail concentration.** Different banks and apps can all depend on one instant-payment rail — PayID/NPP in Australia, Pix in Brazil. The reel makes the same point about India, where multiple payment apps run on the UPI rail; if they all draw on one bank account, three apps are still one dependency.
+3. **Rail concentration.** Different banks and apps can all depend on one instant-payment rail — PayID/NPP in Australia, Pix in Brazil. The same applies to India, where multiple payment apps run on the UPI rail; if they all draw on one bank account, three apps are still one dependency.
 
 Paraguay adds a fourth: **institutional risk.** When the bank itself fails, no amount of app redundancy helps; deposit guarantees and time do.
 
@@ -91,11 +89,10 @@ Paraguay adds a fourth: **institutional risk.** When the bank itself fails, no a
 - **Have a fallback for taking payments** when your main acquirer or the instant-payment network is down.
 - **Plan for staff and supplier payments** if your own bank is unavailable for a day.
 
-The reel ends with a good question: if your bank went dark for seven hours right now, what's the first thing you couldn't pay for? Answer it before you need to.
+Here's a good question to end on: if your bank went dark for seven hours right now, what's the first thing you couldn't pay for? Answer it before you need to.
 
 ## Sources
 
-- [@aden_gomes reel](https://www.instagram.com/reel/DfmvN18B_Qy/), the prompt for this post
 - Nine, [Westpac customers struggling to use app, online banking and other services](https://www.nine.com.au/australia-news/westpac-outage-issues-customers-unable-to-use-app-online-banking-payid-osko-payments-20261110-p61d31.html), November 10, 2026
 - 7NEWS, [Westpac hit by outage as customers grumble 'this is happening way too often'](https://7news.com.au/news/westpac-hit-by-outage-as-customers-grumble-this-is-happening-way-too-often-c-23144285), November 10, 2026
 - Banking Day, [Westpac restores services following overnight outage](https://www.bankingdaily.com.au/articles/westpac-restores-services-following-overnight-outage), November 11, 2026

@@ -4,8 +4,6 @@ title: "Everyone Is a Hero Until Production Breaks: The Accountability Gap in Fr
 date: 2026-10-17 16:09:01 +0000
 tags: [open-source, risk-management]
 description: "AI-built clones of paid tools are impressive, but support, security response and data handling are not code. What the projects' own terms say."
-source_reel: https://www.instagram.com/reel/DemgMsqMydS/
-source_creator: "@buildwithsxhib"
 sources:
   - https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/
   - https://www.infoq.com/news/2026/10/photocraft-adobe-parity/
@@ -13,9 +11,9 @@ sources:
   - https://github.com/storytold/figcraft/blob/main/docs/online-sharing-terms.md
 figures: 2
 ---
-Credit: this post was prompted by [@buildwithsxhib](https://www.instagram.com/buildwithsxhib/) (Sahib Singh)'s reel, [instagram.com/reel/DemgMsqMydS](https://www.instagram.com/reel/DemgMsqMydS/), posted October 17, 2026 with the caption "Reverse Engineer Anything and Everything." It's an opinion piece about the October wave of AI-built, open-source look-alikes of Adobe, Word and Figma. Its central point — free software doesn't come with someone accountable when it breaks — is fair. But it mixes in a hypothetical disaster, a stereotype, and a "reverse engineered" label the projects themselves reject.
+The October wave of AI-built, open-source look-alikes of Adobe, Word and Figma came with a lot of commentary. The central point in much of it — free software doesn't come with someone accountable when it breaks — is fair. But some of that commentary mixes in a hypothetical disaster, a stereotype, and a "reverse engineered" label the projects themselves reject.
 
-## What the reel said
+## The claim
 
 "Everyone is a hero until production breaks." The internet cheered that "a vibe coder copied Adobe, he reverse engineered Microsoft Word, he copied Figma, made it open source." Then: "Tuesday arrives: the free GitHub repo deletes 10,000 important photos of your client." With Adobe, you had a support contract and could sue. Now you "have to go to Telegram or Discord, find the 19-year-old," and hope he doesn't send you a malicious link. Meanwhile "your legal team and your tech team are having panic attacks because they do not know where the data went."
 
@@ -25,7 +23,7 @@ In early October 2026, developer Brandon Thomas announced a set of open-source a
 
 The same month, he was much more careful on Hacker News: "I wasn't ready to post this to HN," and the project is "not anywhere close to ready" ([InfoQ](https://www.infoq.com/news/2026/10/photocraft-adobe-parity/)). InfoQ notes that earlier Reddit posts had projected "roughly 100% parity within a month," and that "the repository sides with the Hacker News version."
 
-## What the reel got right
+## What checks out
 
 **The hype was real.** These projects went viral, and "free Adobe" was a common reaction.
 
@@ -41,9 +39,9 @@ flowchart TD
   end
 ```
 
-*Figure 1. The reel's genuine insight. Right-hand column quotes FigCraft's [online-sharing terms](https://github.com/storytold/figcraft/blob/main/docs/online-sharing-terms.md) (last updated 13 October 2026).*
+*Figure 1. The accountability gap. Right-hand column quotes FigCraft's [online-sharing terms](https://github.com/storytold/figcraft/blob/main/docs/online-sharing-terms.md) (last updated 13 October 2026).*
 
-**The accountability gap is real.** This is the reel's genuine insight. A commercial licence comes with support, service commitments and someone you can hold responsible. A free GitHub project usually comes with none of those, and usually says so.
+**The accountability gap is real.** This is the key insight. A commercial licence comes with support, service commitments and someone you can hold responsible. A free GitHub project usually comes with none of those, and usually says so.
 
 FigCraft's own terms for its default online-sharing server make the point better than any hypothetical ([FigCraft online-sharing terms](https://github.com/storytold/figcraft/blob/main/docs/online-sharing-terms.md), last updated October 13, 2026):
 
@@ -54,25 +52,25 @@ FigCraft's own terms for its default online-sharing server make the point better
 
 That's honest documentation. It's also exactly why you shouldn't put client work there.
 
-## What the reel got wrong
+## What doesn't hold up
 
-**"Reverse engineered."** The projects say the opposite. FigCraft's README describes it as "clean-room: implemented from public documentation and observed behaviour only. No proprietary code, file formats, icons or images" ([FigCraft on GitHub](https://github.com/storytold/figcraft)). Whether that holds up is a fair question, but "reverse engineered Word" is internet shorthand, not what the authors claim. The caption's "Reverse Engineer Anything" also echoes REA, a separate reverse-engineering tool; I found no source tying ArtCraft to it, and I'm not describing how it works.
+**"Reverse engineered."** The projects say the opposite. FigCraft's README describes it as "clean-room: implemented from public documentation and observed behaviour only. No proprietary code, file formats, icons or images" ([FigCraft on GitHub](https://github.com/storytold/figcraft)). Whether that holds up is a fair question, but "reverse engineered Word" is internet shorthand, not what the authors claim. The phrase "Reverse Engineer Anything" also echoes REA, a separate reverse-engineering tool; I found no source tying ArtCraft to it, and I'm not describing how it works.
 
 **"A completely free version of this billion-dollar company."** Free and open source (MIT or Apache-2.0), yes. Complete, no. FigCraft carries an "early alpha" status badge, and its README says `.fig` files open only on a "best effort" basis. Its self-hosted server is labelled "preview."
 
-**"Vibe coder."** Thomas used AI heavily, but treating him as a hobbyist who stumbled into this is the reel's characterisation, not a documented fact.
+**"Vibe coder."** Thomas used AI heavily, but treating him as a hobbyist who stumbled into this is a characterisation, not a documented fact.
 
 **The Tuesday disaster.** "The free GitHub repo deletes 10,000 important photos of your client" is a cautionary scenario. I found no record of it happening. The real risk is narrower and documented: FigCraft's default server warns you files can be lost.
 
 **The 19-year-old on Discord.** A stereotype. The ArtCraft project has a Discord community, but FigCraft's terms list an email contact for the server. The general warning — be careful clicking links from strangers offering support — is sound advice anywhere, but this isn't a documented account of these projects.
 
-**"The only people thrilled… were already using free copies from torrents."** Opinion, with no evidence offered. I'm not repeating the unofficial download site the reel names.
+**"The only people thrilled… were already using free copies from torrents."** Opinion, with no evidence offered. I'm not repeating the unofficial download site named in that claim.
 
 ## What it means
 
 The interesting question isn't whether AI can rebuild an interface. It's what happens to the parts of software that aren't code: support, security response, data handling, legal responsibility. A clean-room clone can copy the tools. It can't copy a vendor's obligations.
 
-The reel's closing question — if AI can do all this, why not launch it as a business? — is fair. Running software for paying customers means taking on exactly the accountability the reel says is missing.
+A fair closing question is: if AI can do all this, why not launch it as a business? Running software for paying customers means taking on exactly the accountability that free projects don't offer.
 
 ## Defensive takeaway
 
@@ -105,7 +103,6 @@ Free software can be excellent. But "free" describes the price, not the accounta
 
 ## Sources
 
-- [@buildwithsxhib reel](https://www.instagram.com/reel/DemgMsqMydS/), posted October 17, 2026
 - Ars Technica, ["Software is over": Bold AI developer takes aim at Adobe with open source clones](https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/), Kyle Orland, October 7, 2026
 - InfoQ, [Developer behind the AI-Built Adobe Clones Says They Are "Not Anywhere Close to Ready"](https://www.infoq.com/news/2026/10/photocraft-adobe-parity/)
 - [storytold/figcraft on GitHub](https://github.com/storytold/figcraft) (README, checked November 29, 2026)

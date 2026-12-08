@@ -4,16 +4,14 @@ title: "A Castle That Can't Pay Its Soldiers: Why 'Just Enough' Security Is the 
 date: 2026-11-21 00:33:31 +0000
 tags: [risk-management, governance]
 description: "Security exists to protect the mission, not itself. How NIST frames risk acceptance, and a six-step way to make 'just enough' concrete."
-source_reel: https://www.instagram.com/reel/Df-89fWur_5/
-source_creator: "@scottaltiparmak"
 sources:
   - https://csrc.nist.gov/pubs/sp/800/39/final
   - https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
 figures: 2
 ---
-Credit: this post was prompted by [@scottaltiparmak](https://www.instagram.com/scottaltiparmak/)'s reel, [instagram.com/reel/Df-89fWur_5](https://www.instagram.com/reel/Df-89fWur_5/), posted November 21, 2026 (UTC; November 20 in US time). It's a short, sharp piece of career advice, and it's mostly right. This post unpacks why, and where the nuance sits.
+The "just enough security" argument is a short, sharp piece of career advice, and it's mostly right. This post unpacks why, and where the nuance sits.
 
-## What the reel said
+## The argument
 
 Scott Altiparmak opens with an image: "A castle doesn't exist to protect itself. It exists to protect the kingdom." Spend the whole treasury on "the strongest walls in Europe" and leave nothing to pay soldiers or maintain roads, and "you've built an incredibly secure kingdom that's about to collapse."
 
@@ -35,7 +33,7 @@ NIST's Cybersecurity Framework 2.0 builds the same idea into its outcomes. It ex
 
 ## What it means for early-career engineers
 
-The reel is aimed at people starting out, and that's the right audience. Engineers new to security often arrive with a checklist mindset: every finding is a bug, every bug must be fixed, every system deserves the strictest settings. That instinct is honourable, but it doesn't scale, and it can make security the team that says no to everything.
+The advice is aimed at people starting out, and that's the right audience. Engineers new to security often arrive with a checklist mindset: every finding is a bug, every bug must be fixed, every system deserves the strictest settings. That instinct is honourable, but it doesn't scale, and it can make security the team that says no to everything.
 
 ```mermaid
 flowchart TD
@@ -84,6 +82,5 @@ Strong walls matter. But the kingdom also needs soldiers, roads and a treasury. 
 
 ## Sources
 
-- [@scottaltiparmak reel](https://www.instagram.com/reel/Df-89fWur_5/), posted November 21, 2026 (UTC; November 20 in US time)
 - NIST, [SP 800-39: Managing Information Security Risk](https://csrc.nist.gov/pubs/sp/800/39/final)
 - NIST, [The NIST Cybersecurity Framework (CSF) 2.0, CSWP 29](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) (GV.RM-02, GV.RM-04, ID.AM-05)

@@ -3,9 +3,7 @@ layout: post
 title: "The November Outage Wave Was Real. The AI Doomsday Was Not."
 date: 2026-11-24 03:11:14 +0000
 tags: [resilience, vulnerability-management, fact-check, ai-security]
-description: "Six outages in six days, several different causes. What is confirmed (including the NSA and PHP patching) and what the viral reel got wrong."
-source_reel: https://www.instagram.com/reel/DgG9ZTPv2cy/
-source_creator: "@josh.generates"
+description: "Six outages in six days, several different causes. What is confirmed (including the NSA and PHP patching) and what the viral AI-doomsday story got wrong."
 sources:
   - https://abcnews.com/Technology/recent-tech-outages-spurring-cyberattack-fears/story?id=138245555
   - https://www.cbsnews.com/news/national-security-agency-network-outage-software-vulnerability/
@@ -20,9 +18,9 @@ sources:
   - https://www.pcgamer.com/software/security/every-single-week-its-going-to-feel-like-the-sky-is-falling-cloudflare-ceo-says-strap-in-for-a-couple-years-of-ai-powered-internet-security-mayhem/
 figures: 2
 ---
-Credit: this post was prompted by [@josh.generates](https://www.instagram.com/josh.generates/) (Josh Generates)'s reel, [instagram.com/reel/DgG9ZTPv2cy](https://www.instagram.com/reel/DgG9ZTPv2cy/), posted November 24, 2026 (UTC; November 23 in US time) with the caption "Is AI Doomsday coming?" The reel says it was itself "filmed, produced, edited, and made by AI." It gets the shape of a real story right. But it bends several facts to fit a single villain. The real story is less apocalyptic and more useful.
+A viral story titled "Is AI Doomsday coming?" gets the shape of a real story right. But it bends several facts to fit a single villain. The real story is less apocalyptic and more useful.
 
-## What the reel said
+## The viral claim
 
 "Six major outages in six days. Microsoft, the NSA, banks, airlines, and the suspect is the thing that was supposed to protect you." AI got good at finding bugs, the number of known flaws "exploded," and everyone rushed to patch. "The NSA's classified network didn't come back up after a PHP patch." Banks said the same: "Nobody hacked us. We've patched ourselves offline." It ends: "The problem isn't AI finding bugs. That's good. It's that we built systems that can't survive being fixed."
 
@@ -53,17 +51,17 @@ The Microsoft 365 / Exchange Online outage ran from November 12 at 16:20 UTC to 
 
 On November 17, the NSA's classified internal network went offline. Director of National Intelligence Jay Clayton linked it to patching after critical PHP vulnerabilities: "the patching that has gone on following that has caused some of these systems to not come back up when you patch them as expected. That is what has happened at the NSA today" ([CBS News](https://www.cbsnews.com/news/national-security-agency-network-outage-software-vulnerability/)).
 
-## What the reel got right
+## What checks out
 
 **The NSA–PHP link.** Confirmed by the DNI himself. CBS reports that AI "helped uncover a pair of critical security vulnerabilities" in PHP, collectively called PHP2Shell. CISA, the NSA and the FBI issued an urgent alert on October 21. It told organisations that couldn't patch to "take PHP-based systems offline until they can be patched or updated" ([CISA alert](https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching)). CISA added both CVEs to its exploited catalogue on October 26.
 
 **Google's AI and SQLite.** Google's Big Sleep agent found "an exploitable stack buffer underflow in SQLite, a widely used open source database engine." Google adds: "we found this issue before it appeared in an official release, so SQLite users were not impacted" ([Google Project Zero](https://projectzero.google/2024/10/from-naptime-to-big-sleep.html)). That was in 2024, so it's background, not part of this month's story.
 
-**The direction of the vulnerability count.** Disclosures have exploded — actually more than the reel says (below).
+**The direction of the vulnerability count.** Disclosures have exploded — actually more than the viral story says (below).
 
-**Microsoft's report.** The reel accurately says Microsoft blamed a gateway defect, not AI.
+**Microsoft's report.** The viral story accurately says Microsoft blamed a gateway defect, not AI.
 
-## What the reel got wrong
+## What doesn't hold up
 
 **"The suspect is AI" for all six.** The causes differ: a fibre installation, an internal update, a software bug, a latent gateway bug, and PHP patching at the NSA. The White House said the administration "sees no indication of a coordinated cyberattack." Then-National Security Adviser Marco Rubio said: "We have no indication, no evidence, and no reason to believe at all that any of these incidents are related to each other" ([White House, Nov 18](https://www.whitehouse.gov/releases/2026/11/no-indication-of-a-cyberattack-dni-clayton-and-secretary-rubio-on-recent-tech-outages/)). AI-accelerated bug discovery is part of why everyone is patching harder. That's not the same as AI causing every outage.
 
@@ -73,13 +71,13 @@ On November 17, the NSA's classified internal network went offline. Director of 
 
 **"One system found 77%."** DARPA's AI Cyber Challenge final: "competitors' systems discovered 54 unique synthetic vulnerabilities in the Final Competition's 63 challenges." That's all finalists combined, not one system. DARPA corrected its total from 70 to 63, so the rate is 86%, not 77% ([DARPA](https://www.darpa.mil/news/2025/aixcc-results)).
 
-**"Tracking towards 66,000."** Stale. The Register reported on November 13 that 2026 CVEs had "surpassed 100,000 on Friday — more than double 2025's total," with VulnCheck counting 100,222 ([The Register](https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882)). That's consistent with the reel's roughly 48,000 for 2025.
+**"Tracking towards 66,000."** Stale. The Register reported on November 13 that 2026 CVEs had "surpassed 100,000 on Friday — more than double 2025's total," with VulnCheck counting 100,222 ([The Register](https://www.theregister.com/security/2026/11/13/this-years-bug-count-just-passed-100k/5309882)). That's consistent with the viral story's roughly 48,000 for 2025.
 
 **Cloudflare's "two more years."** Matthew Prince said to strap in for "a couple years" in which "every single week it's going to feel like the sky is falling" ([PC Gamer, Oct 23](https://www.pcgamer.com/software/security/every-single-week-its-going-to-feel-like-the-sky-is-falling-cloudflare-ceo-says-strap-in-for-a-couple-years-of-ai-powered-internet-security-mayhem/)). That's a forecast about urgent disclosures, not a prediction of outages at this pace.
 
 ## What it means
 
-The reel's last line is its best: "we built systems that can't survive being fixed." Clayton said nearly the same thing: patches go in, and systems are "not coming back as expected in all cases" (White House). If AI keeps finding serious bugs faster, the bottleneck becomes how safely organisations can ship fixes.
+The viral story's last line is its best: "we built systems that can't survive being fixed." Clayton said nearly the same thing: patches go in, and systems are "not coming back as expected in all cases" (White House). If AI keeps finding serious bugs faster, the bottleneck becomes how safely organisations can ship fixes.
 
 ## Defensive takeaway
 
@@ -107,7 +105,6 @@ AI finding bugs is good news. Surviving the fixes is the work.
 
 ## Sources
 
-- [@josh.generates reel](https://www.instagram.com/reel/DgG9ZTPv2cy/), posted November 24, 2026 (UTC; November 23 in US time)
 - ABC News, [What to know about recent tech outages spurring cyberattack fears](https://abcnews.com/Technology/recent-tech-outages-spurring-cyberattack-fears/story?id=138245555)
 - CBS News, [NSA network outage linked to software vulnerability patching](https://www.cbsnews.com/news/national-security-agency-network-outage-software-vulnerability/), November 18, 2026
 - The White House, ["No Indication of a Cyberattack": DNI Clayton and Secretary Rubio on Recent Tech Outages](https://www.whitehouse.gov/releases/2026/11/no-indication-of-a-cyberattack-dni-clayton-and-secretary-rubio-on-recent-tech-outages/), November 18, 2026

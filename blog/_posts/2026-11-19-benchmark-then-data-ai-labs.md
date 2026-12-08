@@ -4,20 +4,18 @@ title: "Benchmark First, Sell Data Later: The Business Model Behind AI-Lab Data 
 date: 2026-11-19 18:05:40 +0000
 tags: [ai-economics, evals]
 description: "A podcast clip claims eight-figure data sales to AI labs. What is unverified, what the market data shows, and why benchmarks are a sales tool."
-source_reel: https://www.instagram.com/reel/Df7rx92P8xT/
-source_creator: "@oddsonopenpod"
 sources:
   - https://open.spotify.com/episode/3WH2hyY0IhMzUWieFCFeWD
   - https://www.trovereport.com/p/maturing-data-market
 figures: 2
 ---
-Credit: this post was prompted by [@oddsonopenpod](https://www.instagram.com/oddsonopenpod/)'s reel, [instagram.com/reel/Df7rx92P8xT](https://www.instagram.com/reel/Df7rx92P8xT/), a clip of former Citadel quant researcher Neel Somani on the *Odds on Open* podcast ([episode](https://open.spotify.com/episode/3WH2hyY0IhMzUWieFCFeWD)). The clip makes one big, specific claim that I couldn't verify, and one general observation that the rest of the market backs up. This post separates the two.
+This post looks at a widely shared clip of former Citadel quant researcher Neel Somani on the *Odds on Open* podcast ([episode](https://open.spotify.com/episode/3WH2hyY0IhMzUWieFCFeWD)). The clip makes one big, specific claim that I couldn't verify, and one general observation that the rest of the market backs up. This post separates the two.
 
 The pitch in the clip is attractive, especially to a young, technical audience: you don't need a startup to make money from AI. Build a benchmark, get it noticed, and sell the data behind it to the labs. "You can sell eight figures of data," Somani says. "Literally that's the price that people are quoting."
 
 ## What was actually said
 
-The reel is an excerpt from Somani's *Odds on Open* episode, listed on Spotify as "Ex-Citadel Quant on Trading the Most Asymmetric Market," dated June 25. The episode is mostly about power and natural-gas trading. In this clip, he turns to near-term opportunities in AI: "selling data, creating a benchmark, going viral and just selling data for it." He says he has "tried to talk to some of these data vendors," and he closes on career advice — pick up skills that will be "demanded by the labs" in the next six to 12 months, or that are useful applications of what the labs are building.
+The clip is an excerpt from Somani's *Odds on Open* episode, listed on Spotify as "Ex-Citadel Quant on Trading the Most Asymmetric Market," dated June 25. The episode is mostly about power and natural-gas trading. In this clip, he turns to near-term opportunities in AI: "selling data, creating a benchmark, going viral and just selling data for it." He says he has "tried to talk to some of these data vendors," and he closes on career advice — pick up skills that will be "demanded by the labs" in the next six to 12 months, or that are useful applications of what the labs are building.
 
 ## What's unverified: "eight figures"
 
@@ -72,6 +70,5 @@ Just treat any specific dollar figure you hear on a podcast — including "eight
 
 ## Sources
 
-- [@oddsonopenpod reel](https://www.instagram.com/reel/Df7rx92P8xT/), the prompt for this post
 - Spotify, [Ex-Citadel Quant on Trading the Most Asymmetric Market - Neel Somani](https://open.spotify.com/episode/3WH2hyY0IhMzUWieFCFeWD), *Odds on Open*, June 25
 - Trove (Brian D'Erario), [Maturing Data Market](https://www.trovereport.com/p/maturing-data-market), October 12, 2026

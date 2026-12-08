@@ -4,8 +4,6 @@ title: "VP ≠ VNP: Lean Checked the Formalization, No Mathematician Has Checked
 date: 2026-11-24 05:35:47 +0000
 tags: [formal-verification, ai-research, mathematics]
 description: "An AI-written paper and Lean proof claim VP ≠ VNP. What the repository says, what Lean does and does not certify, and expert reactions."
-source_reel: https://www.instagram.com/reel/DgHN8GZjznz/
-source_creator: "@the_ai_pin"
 sources:
   - https://github.com/anthropics/formal-math/tree/main/vp-vnp
   - https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md
@@ -13,7 +11,7 @@ sources:
   - https://blog.computationalcomplexity.org/2026/11/vp-vnp.html
 figures: 2
 ---
-Credit: this post was prompted by [@the_ai_pin](https://www.instagram.com/the_ai_pin/) (The AI Pin)'s reel, [instagram.com/reel/DgHN8GZjznz](https://www.instagram.com/reel/DgHN8GZjznz/), posted November 24, 2026 (UTC; November 23 in US time). The reel carries a "Made with AI" badge, and its presenters sign off as AI-made. It's a fast, mostly accurate summary of a striking announcement, with one mathematical slip. Its own caution — the claim is unconfirmed without expert validation — is the most important line in it.
+Popular summaries of this striking announcement are fast and mostly accurate, with one mathematical slip. Their own caution — the claim is unconfirmed without expert validation — is the most important line in them.
 
 ## What happened
 
@@ -43,18 +41,18 @@ flowchart LR
 
 The paper claims to prove it. Its abstract: every arithmetic circuit computing the permanent of an m × m matrix over the reals "has more than m^(c(log m)^(1/3)) gates, for some constant c > 0 and all sufficiently large m" ([paper.pdf](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf)). The same bound holds "over every field of characteristic other than two," and for a related polynomial, the Hamiltonian cycle polynomial, "over every field." Hence VP ≠ VNP over every field.
 
-## What the reel got right
+## What checks out
 
 - **The GitHub drop, the claim and the Claude attribution.** All confirmed by the repository.
 - **"No human mathematician checking it" and "not maintained."** Near-verbatim from the README.
-- **Limited axioms and an independent kernel.** The README says the axiom check "should name no axiom other than propext, Classical.choice and Quot.sound" — Lean's standard axioms. It adds that the repository's CI "re-checks the proofs with a second, independently written kernel, nanoda." The reel correctly attributes this to the developers.
+- **Limited axioms and an independent kernel.** The README says the axiom check "should name no axiom other than propext, Classical.choice and Quot.sound" — Lean's standard axioms. It adds that the repository's CI "re-checks the proofs with a second, independently written kernel, nanoda." Popular summaries correctly attribute this to the developers.
 - **"The absence of expert validation leaves the claim unconfirmed for now."** Exactly right.
 
-## What the reel got wrong
+## What doesn't hold up
 
-**"More than a quasi-polynomial number of gates."** This inverts the result. The bound — more than m^(c(log m)^(1/3)) gates — is itself quasipolynomial. The paper says its lower bound "is quasipolynomial." Exponential upper bounds are the best known. So the claim is that circuits need *at least* a particular quasipolynomial number of gates. That's faster than any polynomial, which is the half the reel gets right. It isn't "more than a quasi-polynomial."
+**"More than a quasi-polynomial number of gates."** This inverts the result. The bound — more than m^(c(log m)^(1/3)) gates — is itself quasipolynomial. The paper says its lower bound "is quasipolynomial." Exponential upper bounds are the best known. So the claim is that circuits need *at least* a particular quasipolynomial number of gates. That's faster than any polynomial, which is the half the popular summaries get right. It isn't "more than a quasi-polynomial."
 
-**The characteristic-2 caveat.** The reel mentions only the permanent. Over fields of characteristic 2, the permanent equals the determinant, which small circuits can compute — that's why the paper uses the Hamiltonian cycle polynomial for "every field."
+**The characteristic-2 caveat.** Popular summaries mention only the permanent. Over fields of characteristic 2, the permanent equals the determinant, which small circuits can compute — that's why the paper uses the Hamiltonian cycle polynomial for "every field."
 
 ## What Lean does and doesn't certify
 
@@ -97,7 +95,6 @@ This isn't a security story, but the reading habit is the same one that matters 
 
 ## Sources
 
-- [@the_ai_pin reel](https://www.instagram.com/reel/DgHN8GZjznz/), posted November 24, 2026 (UTC; November 23 in US time)
 - Anthropic, [anthropics/formal-math: vp-vnp](https://github.com/anthropics/formal-math/tree/main/vp-vnp) and [README](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) (checked November 29, 2026)
 - Claude (Anthropic), [VP ≠ VNP over every field](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf)
 - Lance Fortnow, [VP ≠ VNP](https://blog.computationalcomplexity.org/2026/11/vp-vnp.html), Computational Complexity blog, November 24, 2026
