@@ -7,9 +7,16 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-35 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+36 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
+
+### [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md)
+*2026-12-08* · 3 figures
+
+Both GPT Astra models solved AISI's Zero Energy cyber range in every completed run. The result holds up, but 'no security turned on' and 'developing zero days' go further than AISI's report, and a router flaw meant the models started with internal network access.
+
+Tags: [ai-security](TAGS.md#ai-security), [evals](TAGS.md#evals), [fact-check](TAGS.md#fact-check), [risk-management](TAGS.md#risk-management)
 
 ### [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md)
 *2026-12-07* · 3 figures

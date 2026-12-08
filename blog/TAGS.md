@@ -2,7 +2,7 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (7) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (1) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (2) · [fact-check](#fact-check) (8) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (2) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (3) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (5) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (1) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (9) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (2) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (5) · [windows](#windows) (1)
 
 ## agent-security
 
@@ -43,6 +43,7 @@ Back to the [blog index](README.md).
 
 ## ai-security
 
+- [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
 - [The November Outage Wave Was Real. The AI Doomsday Was Not.](_posts/2026-11-24-november-outage-wave-not-ai-doomsday.md) (2026-11-24)
@@ -88,11 +89,13 @@ Back to the [blog index](README.md).
 
 ## evals
 
+- [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [Agents That Shop: Why Buying Things Became Meta Muse's Surprise Use Case](_posts/2026-11-21-agents-that-shop-meta-muse.md) (2026-11-21)
 - [Benchmark First, Sell Data Later: The Business Model Behind AI-Lab Data Deals](_posts/2026-11-19-benchmark-then-data-ai-labs.md) (2026-11-19)
 
 ## fact-check
 
+- [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Two 53-Digit Numbers on X: What a Matroid Disproof Shows, and What 'Solved' Must Mean](_posts/2026-11-26-matroid-disproof-what-solved-means.md) (2026-11-26)
 - [Seat Maps, Ghost Jobs and Oil-Tank Shadows: What AI Agents Add to Old Alternative-Data Trades](_posts/2026-11-26-seat-maps-ghost-jobs-oil-tank-shadows.md) (2026-11-26)
@@ -199,6 +202,7 @@ Back to the [blog index](README.md).
 
 ## risk-management
 
+- [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [A Castle That Can't Pay Its Soldiers: Why 'Just Enough' Security Is the Job](_posts/2026-11-21-just-enough-security-castle-analogy.md) (2026-11-21)
 - [Normalization of Deviance: How Small Security Shortcuts Become Breaches](_posts/2026-11-14-normalization-of-deviance-security-shortcuts.md) (2026-11-14)
 - [Everyone Is a Hero Until Production Breaks: The Accountability Gap in Free AI Clones](_posts/2026-10-17-ai-clones-accountability-gap.md) (2026-10-17)
