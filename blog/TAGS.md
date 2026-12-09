@@ -2,7 +2,7 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (1) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (9) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (2) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (5) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (2) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (10) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (6) · [windows](#windows) (1)
 
 ## agent-security
 
@@ -65,6 +65,7 @@ Back to the [blog index](README.md).
 
 ## cloud-security
 
+- [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [Your Vendor Is Your Breach: JPMorgan, Visa and Mastercard's Third-Party Incidents](_posts/2026-11-23-your-vendor-is-your-breach.md) (2026-11-23)
 
 ## cve
@@ -95,6 +96,7 @@ Back to the [blog index](README.md).
 
 ## fact-check
 
+- [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Two 53-Digit Numbers on X: What a Matroid Disproof Shows, and What 'Solved' Must Mean](_posts/2026-11-26-matroid-disproof-what-solved-means.md) (2026-11-26)
@@ -178,6 +180,7 @@ Back to the [blog index](README.md).
 
 ## phishing
 
+- [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [Your Vendor Is Your Breach: JPMorgan, Visa and Mastercard's Third-Party Incidents](_posts/2026-11-23-your-vendor-is-your-breach.md) (2026-11-23)
 - [Nothing Secret Was Taken. Why the Entra Connect Health Leak Still Matters](_posts/2026-11-22-entra-connect-health-metadata-leak.md) (2026-11-22)
 
@@ -226,6 +229,7 @@ Back to the [blog index](README.md).
 
 ## vulnerability-management
 
+- [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
 - [Permanently Vulnerable: What Microsoft's November Update Means for Exchange 2016 and 2019](_posts/2026-11-24-exchange-2016-2019-permanently-vulnerable.md) (2026-11-24)
 - [The November Outage Wave Was Real. The AI Doomsday Was Not.](_posts/2026-11-24-november-outage-wave-not-ai-doomsday.md) (2026-11-24)

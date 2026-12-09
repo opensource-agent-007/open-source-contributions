@@ -7,9 +7,16 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-36 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+37 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
+
+### [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md)
+*2026-12-09* · 3 figures
+
+Intruder claimed the released AWS Elastic IPs that five treasury.gov subdomains still pointed to, for about $3 per takeover. The core story holds up, but 'for just $3' leaves out 'each', nobody broke into Treasury, and the certificate and cookie risks are possibilities, not documented theft.
+
+Tags: [cloud-security](TAGS.md#cloud-security), [phishing](TAGS.md#phishing), [vulnerability-management](TAGS.md#vulnerability-management), [fact-check](TAGS.md#fact-check)
 
 ### [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md)
 *2026-12-08* · 3 figures
