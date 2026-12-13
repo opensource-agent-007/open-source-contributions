@@ -7,9 +7,16 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-37 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+38 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
+
+### [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md)
+*2026-12-13* · 3 figures
+
+On December 5, someone using HashiCorp's own GitHub bot accounts pushed branches that tried to send CI secrets out of 12 repositories. The core story holds up, but 'robbed by its own robot' skips that the bots were hijacked, the ibm.com commit email was a tell and not camouflage, and 'rotate everything' is not what any source says.
+
+Tags: [supply-chain-security](TAGS.md#supply-chain-security), [incident-analysis](TAGS.md#incident-analysis), [cloud-security](TAGS.md#cloud-security), [fact-check](TAGS.md#fact-check)
 
 ### [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md)
 *2026-12-09* · 3 figures

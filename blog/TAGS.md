@@ -2,7 +2,7 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (2) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (10) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (6) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (2) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (6) · [windows](#windows) (1)
+[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (8) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (2) · [cloud-security](#cloud-security) (3) · [cve](#cve) (3) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (11) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (1) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (1) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (6) · [windows](#windows) (1)
 
 ## agent-security
 
@@ -65,6 +65,7 @@ Back to the [blog index](README.md).
 
 ## cloud-security
 
+- [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [Your Vendor Is Your Breach: JPMorgan, Visa and Mastercard's Third-Party Incidents](_posts/2026-11-23-your-vendor-is-your-breach.md) (2026-11-23)
 
@@ -96,6 +97,7 @@ Back to the [blog index](README.md).
 
 ## fact-check
 
+- [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
@@ -134,6 +136,7 @@ Back to the [blog index](README.md).
 
 ## incident-analysis
 
+- [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [What Anthropic Actually Reported About Unintended Claude Actions, and What It Did Not](_posts/2026-11-23-anthropic-unintended-model-actions.md) (2026-11-23)
 - [AI-Assisted Is Not Autonomous: What Is Confirmed About the European Commission Attack](_posts/2026-11-23-ai-assisted-not-autonomous-ec-attack.md) (2026-11-23)
 - [If the Model Writes the Report, It's Not a Report: What OpenAI's June Incidents Show](_posts/2026-11-23-model-written-report-is-not-an-audit-log.md) (2026-11-23)
@@ -220,6 +223,7 @@ Back to the [blog index](README.md).
 
 ## supply-chain-security
 
+- [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [Under an Hour on PyPI: Anatomy of the Microsoft Agent Framework Compromise](_posts/2026-11-23-microsoft-agent-framework-pypi-compromise.md) (2026-11-23)
 - [The Survey That Looked Like an Attack: RunPod's MCP Server and Prompt Injection by Accident](_posts/2026-11-22-runpod-mcp-survey-prompt-injection.md) (2026-11-22)
 
