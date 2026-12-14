@@ -7,7 +7,7 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-43 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+44 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
 
@@ -24,6 +24,13 @@ Tags: [ai-security](TAGS.md#ai-security), [agent-security](TAGS.md#agent-securit
 A widely shared career tip lists three AI security projects to show on GitHub: build and break a vulnerable chatbot, build a security scanner for AI models, and build and secure an AI agent. The three ideas line up with recognized risks in the OWASP Top 10 for LLM Applications and Hugging Face's model-security docs, but the scanner project needs a caveat: Hugging Face says its own pickle checks are 'not 100% foolproof', and picklescan has 50 CVEs in the 6-month dataset for missed detections.
 
 Tags: [ai-security](TAGS.md#ai-security), [prompt-injection](TAGS.md#prompt-injection), [supply-chain-security](TAGS.md#supply-chain-security), [agent-security](TAGS.md#agent-security), [careers](TAGS.md#careers), [fact-check](TAGS.md#fact-check)
+
+### [An $8 Backdoor Demo, Then Five Real Ones: What Was Hidden in 'Abliterated' and 'Uncensored' GGUF Models](_posts/2026-12-14-eight-dollar-backdoor-five-malicious-gguf-models.md)
+*2026-12-14* · 3 figures
+
+A widely shared explainer says ProjectDiscovery hid a backdoor in a 7B model for about $8 of GPU time, and that five real malicious models labeled abliterated or uncensored later turned up on Hugging Face. Both stories check out against the two research posts: the demo's 7B run cost about $8 and scored 50/50 on clean tests, and Malspark's scan of 3.27 million repositories found five malicious GGUF models with 2,428 downloads. The caveats: 'uncensored' is a label, not proof of who edited a model, and the hidden program was a remote access trojan that also mines cryptocurrency.
+
+Tags: [ai-security](TAGS.md#ai-security), [supply-chain-security](TAGS.md#supply-chain-security), [agent-security](TAGS.md#agent-security), [machine-learning](TAGS.md#machine-learning), [fact-check](TAGS.md#fact-check)
 
 ### [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md)
 *2026-12-13* · 3 figures

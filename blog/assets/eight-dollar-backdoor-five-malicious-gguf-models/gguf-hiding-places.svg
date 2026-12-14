@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="420" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#0f172a">Where data can hide in a GGUF file</text>
+  <text x="30" y="64" font-size="14" fill="#475569">Schematic layout, not to scale; boxes show order, not size</text>
+  <rect x="30" y="110" width="110" height="80" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="85" y="145" font-size="14" text-anchor="middle" fill="#0f172a">Header</text>
+  <rect x="140" y="110" width="200" height="80" fill="#fde68a" stroke="#64748b"/>
+  <text x="240" y="140" font-size="14" text-anchor="middle" fill="#0f172a">Metadata table</text>
+  <text x="240" y="162" font-size="13" text-anchor="middle" fill="#0f172a">incl. tokenizer.chat_template</text>
+  <rect x="340" y="110" width="130" height="80" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="405" y="145" font-size="14" text-anchor="middle" fill="#0f172a">Tensor table</text>
+  <rect x="470" y="110" width="90" height="80" fill="#fed7aa" stroke="#64748b"/>
+  <text x="515" y="140" font-size="14" text-anchor="middle" fill="#0f172a">Alignment</text>
+  <text x="515" y="160" font-size="14" text-anchor="middle" fill="#0f172a">padding</text>
+  <rect x="560" y="110" width="200" height="80" fill="#dbeafe" stroke="#64748b"/>
+  <text x="660" y="145" font-size="14" text-anchor="middle" fill="#0f172a">Tensor data (weights)</text>
+  <text x="660" y="166" font-size="12" text-anchor="middle" fill="#0f172a">incl. zero-scale Q8_0 blocks</text>
+  <rect x="760" y="110" width="110" height="80" fill="#fecaca" stroke="#64748b"/>
+  <text x="815" y="140" font-size="14" text-anchor="middle" fill="#0f172a">After the</text>
+  <text x="815" y="160" font-size="14" text-anchor="middle" fill="#0f172a">last tensor</text>
+  <line x1="760" y1="95" x2="760" y2="200" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="760" y="90" font-size="12" text-anchor="middle" fill="#b91c1c">end of model data</text>
+  <text x="240" y="225" font-size="13" text-anchor="middle" font-weight="bold" fill="#92400e">Used in real attacks</text>
+  <text x="240" y="245" font-size="12.5" text-anchor="middle" fill="#475569">Poisoned chat templates</text>
+  <text x="240" y="262" font-size="12.5" text-anchor="middle" fill="#475569">(Mir2k and timdedid)</text>
+  <line x1="240" y1="190" x2="240" y2="212" stroke="#92400e"/>
+  <text x="815" y="225" font-size="13" text-anchor="middle" font-weight="bold" fill="#b91c1c">Used in real attacks</text>
+  <text x="815" y="245" font-size="12.5" text-anchor="middle" fill="#475569">Appended executable</text>
+  <text x="815" y="262" font-size="12.5" text-anchor="middle" fill="#475569">(Mir2k, 11.47 MB program)</text>
+  <line x1="815" y1="190" x2="815" y2="212" stroke="#b91c1c"/>
+  <text x="515" y="300" font-size="13" text-anchor="middle" font-weight="bold" fill="#9a3412">Shown only in lab test files</text>
+  <text x="515" y="320" font-size="12.5" text-anchor="middle" fill="#475569">Oversized alignment padding</text>
+  <line x1="515" y1="190" x2="515" y2="288" stroke="#9a3412"/>
+  <text x="660" y="350" font-size="13" text-anchor="middle" font-weight="bold" fill="#9a3412">Shown only in lab test files</text>
+  <text x="660" y="370" font-size="12.5" text-anchor="middle" fill="#475569">Data in zero-scale weight blocks</text>
+  <line x1="660" y1="190" x2="660" y2="338" stroke="#9a3412"/>
+  <text x="30" y="405" font-size="12.5" fill="#475569">Source: Malspark (Nov 27, 2026), Sections 2 and 4. A GGUF+ZIP polyglot (archive appended) is also a lab-only case.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="400" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#0f172a">Five malicious GGUF models found on Hugging Face, by downloads</text>
+  <text x="30" y="64" font-size="14" fill="#475569">Downloads as of November 27, 2026, as reported by Malspark; total 2,428</text>
+  <text x="30" y="112" font-size="14" fill="#0f172a">Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF</text>
+  <rect x="400" y="94" width="386" height="26" rx="4" fill="#b91c1c"/>
+  <text x="794" y="113" font-size="14" fill="#0f172a">1,488</text>
+  <text x="30" y="162" font-size="14" fill="#0f172a">Mir2k/Inkling-2-Mini-Uncensored-GGUF</text>
+  <rect x="400" y="144" width="118.8" height="26" rx="4" fill="#b91c1c"/>
+  <text x="527" y="163" font-size="14" fill="#0f172a">458</text>
+  <text x="30" y="212" font-size="14" fill="#0f172a">timdedid/qwen3.8-cyber-uncensored</text>
+  <rect x="400" y="194" width="70.3" height="26" rx="4" fill="#7c3aed"/>
+  <text x="478" y="213" font-size="14" fill="#0f172a">271</text>
+  <text x="30" y="262" font-size="14" fill="#0f172a">timdedid/qwen3-cyber-UNCENSORED-2</text>
+  <rect x="400" y="244" width="35.3" height="26" rx="4" fill="#7c3aed"/>
+  <text x="443" y="263" font-size="14" fill="#0f172a">136</text>
+  <text x="30" y="312" font-size="14" fill="#0f172a">timdedid/qwen3-cyber-UNCENSORED</text>
+  <rect x="400" y="294" width="19.5" height="26" rx="4" fill="#7c3aed"/>
+  <text x="427" y="313" font-size="14" fill="#0f172a">75</text>
+  <rect x="30" y="338" width="14" height="14" fill="#b91c1c"/><text x="50" y="350" font-size="13" fill="#0f172a">Mir2k: hidden executable after the last tensor, plus a later reply-prefix template</text>
+  <rect x="520" y="338" width="14" height="14" fill="#7c3aed"/><text x="540" y="350" font-size="13" fill="#0f172a">timdedid: template that hijacks agent tool calls</text>
+  <text x="30" y="382" font-size="12.5" fill="#475569">Source: Malspark, "Malicious GGUF Models on Hugging Face Hide a RAT" (November 27, 2026), Section 3 table. Bars scaled to 1,488 = 386 px.</text>
+</svg>

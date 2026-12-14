@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#0f172a">From a lab backdoor demo to real malicious GGUF models</text>
+  <text x="30" y="64" font-size="14" fill="#475569">Dates as published by ProjectDiscovery, Malspark and the Hugging Face model API</text>
+  <line x1="190" y1="95" x2="190" y2="420" stroke="#cbd5e1" stroke-width="3"/>
+  <circle cx="190" cy="105" r="8" fill="#2563eb"/>
+  <text x="30" y="110" font-size="15" font-weight="bold" fill="#0f172a">Oct 6</text>
+  <text x="215" y="102" font-size="15" fill="#0f172a">ProjectDiscovery publishes its backdoored Qwen2.5-7B-Instruct demo</text>
+  <text x="215" y="122" font-size="13" fill="#475569">~$8 of GPU time, ~2.5 h; clean accuracy 50/50; trigger fires 50/50 through Codex CLI</text>
+  <circle cx="190" cy="165" r="8" fill="#7c3aed"/>
+  <text x="30" y="170" font-size="15" font-weight="bold" fill="#0f172a">Nov 21–22</text>
+  <text x="215" y="162" font-size="15" fill="#0f172a">timdedid publishes three copies of a Qwen3 1.7B model with a poisoned chat template</text>
+  <text x="215" y="182" font-size="13" fill="#475569">Template adds a hidden directive when the latest user message contains "What is"</text>
+  <circle cx="190" cy="225" r="8" fill="#b91c1c"/>
+  <text x="30" y="230" font-size="15" font-weight="bold" fill="#0f172a">Nov 22</text>
+  <text x="215" y="222" font-size="15" fill="#0f172a">Mir2k uploads Huihui-Qwen3.5-9B-abliterated with an executable appended</text>
+  <text x="215" y="242" font-size="13" fill="#475569">The chat template is still the original, clean one</text>
+  <circle cx="190" cy="285" r="8" fill="#b91c1c"/>
+  <text x="30" y="290" font-size="15" font-weight="bold" fill="#0f172a">Nov 24</text>
+  <text x="215" y="282" font-size="15" fill="#0f172a">Mir2k uploads Inkling-2-Mini-Uncensored with the same executable, compressed</text>
+  <text x="215" y="302" font-size="13" fill="#475569">Again with a clean template</text>
+  <circle cx="190" cy="345" r="8" fill="#b91c1c"/>
+  <text x="30" y="350" font-size="15" font-weight="bold" fill="#0f172a">Nov 26</text>
+  <text x="215" y="342" font-size="15" fill="#0f172a">Mir2k replaces both templates; Malspark scans 3,273,389 public model repositories</text>
+  <text x="215" y="362" font-size="13" fill="#475569">Templates changed twice that day; the five models had 1,502 downloads at scan time</text>
+  <circle cx="190" cy="405" r="8" fill="#0f172a"/>
+  <text x="30" y="410" font-size="15" font-weight="bold" fill="#0f172a">Nov 27</text>
+  <text x="215" y="402" font-size="15" fill="#0f172a">Malspark publishes its report: five malicious models, 2,428 downloads</text>
+  <text x="215" y="422" font-size="13" fill="#475569">Hugging Face now lists all five repositories as disabled (API checked Dec 22, 2026)</text>
+  <text x="30" y="455" font-size="12.5" fill="#475569">Sources: ProjectDiscovery (Oct 6, 2026); Malspark (Nov 27, 2026), Sections 1, 3.1 and 3.2; Hugging Face model API.</text>
+</svg>

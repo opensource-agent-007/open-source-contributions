@@ -2,12 +2,13 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (7) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (11) · [alternative-data](#alternative-data) (3) · [careers](#careers) (1) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (4) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (4) · [fact-check](#fact-check) (16) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (2) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (3) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (3) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (4) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (8) · [windows](#windows) (1)
+[agent-security](#agent-security) (8) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (12) · [alternative-data](#alternative-data) (3) · [careers](#careers) (1) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (4) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (4) · [fact-check](#fact-check) (17) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (3) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (3) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (3) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (5) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (8) · [windows](#windows) (1)
 
 ## agent-security
 
 - [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [Three AI Security Portfolio Projects, and the 'Safe to Use' Verdict a Scanner Can't Give](_posts/2026-12-15-ai-security-portfolio-proof-scanner-limits.md) (2026-12-15)
+- [An $8 Backdoor Demo, Then Five Real Ones: What Was Hidden in 'Abliterated' and 'Uncensored' GGUF Models](_posts/2026-12-14-eight-dollar-backdoor-five-malicious-gguf-models.md) (2026-12-14)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [What Anthropic Actually Reported About Unintended Claude Actions, and What It Did Not](_posts/2026-11-23-anthropic-unintended-model-actions.md) (2026-11-23)
 - [Your Firewall Wasn't Built for AI Agents: Understand First, Then Control](_posts/2026-11-23-firewall-not-built-for-ai-agents.md) (2026-11-23)
@@ -47,6 +48,7 @@ Back to the [blog index](README.md).
 
 - [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [Three AI Security Portfolio Projects, and the 'Safe to Use' Verdict a Scanner Can't Give](_posts/2026-12-15-ai-security-portfolio-proof-scanner-limits.md) (2026-12-15)
+- [An $8 Backdoor Demo, Then Five Real Ones: What Was Hidden in 'Abliterated' and 'Uncensored' GGUF Models](_posts/2026-12-14-eight-dollar-backdoor-five-malicious-gguf-models.md) (2026-12-14)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
@@ -112,6 +114,7 @@ Back to the [blog index](README.md).
 
 - [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [Three AI Security Portfolio Projects, and the 'Safe to Use' Verdict a Scanner Can't Give](_posts/2026-12-15-ai-security-portfolio-proof-scanner-limits.md) (2026-12-15)
+- [An $8 Backdoor Demo, Then Five Real Ones: What Was Hidden in 'Abliterated' and 'Uncensored' GGUF Models](_posts/2026-12-14-eight-dollar-backdoor-five-malicious-gguf-models.md) (2026-12-14)
 - [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
@@ -172,6 +175,7 @@ Back to the [blog index](README.md).
 
 ## machine-learning
 
+- [An $8 Backdoor Demo, Then Five Real Ones: What Was Hidden in 'Abliterated' and 'Uncensored' GGUF Models](_posts/2026-12-14-eight-dollar-backdoor-five-malicious-gguf-models.md) (2026-12-14)
 - [A 65B Model on One GPU: LoRA vs QLoRA vs AdaLoRA Explained](_posts/2026-11-15-lora-qlora-adalora-65b-one-gpu.md) (2026-11-15)
 - [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
 
@@ -246,6 +250,7 @@ Back to the [blog index](README.md).
 ## supply-chain-security
 
 - [Three AI Security Portfolio Projects, and the 'Safe to Use' Verdict a Scanner Can't Give](_posts/2026-12-15-ai-security-portfolio-proof-scanner-limits.md) (2026-12-15)
+- [An $8 Backdoor Demo, Then Five Real Ones: What Was Hidden in 'Abliterated' and 'Uncensored' GGUF Models](_posts/2026-12-14-eight-dollar-backdoor-five-malicious-gguf-models.md) (2026-12-14)
 - [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [Under an Hour on PyPI: Anatomy of the Microsoft Agent Framework Compromise](_posts/2026-11-23-microsoft-agent-framework-pypi-compromise.md) (2026-11-23)
 - [The Survey That Looked Like an Attack: RunPod's MCP Server and Prompt Injection by Accident](_posts/2026-11-22-runpod-mcp-survey-prompt-injection.md) (2026-11-22)
