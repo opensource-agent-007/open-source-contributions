@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="860" height="330" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#0f172a">CVEs naming picklescan as the affected product, by CNA severity</text>
+  <text x="30" y="64" font-size="14" fill="#475569">50 records published June 17 to July 4, 2026, in the 6-month all-CVE dataset</text>
+  <text x="30" y="119" font-size="16" fill="#0f172a">Critical</text>
+  <rect x="220" y="95" width="470" height="34" rx="4" fill="#e2e8f0"/>
+  <rect x="220" y="95" width="75.2" height="34" rx="4" fill="#b91c1c"/>
+  <text x="702" y="118" font-size="15" fill="#0f172a">8</text>
+  <text x="30" y="181" font-size="16" fill="#0f172a">High</text>
+  <rect x="220" y="157" width="470" height="34" rx="4" fill="#e2e8f0"/>
+  <rect x="220" y="157" width="385.4" height="34" rx="4" fill="#ea580c"/>
+  <text x="702" y="180" font-size="15" fill="#0f172a">41</text>
+  <text x="30" y="243" font-size="16" fill="#0f172a">Medium</text>
+  <rect x="220" y="219" width="470" height="34" rx="4" fill="#e2e8f0"/>
+  <rect x="220" y="219" width="9.4" height="34" rx="4" fill="#eab308"/>
+  <text x="702" y="242" font-size="15" fill="#0f172a">1</text>
+  <line x1="30" y1="275" x2="830" y2="275" stroke="#cbd5e1"/>
+  <text x="30" y="298" font-size="12.5" fill="#475569">Source: data/all-cves-last-6-months (June and July 2026 files), records whose vendor or product is picklescan; severity from the CNA CVSS score.</text>
+  <text x="30" y="316" font-size="12.5" fill="#475569">None of the 50 is marked as a CISA KEV entry in the dataset. Bars scaled to 50 = 470 px.</text>
+</svg>

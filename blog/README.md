@@ -7,7 +7,7 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-42 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+43 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
 
@@ -17,6 +17,13 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 A widely shared summary says the open-source autonomous red team agent Decepticon passes 98 percent of attack benchmarks. The project's own README does report 102 of 104 (98.08%) on XBOW's validation benchmarks, but the agent was given each challenge's vulnerability tags as hints, XBOW itself now calls the set saturated, and the tool has a patched critical CVE in how it handles content from the targets it scans.
 
 Tags: [ai-security](TAGS.md#ai-security), [agent-security](TAGS.md#agent-security), [evals](TAGS.md#evals), [open-source](TAGS.md#open-source), [fact-check](TAGS.md#fact-check)
+
+### [Three AI Security Portfolio Projects, and the 'Safe to Use' Verdict a Scanner Can't Give](_posts/2026-12-15-ai-security-portfolio-proof-scanner-limits.md)
+*2026-12-15* · 2 figures
+
+A widely shared career tip lists three AI security projects to show on GitHub: build and break a vulnerable chatbot, build a security scanner for AI models, and build and secure an AI agent. The three ideas line up with recognized risks in the OWASP Top 10 for LLM Applications and Hugging Face's model-security docs, but the scanner project needs a caveat: Hugging Face says its own pickle checks are 'not 100% foolproof', and picklescan has 50 CVEs in the 6-month dataset for missed detections.
+
+Tags: [ai-security](TAGS.md#ai-security), [prompt-injection](TAGS.md#prompt-injection), [supply-chain-security](TAGS.md#supply-chain-security), [agent-security](TAGS.md#agent-security), [careers](TAGS.md#careers), [fact-check](TAGS.md#fact-check)
 
 ### [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md)
 *2026-12-13* · 3 figures
