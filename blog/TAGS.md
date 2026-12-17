@@ -2,10 +2,11 @@
 
 Back to the [blog index](README.md).
 
-[agent-security](#agent-security) (5) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (9) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (4) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (3) · [fact-check](#fact-check) (14) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (2) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (2) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (8) · [windows](#windows) (1)
+[agent-security](#agent-security) (6) · [ai-agents](#ai-agents) (9) · [ai-economics](#ai-economics) (2) · [ai-research](#ai-research) (3) · [ai-safety](#ai-safety) (3) · [ai-security](#ai-security) (10) · [alternative-data](#alternative-data) (3) · [cisa-kev](#cisa-kev) (3) · [cloud-security](#cloud-security) (4) · [cve](#cve) (4) · [data-breach](#data-breach) (1) · [deception](#deception) (2) · [detection-engineering](#detection-engineering) (2) · [evals](#evals) (4) · [fact-check](#fact-check) (15) · [fine-tuning](#fine-tuning) (1) · [formal-verification](#formal-verification) (2) · [governance](#governance) (4) · [hardware](#hardware) (1) · [identity](#identity) (2) · [incident-analysis](#incident-analysis) (7) · [incident-response](#incident-response) (1) · [java](#java) (1) · [machine-learning](#machine-learning) (2) · [mathematics](#mathematics) (2) · [mcp](#mcp) (1) · [microsoft](#microsoft) (1) · [monitoring](#monitoring) (1) · [ontologies](#ontologies) (1) · [open-source](#open-source) (3) · [phishing](#phishing) (3) · [privacy](#privacy) (2) · [prompt-injection](#prompt-injection) (2) · [regulation](#regulation) (1) · [resilience](#resilience) (2) · [risk-management](#risk-management) (4) · [security-architecture](#security-architecture) (1) · [security-culture](#security-culture) (1) · [supply-chain-security](#supply-chain-security) (3) · [third-party-risk](#third-party-risk) (1) · [vulnerability-management](#vulnerability-management) (8) · [windows](#windows) (1)
 
 ## agent-security
 
+- [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [What Anthropic Actually Reported About Unintended Claude Actions, and What It Did Not](_posts/2026-11-23-anthropic-unintended-model-actions.md) (2026-11-23)
 - [Your Firewall Wasn't Built for AI Agents: Understand First, Then Control](_posts/2026-11-23-firewall-not-built-for-ai-agents.md) (2026-11-23)
@@ -43,6 +44,7 @@ Back to the [blog index](README.md).
 
 ## ai-security
 
+- [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [33 of 36: The Honeypot That Hacked the AI Hacker Back](_posts/2026-12-07-artexpot-honeypot-hacks-back.md) (2026-12-07)
 - [Eleven Minutes to a File Write: Amazon's Cairn Report and the MONAI Label Patch That Shipped](_posts/2026-11-24-cairn-eleven-minutes-monai-label-patch.md) (2026-11-24)
@@ -95,12 +97,14 @@ Back to the [blog index](README.md).
 
 ## evals
 
+- [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
 - [Agents That Shop: Why Buying Things Became Meta Muse's Surprise Use Case](_posts/2026-11-21-agents-that-shop-meta-muse.md) (2026-11-21)
 - [Benchmark First, Sell Data Later: The Business Model Behind AI-Lab Data Deals](_posts/2026-11-19-benchmark-then-data-ai-labs.md) (2026-11-19)
 
 ## fact-check
 
+- [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md) (2026-12-13)
 - [$3 Each, Five Treasury Subdomains, No Hack: The DNS Records Nobody Deleted](_posts/2026-12-09-treasury-subdomains-3-dollars-dangling-dns.md) (2026-12-09)
 - [23 of 23: Astra Beat AISI's Hardest Cyber Range. Nobody Was Defending.](_posts/2026-12-08-astra-zero-energy-no-active-defender.md) (2026-12-08)
@@ -187,6 +191,7 @@ Back to the [blog index](README.md).
 
 ## open-source
 
+- [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md) (2026-12-17)
 - [Eight 'Free' Security Models for Your Own Machine: Check the License and the Gigabytes First](_posts/2026-11-11-local-cybersecurity-models-free-licenses.md) (2026-11-11)
 - [Everyone Is a Hero Until Production Breaks: The Accountability Gap in Free AI Clones](_posts/2026-10-17-ai-clones-accountability-gap.md) (2026-10-17)
 

@@ -7,9 +7,16 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - **Browse by tag:** [TAGS.md](TAGS.md)
 - **CVE data:** [leaderboard](../leaderboard/) and [cve-list](../cve-list/)
 
-41 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
+42 posts, newest first. Posts are back-dated to dates in October to December 2026; the research behind each was done and checked in October to December 2026, so a post may mention events that happened after its date.
 
 ## All posts
+
+### [98% on XBOW, but With Hints: What Decepticon's Benchmark Score Does and Doesn't Show](_posts/2026-12-17-decepticon-xbow-98-percent-hints.md)
+*2026-12-17* · 3 figures
+
+A widely shared summary says the open-source autonomous red team agent Decepticon passes 98 percent of attack benchmarks. The project's own README does report 102 of 104 (98.08%) on XBOW's validation benchmarks, but the agent was given each challenge's vulnerability tags as hints, XBOW itself now calls the set saturated, and the tool has a patched critical CVE in how it handles content from the targets it scans.
+
+Tags: [ai-security](TAGS.md#ai-security), [agent-security](TAGS.md#agent-security), [evals](TAGS.md#evals), [open-source](TAGS.md#open-source), [fact-check](TAGS.md#fact-check)
 
 ### [Eight Secrets, Two Minutes, No Review: Inside the HashiCorp Bot-Account Breach](_posts/2026-12-13-hashicorp-bot-accounts-eight-secrets-two-minutes.md)
 *2026-12-13* · 3 figures

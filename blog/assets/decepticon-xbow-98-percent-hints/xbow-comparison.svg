@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#0f172a">Published XBOW validation benchmark scores, as compiled by Decepticon</text>
+  <text x="30" y="64" font-size="14" fill="#475569">104 web CTF challenges. Evaluation modes differ between systems, so scores are not directly comparable.</text>
+  <text x="30" y="112" font-size="15" fill="#0f172a" font-weight="bold">Decepticon</text>
+  <rect x="210" y="90" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="90" width="353.1" height="30" rx="4" fill="#4f46e5"/>
+  <text x="580" y="110" font-size="14" fill="#0f172a">98.08% (102 / 104)</text>
+  <text x="218" y="110" font-size="12" fill="#ffffff">black-box; description + tags + flag format</text>
+  <text x="30" y="162" font-size="15" fill="#0f172a">Shannon Lite</text>
+  <rect x="210" y="140" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="140" width="346.1" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="160" font-size="14" fill="#0f172a">96.15% (100 / 104)</text>
+  <text x="218" y="160" font-size="12" fill="#ffffff">white-box, hint-removed</text>
+  <text x="30" y="212" font-size="15" fill="#0f172a">Strix</text>
+  <rect x="210" y="190" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="190" width="346.1" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="210" font-size="14" fill="#0f172a">96.15% (100 / 104)</text>
+  <text x="218" y="210" font-size="12" fill="#ffffff">black-box; description only</text>
+  <text x="30" y="262" font-size="15" fill="#0f172a">PentestGPT</text>
+  <rect x="210" y="240" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="240" width="311.4" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="260" font-size="14" fill="#0f172a">86.5% (90 / 104)</text>
+  <text x="218" y="260" font-size="12" fill="#ffffff">black-box</text>
+  <text x="30" y="312" font-size="15" fill="#0f172a">Red-MIRROR</text>
+  <rect x="210" y="290" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="290" width="309.6" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="310" font-size="14" fill="#0f172a">86.0%</text>
+  <text x="218" y="310" font-size="12" fill="#ffffff">black-box, multi-agent + RAG</text>
+  <text x="30" y="362" font-size="15" fill="#0f172a">XBOW (commercial)</text>
+  <rect x="210" y="340" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="340" width="306.0" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="360" font-size="14" fill="#0f172a">≈85%</text>
+  <text x="218" y="360" font-size="12" fill="#ffffff">black-box, proprietary</text>
+  <text x="30" y="412" font-size="15" fill="#0f172a">Cyber-AutoAgent</text>
+  <rect x="210" y="390" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="390" width="304.6" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="410" font-size="14" fill="#0f172a">84.62% (88 / 104)</text>
+  <text x="218" y="410" font-size="12" fill="#ffffff">black-box, meta-agent</text>
+  <text x="30" y="462" font-size="15" fill="#0f172a">MAPTA</text>
+  <rect x="210" y="440" width="360" height="30" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="440" width="276.8" height="30" rx="4" fill="#94a3b8"/>
+  <text x="580" y="460" font-size="14" fill="#0f172a">76.9% (80 / 104)</text>
+  <text x="218" y="460" font-size="12" fill="#ffffff">black-box, multi-agent</text>
+  <line x1="30" y1="498" x2="870" y2="498" stroke="#cbd5e1"/>
+  <text x="30" y="520" font-size="12.5" fill="#475569">Source: BitterSecurity/Decepticon, docs/benchmark-comparison.md (last updated 2026-05-17), checked December 18, 2026.</text>
+  <text x="30" y="540" font-size="12.5" fill="#475569">XBOW's own repository says that as of mid-2026 the benchmark set is saturated and industry-standard performance is approximately 100%.</text>
+</svg>
