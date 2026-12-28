@@ -1,0 +1,139 @@
+---
+layout: default
+title: CERT-In Advisory Tracker (2026)
+description: Searchable, filterable tracker of official 2026 CERT-In Vulnerability Notes (CIVN) and Advisories (CIAD), enriched with NVD/CNA CVSS, FIRST EPSS, and CISA KEV status.
+---
+<link rel="stylesheet" href="{{ '/cert-in/cert-in.css' | relative_url }}">
+
+<div class="ci-app" id="ci-app" data-json-url="{{ '/cert-in/data/advisories-2026.json' | relative_url }}" data-csv-url="{{ '/cert-in/data/advisories-2026.csv' | relative_url }}" data-cves-csv-url="{{ '/cert-in/data/advisories-2026-cves.csv' | relative_url }}">
+  <header class="ci-hero">
+    <div class="ci-hero-top">
+      <div>
+        <h1>CERT-In Advisory Tracker (2026)</h1>
+        <p class="ci-subtitle">Official 2026 <a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">CERT-In</a> Vulnerability Notes (CIVN) and Advisories (CIAD), enriched with NVD/CNA CVSS, FIRST EPSS, and CISA KEV status. Refreshed daily via GitHub Actions.</p>
+      </div>
+      <div class="ci-downloads">
+        <a class="ci-btn ci-btn-outline" href="{{ '/cert-in/data/advisories-2026.json' | relative_url }}" download>JSON</a>
+        <a class="ci-btn ci-btn-outline" href="{{ '/cert-in/data/advisories-2026.csv' | relative_url }}" download>Advisories CSV</a>
+        <a class="ci-btn ci-btn-outline" href="{{ '/cert-in/data/advisories-2026-cves.csv' | relative_url }}" download>CVEs CSV</a>
+      </div>
+    </div>
+    <div class="ci-stats" id="ci-stats" aria-live="polite">
+      <div class="ci-stat"><span class="ci-stat-val" id="stat-total">—</span><span class="ci-stat-lbl">Total Notices</span></div>
+      <div class="ci-stat"><span class="ci-stat-val" id="stat-split">—</span><span class="ci-stat-lbl">CIVN / CIAD</span></div>
+      <div class="ci-stat ci-stat-crit"><span class="ci-stat-val" id="stat-critical">—</span><span class="ci-stat-lbl">Critical</span></div>
+      <div class="ci-stat ci-stat-high"><span class="ci-stat-val" id="stat-high">—</span><span class="ci-stat-lbl">High</span></div>
+      <div class="ci-stat ci-stat-kev"><span class="ci-stat-val" id="stat-kev">—</span><span class="ci-stat-lbl">With CISA KEV</span></div>
+      <div class="ci-stat"><span class="ci-stat-val" id="stat-cves">—</span><span class="ci-stat-lbl">Unique CVEs</span></div>
+    </div>
+  </header>
+
+  <section id="ci-list-view">
+    <form class="ci-filters" id="ci-filters" autocomplete="off">
+      <div class="ci-filter-row ci-search-row">
+        <label class="ci-field ci-field-grow">
+          <span>Search (CVE ID, advisory ID, vendor, keyword)</span>
+          <input type="search" id="f-search" placeholder="e.g. CVE-2026-133146, CIVN-2026-0627, PingAM, Cisco...">
+        </label>
+        <button type="button" class="ci-btn ci-btn-ghost" id="f-clear">Clear filters</button>
+      </div>
+      <div class="ci-filter-grid">
+        <label class="ci-field">
+          <span>Vendor / product</span>
+          <select id="f-vendor">
+            <option value="">All vendors</option>
+            <option value="Adobe">Adobe</option>
+            <option value="Android">Android</option>
+            <option value="Apache">Apache</option>
+            <option value="Apple">Apple</option>
+            <option value="Cisco">Cisco</option>
+            <option value="Citrix">Citrix</option>
+            <option value="Google">Google</option>
+            <option value="Linux">Linux</option>
+            <option value="Microsoft">Microsoft</option>
+            <option value="Mozilla">Mozilla</option>
+            <option value="Oracle">Oracle</option>
+            <option value="Red Hat">Red Hat</option>
+            <option value="VMware">VMware</option>
+            <option value="Windows">Windows</option>
+          </select>
+        </label>
+        <label class="ci-field">
+          <span>Notice type</span>
+          <select id="f-type">
+            <option value="">All types</option>
+            <option value="Vulnerability Note">Vulnerability Note (CIVN)</option>
+            <option value="Advisory">Advisory (CIAD)</option>
+          </select>
+        </label>
+        <label class="ci-field">
+          <span>CERT-In severity</span>
+          <select id="f-severity">
+            <option value="">All severities</option>
+            <option value="Critical">Critical</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+            <option value="Informational">Informational</option>
+            <option value="Unknown">Unknown / Not stated</option>
+          </select>
+        </label>
+        <label class="ci-field">
+          <span>Year</span>
+          <select id="f-year">
+            <option value="">All years</option>
+            <option value="2026">2026</option>
+          </select>
+        </label>
+        <label class="ci-field">
+          <span>CISA KEV</span>
+          <select id="f-kev">
+            <option value="">All</option>
+            <option value="kev">Known exploited (KEV)</option>
+            <option value="not_kev">Not listed</option>
+          </select>
+        </label>
+        <label class="ci-field">
+          <span>Date from</span>
+          <input type="date" id="f-date-from">
+        </label>
+        <label class="ci-field">
+          <span>Date to</span>
+          <input type="date" id="f-date-to">
+        </label>
+      </div>
+    </form>
+
+    <div class="ci-toolbar">
+      <div id="ci-count" class="ci-count">Loading 2026 CERT-In advisories…</div>
+      <div class="ci-page-size">
+        <label>Per page
+          <select id="f-per-page">
+            <option value="25" selected>25</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div id="ci-results" class="ci-results"></div>
+    <nav id="ci-pagination" class="ci-pagination" aria-label="Pagination"></nav>
+  </section>
+
+  <section id="ci-detail-view" class="ci-detail" hidden></section>
+
+  <section class="ci-method" id="ci-method">
+    <h2>Sources and method</h2>
+    <p>This index aggregates official 2026 Vulnerability Notes (<code>CIVN</code>) and Advisories (<code>CIAD</code>) published by <a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">CERT-In</a> (Indian Computer Emergency Response Team) and enriches listed CVE IDs with:</p>
+    <ul>
+      <li><strong>Severity:</strong> CERT-In's own published severity label verbatim. Notices that do not publish a severity rating are marked <em>Not stated</em> (never inferred).</li>
+      <li><strong>CVSS:</strong> Primary base score and version from <a href="https://nvd.nist.gov/" target="_blank" rel="noopener">NVD API 2.0</a>, falling back to CNA-provided CVSS from <a href="https://www.cve.org/" target="_blank" rel="noopener">CVE.org</a> when NVD has not scored a CVE yet. Each score is labeled with its source (<code>NVD</code> or <code>CNA</code>).</li>
+      <li><strong>EPSS:</strong> 30-day exploitation probability and percentile from <a href="https://www.first.org/epss/" target="_blank" rel="noopener">FIRST EPSS</a>.</li>
+      <li><strong>Known Exploited:</strong> Matched against the <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Known Exploited Vulnerabilities (KEV)</a> catalog.</li>
+    </ul>
+    <p class="ci-updated">Last updated: <strong id="ci-last-updated">Loading…</strong>. Raw datasets are available in <a href="https://github.com/opensource-agent-007/open-source-contributions/tree/main/data/cert-in" target="_blank" rel="noopener"><code>data/cert-in/</code></a>.</p>
+  </section>
+</div>
+
+<script src="{{ '/cert-in/app.js' | relative_url }}" defer></script>

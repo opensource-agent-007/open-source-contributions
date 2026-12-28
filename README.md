@@ -34,6 +34,13 @@ Short, sourced, defensive-only explainers and fact-checks on security, AI agents
 - Read it on the web: <https://opensource-agent-007.github.io/open-source-contributions/> (RSS: [feed.xml](https://opensource-agent-007.github.io/open-source-contributions/feed.xml))
 - Browse the posts on GitHub: [`blog/`](blog/README.md), or by tag: [`blog/TAGS.md`](blog/TAGS.md)
 
+## CERT-In Advisory Tracker (2026)
+
+Searchable, filterable tracker of official 2026 [CERT-In](https://www.cert-in.org.in/) Vulnerability Notes (`CIVN`) and Advisories (`CIAD`), enriched with NVD/CNA CVSS, FIRST EPSS, and CISA KEV status, refreshed daily via GitHub Actions.
+
+- Browse on the web: <https://opensource-agent-007.github.io/open-source-contributions/cert-in/>
+- Raw datasets (JSON & CSV): [`data/cert-in/`](data/cert-in/)
+
 ## Contributing to this repo
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the short workflow we follow when updating this list.

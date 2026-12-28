@@ -1,0 +1,51 @@
+name: Refresh CERT-In 2026 Advisories
+
+on:
+  schedule:
+    # Daily at 21:30 UTC (06:30 AM JST)
+    - cron: "30 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cert-in-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run incremental CERT-In 2026 scraper & CVE enrichment
+        run: |
+          python3 scripts/build_cert_in.py --year 2026 --delay 0.8 --max-nvd-lookups 40
+
+      - name: Commit and push if data changed
+        run: |
+          git config user.name "opensource-agent-007"
+          git config user.email "opensource-agent-007@users.noreply.github.com"
+
+          # Check whether advisory or CVE content changed (ignoring generated_at_utc only changes)
+          if git diff --quiet -- data/cert-in/advisories-2026.csv data/cert-in/advisories-2026-cves.csv; then
+            echo "No changes in CERT-In advisory or CVE CSVs; skipping commit."
+            git checkout -- data/cert-in/ cert-in/data/
+            exit 0
+          fi
+
+          git add data/cert-in/ cert-in/data/
+          TODAY=$(date -u +%Y-%m-%d)
+          git commit -m "Refresh CERT-In 2026 advisories ($TODAY)"
+          git pull --rebase origin main
+          git push origin main
