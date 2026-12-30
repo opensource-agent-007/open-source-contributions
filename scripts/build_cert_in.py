@@ -330,6 +330,34 @@ def parse_detail_html(page_html: str, stub: dict[str, str], notice_type: str) ->
             sections[current_sec].append(line)
 
     # Refine title from header_lines if stub title was truncated or empty
+    # The notice type and ID share one span, split only by a newline.
+    header_lines = [
+        hl for hl in header_lines
+        if not re.fullmatch(
+            r"CERT-In\s+(?:Vulnerability Note|Advisory)\s+CI(?:VN|AD)-\d{4}-\d+",
+            hl, re.IGNORECASE,
+        )
+    ]
+    if re.fullmatch(
+        r"CERT-In\s+(?:Vulnerability Note|Advisory)\s+CI(?:VN|AD)-\d{4}-\d+",
+        title, re.IGNORECASE,
+    ):
+        title = ""
+
+    # The official title follows the notice identifier and precedes the issue date.
+    official = re.search(
+        r"<span\b[^>]*\bsubhead\b[^>]*>.*?</span>(.*?)<p\b",
+        chunk, re.IGNORECASE | re.DOTALL,
+    )
+    if official:
+        title_parser = PrintContentExtractor()
+        title_parser.feed(official.group(1))
+        title_lines, _ = title_parser.finish()
+        official_title = " ".join(" ".join(title_lines).split())
+        if official_title:
+            title = official_title
+            header_lines = []
+
     for hl in header_lines:
         if hl.upper() == adv_id:
             continue
