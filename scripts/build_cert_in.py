@@ -984,18 +984,23 @@ def main() -> int:
     known_ids = set(existing_advisories.keys())
     incremental = bool(known_ids) and not args.full
 
-    # Fetch CERT-In list pages; tolerate outages gracefully
-    try:
-        civn_stubs = scrape_list("civn", args.year, args.delay, known_ids, incremental)
-        ciad_stubs = scrape_list("ciad", args.year, args.delay, known_ids, incremental)
-        print(f"[list] fetched {len(civn_stubs)} CIVN stubs, {len(ciad_stubs)} CIAD stubs", file=sys.stderr)
-    except Exception as e:
-        print(f"[warn] CERT-In list fetch failed ({e}); preserving existing data and exiting 0", file=sys.stderr)
-        return 0
+    # Fetch each CERT-In list independently so one failure does not discard the other.
+    incomplete = False
+    lists: dict[str, list[dict[str, str]]] = {}
+    for kind in ("civn", "ciad"):
+        try:
+            lists[kind] = scrape_list(kind, args.year, args.delay, known_ids, incremental)
+        except Exception as e:
+            incomplete = True
+            lists[kind] = []
+            print(f"[warn] CERT-In {kind.upper()} list fetch failed ({e}); preserving existing data for this list", file=sys.stderr)
+    civn_stubs = lists["civn"]
+    ciad_stubs = lists["ciad"]
+    print(f"[list] fetched {len(civn_stubs)} CIVN stubs, {len(ciad_stubs)} CIAD stubs", file=sys.stderr)
 
     if not civn_stubs and not ciad_stubs:
-        print("[warn] CERT-In returned 0 items (possible outage); preserving existing data and exiting 0", file=sys.stderr)
-        return 0
+        print("[warn] CERT-In returned 0 items (possible outage); preserving existing data", file=sys.stderr)
+        return 1
 
     # Merge stubs with existing advisories
     stubs_by_id: dict[str, tuple[dict[str, str], str]] = {}
@@ -1053,8 +1058,8 @@ def main() -> int:
                 print(f"[detail] processed {idx}/{len(to_fetch)} (ok={fetched_ok}, err={fetched_err})", file=sys.stderr)
 
     if not existing_advisories:
-        print("[warn] no advisories parsed; exiting 0 without writing", file=sys.stderr)
-        return 0
+        print("[warn] no advisories parsed; exiting without writing", file=sys.stderr)
+        return 1
 
     # Collect all unique CVEs across all advisories
     all_cves = sorted({c for a in existing_advisories.values() for c in a.get("cves", [])})
@@ -1070,6 +1075,10 @@ def main() -> int:
 
     stats = write_outputs(repo_root, list(existing_advisories.values()), cve_details, args.year)
     print(json.dumps(stats, indent=2))
+    if incomplete or fetched_err:
+        print("[warn] CERT-In refresh incomplete; saved the data that was retrieved", file=sys.stderr)
+        # The workflow saves partial results for exit code 3, then reports failure.
+        return 3
     return 0
 
 
