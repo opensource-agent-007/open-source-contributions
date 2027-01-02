@@ -450,7 +450,9 @@ def parse_detail_html(page_html: str, stub: dict[str, str], notice_type: str) ->
     if not software_affected and not desc_text:
         parse_warnings.append("missing_body")
 
-    year = int(date_iso[:4]) if date_iso and date_iso[:4].isdigit() else 2026
+    id_parts = adv_id.split("-")
+    fallback_year = int(id_parts[1]) if len(id_parts) > 1 and id_parts[1].isdigit() else 2026
+    year = int(date_iso[:4]) if date_iso and date_iso[:4].isdigit() else fallback_year
 
     return {
         "id": adv_id,
@@ -810,7 +812,8 @@ def write_outputs(
     repo_root: Path,
     advisories: list[dict[str, Any]],
     cve_details: dict[str, dict[str, Any]],
-    year: int,
+    year: int | str,
+    years: list[int] | None = None,
 ) -> dict[str, Any]:
     """Write JSON + CSVs to data/cert-in/ and mirror to cert-in/data/."""
     # Sort newest first: date desc, then ID desc
@@ -858,6 +861,10 @@ def write_outputs(
         "advisories_with_kev": sum(1 for a in advisories if a["kev_count"] > 0),
         "advisories_with_warnings": warnings_count,
     }
+
+    if years is not None:
+        stats["year"] = max(years)
+        stats["years"] = years
 
     payload = {
         "meta": stats,
@@ -956,6 +963,7 @@ def write_outputs(
 def main() -> int:
     ap = argparse.ArgumentParser(description="Build 2026 CERT-In advisories dataset")
     ap.add_argument("--year", type=int, default=2026)
+    ap.add_argument("--all-years", action="store_true", help="Refresh every year from 2026 through the current year in India")
     ap.add_argument("--repo-root", type=Path, default=Path(__file__).resolve().parent.parent)
     ap.add_argument("--cache-dir", type=Path, default=Path("/tmp/cert-in-html-cache"))
     ap.add_argument("--delay", type=float, default=0.8, help="Polite delay between CERT-In HTTP requests (seconds)")
@@ -965,35 +973,70 @@ def main() -> int:
     args = ap.parse_args()
 
     repo_root: Path = args.repo_root.resolve()
-    json_path = repo_root / "data" / "cert-in" / f"advisories-{args.year}.json"
+    data_dir = repo_root / "data" / "cert-in"
+    json_path = data_dir / f"advisories-{args.year}.json"
     args.cache_dir.mkdir(parents=True, exist_ok=True)
 
     # Load existing dataset if present
     existing_advisories: dict[str, dict[str, Any]] = {}
     existing_cves: dict[str, dict[str, Any]] = {}
-    if json_path.is_file():
-        try:
-            prev = json.loads(json_path.read_text(encoding="utf-8"))
-            for a in prev.get("advisories", []) or []:
-                existing_advisories[a["id"]] = a
-            existing_cves = prev.get("cves", {}) or {}
-            print(f"[init] loaded {len(existing_advisories)} existing advisories, {len(existing_cves)} CVEs", file=sys.stderr)
-        except Exception as e:
-            print(f"[warn] could not read existing {json_path}: {e}", file=sys.stderr)
+    years = [args.year]
+    load_paths = [json_path]
+    if args.all_years:
+        india_now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
+        stored_years = [
+            int(m.group(1))
+            for path in data_dir.glob("advisories-*.json")
+            if (m := re.fullmatch(r"advisories-(\d{4})\.json", path.name))
+        ]
+        combined_path = data_dir / "advisories-all.json"
+        if combined_path.is_file():
+            combined_prev = json.loads(combined_path.read_text(encoding="utf-8"))
+            stored_years.extend(combined_prev.get("meta", {}).get("years", []))
+        last_year = max([2026, india_now.year] + stored_years)
+        years = list(range(2026, last_year + 1))
+        load_paths = [data_dir / f"advisories-{y}.json" for y in years]
+        load_paths.append(combined_path)
+
+    for path in load_paths:
+        if path.is_file():
+            try:
+                prev = json.loads(path.read_text(encoding="utf-8"))
+                for a in prev.get("advisories", []) or []:
+                    existing_advisories[a["id"]] = a
+                for cid, details in (prev.get("cves", {}) or {}).items():
+                    existing_cves[cid] = details
+                print(f"[init] loaded {path.name}: {len(existing_advisories)} existing advisories, {len(existing_cves)} CVEs", file=sys.stderr)
+            except Exception as e:
+                print(f"[warn] could not read existing {path}: {e}", file=sys.stderr)
+                if args.all_years:
+                    return 1
 
     known_ids = set(existing_advisories.keys())
     incremental = bool(known_ids) and not args.full
 
     # Fetch each CERT-In list independently so one failure does not discard the other.
     incomplete = False
-    lists: dict[str, list[dict[str, str]]] = {}
-    for kind in ("civn", "ciad"):
-        try:
-            lists[kind] = scrape_list(kind, args.year, args.delay, known_ids, incremental)
-        except Exception as e:
-            incomplete = True
-            lists[kind] = []
-            print(f"[warn] CERT-In {kind.upper()} list fetch failed ({e}); preserving existing data for this list", file=sys.stderr)
+    lists: dict[str, list[dict[str, str]]] = {"civn": [], "ciad": []}
+    for year in sorted(years, reverse=True):
+        for kind in ("civn", "ciad"):
+            try:
+                items = scrape_list(kind, year, args.delay, known_ids, incremental)
+                if args.all_years:
+                    other_years = [it for it in items if it["id"].split("-")[1] != str(year)]
+                    if other_years:
+                        print(f"[list] ignored {len(other_years)} notices from other years in {kind.upper()} {year} list", file=sys.stderr)
+                    items = [it for it in items if it["id"].split("-")[1] == str(year)]
+                    print(f"[list] {year} {kind.upper()}: {len(items)} notices", file=sys.stderr)
+                if args.all_years and not items:
+                    prefix = "CIVN" if kind == "civn" else "CIAD"
+                    if any(aid.startswith(f"{prefix}-{year}-") for aid in known_ids):
+                        incomplete = True
+                        print(f"[warn] CERT-In {kind.upper()} {year} returned no notices; preserving previously collected notices", file=sys.stderr)
+                lists[kind].extend(items)
+            except Exception as e:
+                incomplete = True
+                print(f"[warn] CERT-In {kind.upper()} {year} list fetch failed ({e}); preserving existing data for this list", file=sys.stderr)
     civn_stubs = lists["civn"]
     ciad_stubs = lists["ciad"]
     print(f"[list] fetched {len(civn_stubs)} CIVN stubs, {len(ciad_stubs)} CIAD stubs", file=sys.stderr)
@@ -1073,7 +1116,20 @@ def main() -> int:
         max_nvd_lookups=args.max_nvd_lookups,
     )
 
-    stats = write_outputs(repo_root, list(existing_advisories.values()), cve_details, args.year)
+    if args.all_years:
+        for year in years:
+            yearly = [a for a in existing_advisories.values() if a["id"].split("-")[1] == str(year)]
+            if yearly:
+                yearly_cves = {c for a in yearly for c in a.get("cves", [])}
+                write_outputs(
+                    repo_root,
+                    yearly,
+                    {c: cve_details[c] for c in sorted(yearly_cves)},
+                    year,
+                )
+        stats = write_outputs(repo_root, list(existing_advisories.values()), cve_details, "all", years=years)
+    else:
+        stats = write_outputs(repo_root, list(existing_advisories.values()), cve_details, args.year)
     print(json.dumps(stats, indent=2))
     if incomplete or fetched_err:
         print("[warn] CERT-In refresh incomplete; saved the data that was retrieved", file=sys.stderr)

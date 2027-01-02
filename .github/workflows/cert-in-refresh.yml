@@ -1,4 +1,4 @@
-name: Refresh CERT-In 2026 Advisories
+name: Refresh CERT-In Advisories
 
 on:
   schedule:
@@ -28,11 +28,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run incremental CERT-In 2026 scraper & CVE enrichment
+      - name: Run incremental CERT-In scraper & CVE enrichment
         id: scrape
         run: |
           set +e
-          python3 scripts/build_cert_in.py --year 2026 --delay 0.8 --max-nvd-lookups 40
+          python3 scripts/build_cert_in.py --all-years --delay 0.8 --max-nvd-lookups 40
           code=$?
           if [ "$code" -eq 3 ]; then
             echo "incomplete=true" >> "$GITHUB_OUTPUT"
@@ -45,16 +45,19 @@ jobs:
           git config user.name "opensource-agent-007"
           git config user.email "opensource-agent-007@users.noreply.github.com"
 
+          # Stage first so newly created years are included in the comparison.
+          git add data/cert-in/ cert-in/data/
+
           # Check whether advisory or CVE content changed (ignoring generated_at_utc only changes)
-          if git diff --quiet -- data/cert-in/advisories-2026.csv data/cert-in/advisories-2026-cves.csv; then
+          if git diff --cached --quiet -- ':(glob)data/cert-in/*.csv' ':(glob)cert-in/data/*.csv'; then
             echo "No changes in CERT-In advisory or CVE CSVs; skipping commit."
+            git reset -q -- data/cert-in/ cert-in/data/
             git checkout -- data/cert-in/ cert-in/data/
             exit 0
           fi
 
-          git add data/cert-in/ cert-in/data/
           TODAY=$(date -u +%Y-%m-%d)
-          git commit -m "Refresh CERT-In 2026 advisories ($TODAY)"
+          git commit -m "Refresh CERT-In advisories ($TODAY)"
           git pull --rebase origin main
           git push origin main
 
